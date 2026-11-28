@@ -18,12 +18,9 @@ const SIZES=[1,1.12,1.25];
 function applySize(){const z=SIZES[st.get('size',0)]||1;const a=$('#app');if(a)a.style.zoom=z===1?'':z}
 
 /* ---------- game-day colors and result mood ---------- */
-function theme(){const D=S().D,h=$('header.top');if(!h||S().archived)return;
- const g=arr(D.gameday).find(x=>x&&x.start&&S().dkey(new Date(x.start))===today());
- const last=arr(D.scoreboard).find(s=>s.badge==='W'||s.badge==='L');
- if(g&&PAL[g.team]){const[p,a]=PAL[g.team];h.style.setProperty('--sky',p);h.style.setProperty('--skyink','#ffffff');h.style.setProperty('--gd',a);h.classList.add('gd');
-  const d=new Date(g.start);const r=document.createElement('div');r.className='gdtag';r.textContent=`Game day · ${g.title} · ${S().ftime(d)}${g.tv?' · '+g.tv:''}`;const date=$('.date',h);if(date&&!$('.gdtag',h))date.before(r)}
- else if(last){h.classList.add(last.badge==='W'?'won':'lost')}}
+function theme(){const D=S().D,h=$('header.top');if(!h||S().archived||$('.gdtag',h))return;
+ const g=arr(D.gameday).find(x=>x&&x.start&&S().dkey(new Date(x.start))===today());if(!g)return;
+ const d=new Date(g.start),r=document.createElement('div');r.className='gdtag';r.textContent=`Game day · ${g.title} · ${S().ftime(d)}${g.tv?' · '+g.tv:''}`;const date=$('.date',h);if(date)date.before(r)}
 
 /* ---------- watched clips ---------- */
 function markSeen(){const seen=st.get('seen',{});$$('[data-act=hl]').forEach(b=>{const c=S().clips[+b.dataset.i];b.classList.toggle('seen',!!(c&&c.id&&seen[c.id]&&!c.feed))})}
@@ -70,15 +67,15 @@ function openSettings(){let d=$('#settings');if(!d){d=document.createElement('di
 
 /* ---------- story mode ---------- */
 let story=null;
-function storyCards(){const D=S().D,c=[];const col=k=>(PAL[k]||[])[0]||'#10223a';
+function storyCards(){const D=S().D,c=[];const col=()=>'#10223a';
  c.push({k:'cover',bg:'#10223a',h:`<p class="sk">${esc(D.edition||'Today')}</p><h1>${esc(D.headline||'')}</h1><p class="sp">${esc(D.sub||'')}</p><p class="shint">Tap the right side to go on</p>`});
  arr(D.top5).forEach((t,i)=>c.push({bg:'#0b2440',h:`<div class="snum">${i+1}</div><p class="sk">Five things to know</p><h2>${esc(t.bold||'')}</h2><p class="sp">${esc(t.text||'')}</p>`}));
  arr(D.scoreboard).filter(s=>s.badge==='W'||s.badge==='L').forEach(s=>c.push({bg:col(s.team),h:`<p class="sk">Final</p><div class="sbadge ${s.badge}">${s.badge==='W'?'Win':'Loss'}</div><h2>${esc(s.title||'')}</h2><p class="sp">${esc(s.detail||'')}</p>`}));
- S().clips.filter(x=>!x.feed).forEach(x=>c.push({bg:'#05101f',clip:x,h:`<p class="sk">Highlight</p><h2>${esc(x.title||'')}</h2><div class="sclip"></div><p class="sp">${esc(x.why||'')}</p>`}));
+ S().clips.filter(x=>!x.feed).forEach(x=>c.push({bg:'#0b2440',clip:x,h:`<p class="sk">Highlight</p><h2>${esc(x.title||'')}</h2><div class="sclip"></div><p class="sp">${esc(x.why||'')}</p>`}));
  arr(D.gameday).filter(g=>g&&g.start&&Date.parse(g.start)>Date.now()-4*36e5).forEach(g=>{const d=new Date(g.start);c.push({bg:col(g.team),h:`<p class="sk">Up next · ${esc(S().fday(d))}, ${esc(S().ftime(d))}${g.tv?' · '+esc(g.tv):''}</p><h2>${esc(g.title||'')}</h2><p class="sp">${esc(g.preview||'')}</p>${g.prediction?`<p class="sp"><b>The call:</b> ${esc(g.prediction)}</p>`:''}`})});
- if(D.quote&&D.quote.text)c.push({bg:'#3a1c05',h:`<p class="sk">Quote of the day</p><h2>“${esc(D.quote.text)}”</h2><p class="sp">${esc(D.quote.who||'')}${D.quote.context?', '+esc(D.quote.context):''}</p>`});
+ if(D.quote&&D.quote.text)c.push({bg:'#0b2440',h:`<p class="sk">Quote of the day</p><h2>“${esc(D.quote.text)}”</h2><p class="sp">${esc(D.quote.who||'')}${D.quote.context?', '+esc(D.quote.context):''}</p>`});
  if(D.number&&D.number.n)c.push({bg:'#0b2440',h:`<p class="sk">Number of the day</p><div class="sbig">${esc(D.number.n)}</div><p class="sp">${esc(D.number.text||'')}</p>`});
- arr(D.talk).slice(0,4).forEach(t=>c.push({bg:'#123a2a',say:t,h:`<p class="sk">Say this today</p><h2>“${esc(t)}”</h2>`}));
+ arr(D.talk).slice(0,4).forEach(t=>c.push({bg:'#10223a',say:t,h:`<p class="sk">Say this today</p><h2>“${esc(t)}”</h2>`}));
  c.push({bg:'#10223a',end:true,h:`<h1>You're caught up.</h1><p class="sp">That was the short version.</p><button class="btn solid" data-more="closestory">Read the full brief</button>`});
  return c}
 function clipSrc(x){const s=x.src;return s.type==='espn'?`https://www.espn.com/core/video/iframe?id=${s.id}&endcard=false`:s.type==='yt'?`https://www.youtube.com/embed/${s.id}?playsinline=1&rel=0`:`https://www.youtube.com/embed/videoseries?list=${s.id}&playsinline=1`}
@@ -110,7 +107,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-more]');if
  else if(a==='gotit'){e.stopPropagation();const m=st.get('qmiss',[]);m.splice(+b.dataset.i,1);st.set('qmiss',m);quizExtras()}
  else if(a==='flip'){const f=$('.fa',b);if(f)f.hidden=!f.hidden}
  else if(a==='pick')doPick(b.dataset.id,b.dataset.v);else if(a==='news')location.href='news.html';else if(a==='tab')setTab(b.dataset.v);
- else if(a==='arch'&&S().openArchive){setTab('today');S().openArchive(b.dataset.d)}});
+ else if(a==='arch'&&S().openArchive){const y=$('#yb');if(y&&y.open)y.close();if(b.dataset.d===String(S().D.build).slice(0,10)&&!S().archived)return;setTab('today');S().openArchive(b.dataset.d)}
+ else if(a==='replay')replay(b);else if(a==='yearbook')yearbook();else if(a==='closeyb')$('#yb').close();});
 document.addEventListener('input',e=>{const i=e.target;if(!i.matches||!i.matches('.find'))return;if(i.id==='srchq'){doSearch(i.value);return}const q=i.value.trim().toLowerCase();$$('li[data-k]',i.parentElement).forEach(li=>li.hidden=!!q&&!li.dataset.k.includes(q))});
 document.addEventListener('change',e=>{const c=e.target.closest('[data-more=tog]');if(!c)return;let hid=st.get('hide',[]);hid=hid.filter(x=>x!==c.value);if(!c.checked)hid.push(c.value);st.set('hide',hid);vis()});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches&&e.target.matches('.fc'))e.target.click()});
@@ -170,7 +168,7 @@ function kinds(){$$('[data-act=hl]').forEach(b=>{const c=S().clips[+b.dataset.i]
 
 /* search every past edition */
 let IDX=null;
-function searchBox(){const f=$('footer .wrap')||$('footer');if(!f||$('#srch'))return;f.insertAdjacentHTML('afterbegin',`<div id="srch"><h3>Search past editions</h3><input class="find" id="srchq" type="search" placeholder="A player, a team, a score" aria-label="Search past editions"><ul class="who" id="srchout"></ul></div>`)}
+function searchBox(){const f=$('footer .wrap')||$('footer');if(!f||$('#srch'))return;f.insertAdjacentHTML('afterbegin',`<div id="srch"><button class="btn" data-more="yearbook" style="margin-bottom:14px">Season yearbook</button><h3>Search past editions</h3><input class="find" id="srchq" type="search" placeholder="A player, a team, a score" aria-label="Search past editions"><ul class="who" id="srchout"></ul></div>`)}
 async function doSearch(q){const out=$('#srchout');if(!out)return;q=q.trim().toLowerCase();if(q.length<2){out.innerHTML='';return}
  if(!IDX){try{const r=await fetch('archive/search.json',{cache:'no-store'});IDX=r.ok?arr(await r.json()):[]}catch(e){IDX=[]}}
  const hits=[];for(const e of IDX){for(const line of arr(e.t)){if(String(line).toLowerCase().includes(q)){hits.push({d:e.d,line});break}}if(hits.length>=10)break}
@@ -200,8 +198,24 @@ function tabs(){if($('#tabs'))return;const n=document.createElement('div');n.id=
  n.innerHTML=[['today','Today'],['teams','Teams'],['clips','Clips'],['learn','Learn']].map(([v,l])=>`<button data-more="tab" data-v="${v}"><i class="ti ${v}"></i>${l}</button>`).join('')+'<button data-more="news"><i class="ti news"></i>News</button>';document.body.appendChild(n);document.body.classList.add('hastabs')}
 function setTab(v){TAB=v;vis();scrollTo(0,0);if(v==='clips'&&S().clips.length){const b=$('[data-act=hl][aria-current=true]');if(!b)S().hlLoad(0)}}
 
+
+/* replay how the score moved */
+function replayButtons(){$$('.fig[data-chart]').forEach(f=>{if($('.rpl',f.parentElement)||!$('svg',f))return;const b=document.createElement('button');b.className='btn rpl';b.dataset.more='replay';b.innerHTML='<span class="tri"></span>Replay the game';f.after(b)})}
+function replay(btn){const f=btn.previousElementSibling,svg=f&&$('svg',f);if(!svg)return;const line=$$('path',svg).find(p=>p.getAttribute('fill')==='none'),area=$('path.area',svg);if(!line||!line.getTotalLength)return;
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){toast('Animations are turned off on this device');return}
+ const len=line.getTotalLength(),dots=$$('circle',svg);line.style.transition='none';line.style.strokeDasharray=len;line.style.strokeDashoffset=len;if(area){area.style.transition='none';area.style.opacity=0}dots.forEach(c=>{c.style.transition='none';c.style.opacity=0});
+ line.getBoundingClientRect();line.style.transition='stroke-dashoffset 4s linear';line.style.strokeDashoffset=0;btn.disabled=true;
+ setTimeout(()=>{if(area){area.style.transition='opacity .5s';area.style.opacity=1}dots.forEach(c=>{c.style.transition='opacity .5s';c.style.opacity=1});line.style.strokeDasharray='';btn.disabled=false},4100)}
+
+/* yearbook: every edition's headline, newest first */
+async function yearbook(){let d=$('#yb');if(!d){d=document.createElement('dialog');d.id='yb';d.className='sheetdlg';document.body.appendChild(d);d.addEventListener('click',e=>{if(e.target===d)d.close()})}
+ if(!IDX){try{const r=await fetch('archive/search.json',{cache:'no-store'});IDX=r.ok?arr(await r.json()):[]}catch(e){IDX=[]}}
+ const D=S().D,all=[{d:String(D.build).slice(0,10),t:[D.headline]},...IDX.filter(e=>e.d!==String(D.build).slice(0,10))];const by={};all.forEach(e=>{const k=e.d.slice(0,7);(by[k]=by[k]||[]).push(e)});
+ d.innerHTML=`<div class="sheet"><div class="shead"><h2>Season yearbook</h2><button class="btn" data-more="closeyb">Done</button></div><p class="note">Every edition's headline. Tap a day to read it again.</p>${Object.keys(by).sort().reverse().map(k=>`<h3>${esc(new Date(k+'-15T12:00:00').toLocaleDateString([],{month:'long',year:'numeric'}))}</h3><ul class="who">${by[k].map(e=>`<li><button class="shr" data-more="arch" data-d="${esc(e.d)}">${esc(S().fday(new Date(e.d+'T12:00:00')))}</button><br>${esc(arr(e.t)[0]||'')}</li>`).join('')}</ul>`).join('')}</div>`;
+ if(d.showModal&&!d.open)d.showModal()}
+
 /* ---------- run after every render ---------- */
-window.SBafter=()=>{closeStory();tools();tabs();applySize();theme();markSeen();kinds();teamClips();shareButtons();picks();learn();comebacks();teamExtras();glossary();bestBets();party();quizExtras();searchBox();vis();catchUp();live()};
+window.SBafter=()=>{closeStory();tools();tabs();applySize();theme();markSeen();kinds();teamClips();shareButtons();picks();learn();comebacks();teamExtras();glossary();bestBets();party();quizExtras();searchBox();replayButtons();vis();catchUp();live()};
 
 /* ---------- offline copy of the text ---------- */
 if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
