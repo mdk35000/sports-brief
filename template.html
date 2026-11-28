@@ -267,7 +267,7 @@ function hlLoad(i,src){const c=HLI[i],f=$('#hlframe');if(!c||!f)return;HLi=i;src
  hlMsg(c,c.alt&&src===c.alt?'The first version would not play here, so this is the backup.':'');
  if(src.type==='espn'){f.innerHTML=`<iframe src="https://www.espn.com/core/video/iframe?id=${src.id}&endcard=false" title="${esc(c.title)}" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;return}
  const d=document.createElement('div');f.appendChild(d);
- ytReady().then(()=>{if(HLi!==i||!d.isConnected)return;HLP=new YT.Player(d,{width:'100%',height:'100%',videoId:src.type==='yt'?src.id:undefined,playerVars:Object.assign({playsinline:1,rel:0},src.type==='ytlist'?{listType:'playlist',list:src.id}:{}),events:{onError:()=>hlFail(i,src),onStateChange:e=>{if(e.data===0&&src.type==='yt'&&HLi===i)hlStep(1)}}})}).catch(()=>hlFail(i,src));
+ ytReady().then(()=>{if(HLi!==i||!d.isConnected)return;const o={width:'100%',height:'100%',playerVars:Object.assign({playsinline:1,rel:0},src.type==='ytlist'?{listType:'playlist',list:src.id}:{}),events:{onError:()=>hlFail(i,src),onStateChange:e=>{if(e.data===0&&src.type==='yt'&&HLi===i)hlStep(1)}}};if(src.type==='yt')o.videoId=src.id;HLP=new YT.Player(d,o)}).catch(()=>hlFail(i,src));
 }
 function hlFail(i,src){if(HLi!==i)return;const c=HLI[i];if(c.alt&&src!==c.alt){hlLoad(i,c.alt);return}
  const b=document.querySelector(`[data-act=hl][data-i="${i}"]`);if(b)b.disabled=true;
