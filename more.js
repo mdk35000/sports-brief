@@ -109,7 +109,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-more]');if
  else if(a==='size'){st.set('size',+b.dataset.v);applySize();$$('[data-more=size]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}
  else if(a==='gotit'){e.stopPropagation();const m=st.get('qmiss',[]);m.splice(+b.dataset.i,1);st.set('qmiss',m);quizExtras()}
  else if(a==='flip'){const f=$('.fa',b);if(f)f.hidden=!f.hidden}
- else if(a==='pick')doPick(b.dataset.id,b.dataset.v);else if(a==='tab')setTab(b.dataset.v);
+ else if(a==='pick')doPick(b.dataset.id,b.dataset.v);else if(a==='news')location.href='news.html';else if(a==='tab')setTab(b.dataset.v);
  else if(a==='arch'&&S().openArchive){setTab('today');S().openArchive(b.dataset.d)}});
 document.addEventListener('input',e=>{const i=e.target;if(!i.matches||!i.matches('.find'))return;if(i.id==='srchq'){doSearch(i.value);return}const q=i.value.trim().toLowerCase();$$('li[data-k]',i.parentElement).forEach(li=>li.hidden=!!q&&!li.dataset.k.includes(q))});
 document.addEventListener('change',e=>{const c=e.target.closest('[data-more=tog]');if(!c)return;let hid=st.get('hide',[]);hid=hid.filter(x=>x!==c.value);if(!c.checked)hid.push(c.value);st.set('hide',hid);vis()});
@@ -197,7 +197,7 @@ function group(s){const id=s.id,D=S().D;if(id==='highlights')return'clips';if(id
 function vis(){const hid=st.get('hide',[]);$$('#app section.band').forEach(s=>{if(s.matches('header')||s.id==='ask')return;s.hidden=(s.id&&s.id!=='catchup'&&hid.includes(s.id))||(TAB!=='today'&&group(s)!==TAB)});
  const h=$('header.top');if(h)h.hidden=TAB!=='today';$$('#app > .notice').forEach(n=>n.hidden=TAB!=='today');S().buildNav();$$('#tabs button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.v===TAB)))}
 function tabs(){if($('#tabs'))return;const n=document.createElement('div');n.id='tabs';n.setAttribute('role','navigation');n.setAttribute('aria-label','Views');
- n.innerHTML=[['today','Today'],['teams','Teams'],['clips','Clips'],['learn','Learn']].map(([v,l])=>`<button data-more="tab" data-v="${v}"><i class="ti ${v}"></i>${l}</button>`).join('');document.body.appendChild(n);document.body.classList.add('hastabs')}
+ n.innerHTML=[['today','Today'],['teams','Teams'],['clips','Clips'],['learn','Learn']].map(([v,l])=>`<button data-more="tab" data-v="${v}"><i class="ti ${v}"></i>${l}</button>`).join('')+'<button data-more="news"><i class="ti news"></i>News</button>';document.body.appendChild(n);document.body.classList.add('hastabs')}
 function setTab(v){TAB=v;vis();scrollTo(0,0);if(v==='clips'&&S().clips.length){const b=$('[data-act=hl][aria-current=true]');if(!b)S().hlLoad(0)}}
 
 /* ---------- run after every render ---------- */

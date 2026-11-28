@@ -124,7 +124,7 @@ header.top .shr{color:inherit;opacity:.8;margin:0 0 0 8px;padding:0;min-height:0
 @keyframes pulse{50%{opacity:.25}}
 @media (prefers-reduced-motion:reduce){.lv::before{animation:none}}
 body.hastabs{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
-#tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(4,1fr);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+#tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(5,1fr);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
 #tabs button{min-height:58px;border:0;background:none;font:600 12px Inter,system-ui,sans-serif;color:var(--mute);display:grid;justify-items:center;align-content:center;gap:4px;cursor:pointer}
 #tabs button[aria-current=true]{color:var(--orgt)}
 .ti{width:22px;height:22px;display:block;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
@@ -133,3 +133,4 @@ body.hastabs{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 .ti.clips{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 4h18v16H3z M10 8v8l6-4z' fill-rule='evenodd'/%3E%3C/svg%3E")}
 .ti.learn{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3 1 9l11 6 9-4.9V17h2V9z M5 13.2V17c0 1.7 3.1 3 7 3s7-1.300 7-3v-3.800l-7 3.800z'/%3E%3C/svg%3E")}
 #toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+.ti.news{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 4h15v16H5a2 2 0 0 1-2-2z M6 7v4h5V7z M13 7h3v1.5h-3z M13 10h3v1.5h-3z M6 13h10v1.5H6z M6 16h10v1.5H6z M19 8h2v10a1 1 0 0 1-2 0z' fill-rule='evenodd'/%3E%3C/svg%3E")}

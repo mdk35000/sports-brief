@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-mobile-web-app-title" content="Morning Brief">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>The Morning Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#faf7f1,#12110f);--ink:light-dark(#1b1a17,#ece8df);--mute:light-dark(#5f5a50,#a39d90);--rule:light-dark(#d9d2c3,#34312b);--card:light-dark(#ffffff,#1b1a17);--acc:light-dark(#0b4f6c,#7cc4e0);--up:light-dark(#11703c,#5fd38a);--dn:light-dark(#b3261e,#ff8a80);--tag:light-dark(#efe8d8,#26231e)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;padding-bottom:calc(70px + env(safe-area-inset-bottom));overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:3px}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.mast{text-align:center;padding:calc(18px + env(safe-area-inset-top)) 18px 12px;border-bottom:3px double var(--ink)}
+.mast h1{font-size:clamp(34px,9vw,52px);font-weight:700;line-height:1}
+.mast p{margin:8px 0 0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule);overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav div{display:flex;gap:6px;padding:8px 18px;max-width:760px;margin:0 auto}
+nav a{flex:none;text-decoration:none;font-weight:600;font-size:14px;padding:10px 14px;min-height:44px;display:flex;align-items:center;border-radius:999px;background:var(--tag)}
+.notice{background:var(--tag);padding:10px 18px;font-size:14px;text-align:center}
+.lead{padding:22px 0 18px;border-bottom:1px solid var(--rule)}
+.kick{font:600 12px/1.2 Inter,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin:0 0 8px}
+.lead h2{font-size:clamp(30px,7.5vw,44px);font-weight:700;line-height:1.08}
+.lead .dek{font:500 20px/1.4 Newsreader,Georgia,serif;margin:12px 0}
+.why{border-left:3px solid var(--acc);padding:2px 0 2px 12px;margin:10px 0 0;font-size:16px}
+.why b{font-weight:600}
+.src{font-size:13px;color:var(--mute);margin:8px 0 0}
+.new{display:inline-block;font:600 11px Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:var(--acc);color:var(--paper);padding:2px 6px;border-radius:4px;margin-left:8px;vertical-align:2px}
+section{padding:22px 0;border-bottom:1px solid var(--rule)}
+section>h2{font-size:26px;font-weight:700;margin-bottom:12px}
+.five{list-style:none;padding:0;margin:0;counter-reset:n}
+.five li{counter-increment:n;display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px;padding:12px 0;border-top:1px solid var(--rule)}
+.five li:first-child{border-top:0;padding-top:0}
+.five li::before{content:counter(n);font:700 28px/1 Newsreader,Georgia,serif;color:var(--acc)}
+.five h3,.item h3{font-size:20px;font-weight:600;line-height:1.2;margin-bottom:4px}
+.five p,.item p{margin:0}
+.mk{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.mk div{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:10px 12px}
+.mk span{display:block;font-size:13px;color:var(--mute)}
+.mk b{font:600 20px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.mk i{font-style:normal;font-size:14px;font-weight:600;margin-left:6px}
+.up{color:var(--up)}.down{color:var(--dn)}
+.item{padding:14px 0;border-top:1px solid var(--rule)}
+.item:first-of-type{border-top:0;padding-top:0}
+.week{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.week li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px}
+.week b{font:600 14px Inter,system-ui,sans-serif;color:var(--acc);text-transform:uppercase;letter-spacing:.04em;padding-top:3px}
+.say{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.say li{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:12px 14px;font:500 18px/1.4 Newsreader,Georgia,serif}
+footer{padding:20px 0;font-size:13px;color:var(--mute)}
+footer details{margin-top:8px}
+footer li{margin-bottom:4px;overflow-wrap:anywhere}
+#tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 1fr;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--rule);padding-bottom:env(safe-area-inset-bottom)}
+#tabs a{min-height:58px;display:grid;place-items:center;text-decoration:none;font:600 14px Inter,system-ui,sans-serif;color:var(--mute)}
+#tabs a[aria-current=page]{color:var(--acc)}
+</style>
+</head>
+<body>
+<div id="app"><div class="mast"><h1>The Morning Brief</h1><p>Loading…</p></div></div>
+<div id="tabs" role="navigation" aria-label="Pages"><a href="./">Sports</a><a href="news.html" aria-current="page">News</a></div>
+<script>
+{
+const $=s=>document.querySelector(s),app=$('#app');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const href=u=>typeof u==='string'&&u.startsWith('https://')?esc(u):'';
+const arr=v=>Array.isArray(v)?v:[];
+const ls={get(k){try{return JSON.parse(localStorage.getItem('nb.'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('nb.'+k,JSON.stringify(v))}catch(e){}}};
+let D=null,prev=null;
+const isNew=s=>!!s&&(prev?String(s)>prev.slice(0,10):false);
+const nw=s=>isNew(s)?'<span class="new">New</span>':'';
+const src=x=>{const u=href(x.url);return x.src||u?`<p class="src">${u?`<a href="${u}">${esc(x.src||'Source')}</a>`:esc(x.src)}</p>`:''};
+const why=x=>x.why?`<p class="why"><b>Why it matters:</b> ${esc(x.why)}</p>`:'';
+const item=x=>`<div class="item"><h3>${esc(x.h)}${nw(x.since)}</h3><p>${esc(x.text)}</p>${why(x)}${src(x)}</div>`;
+function render(){
+ const v=ls.get('visit');if(!v)prev=null;else if(v.build!==D.build)prev=v.build;else prev=v.prev||null;ls.set('visit',{build:D.build,prev});
+ const b=new Date(D.build),ok=!isNaN(b),age=ok?(Date.now()-b)/36e5:0;
+ const L=D.lead||{},M=D.markets||{},F=D.forYou||{};
+ const secs=[...arr(D.sections).filter(s=>s&&arr(s.items).length)];
+ const navs=[['top','Top 5'],...(arr(M.rows).length?[['markets','Markets']]:[]),...secs.map(s=>[s.key,s.name]),...(arr(F.items).length?[['foryou',F.title||'For you']]:[]),...(arr(D.week).length?[['week','This week']]:[])];
+ app.innerHTML=`<div class="mast"><h1>The Morning Brief</h1><p>${esc(D.edition||'')}${ok?' · '+esc(b.toLocaleDateString([],{weekday:'long',month:'long',day:'numeric'})):''}</p></div>
+ <nav><div>${navs.map(([k,n])=>`<a href="#${esc(k)}">${esc(n)}</a>`).join('')}</div></nav>
+ ${age>30?`<div class="notice">This edition is from ${esc(b.toLocaleDateString([],{weekday:'long'}))}. A newer one has not arrived yet.</div>`:''}
+ <div class="wrap">
+ ${L.h?`<div class="lead"><p class="kick">${esc(L.kicker||'The big story')}</p><h2>${esc(L.h)}</h2><p class="dek">${esc(L.dek||'')}</p>${why(L)}${src(L)}</div>`:''}
+ ${arr(D.top).length?`<section id="top"><h2>Five things to know</h2><ol class="five">${D.top.map(t=>`<li><div><h3>${esc(t.h)}${nw(t.since)}</h3><p>${esc(t.text)}</p>${src(t)}</div></li>`).join('')}</ol></section>`:''}
+ ${arr(M.rows).length?`<section id="markets"><h2>Markets</h2>${M.asof?`<p class="src" style="margin:-6px 0 10px">${esc(M.asof)}</p>`:''}<div class="mk">${M.rows.map(r=>`<div><span>${esc(r.name)}</span><b>${esc(r.val)}</b>${r.chg?`<i class="${r.dir==='up'?'up':r.dir==='down'?'down':''}">${esc(r.chg)}</i>`:''}</div>`).join('')}</div>${M.note?`<p style="margin:12px 0 0">${esc(M.note)}</p>`:''}</section>`:''}
+ ${secs.map(s=>`<section id="${esc(s.key)}"><h2>${esc(s.name)}</h2>${s.items.map(item).join('')}</section>`).join('')}
+ ${arr(F.items).length?`<section id="foryou"><h2>${esc(F.title||'For you')}</h2>${F.items.map(item).join('')}</section>`:''}
+ ${arr(D.week).length?`<section id="week"><h2>This week</h2><ul class="week">${D.week.map(w=>`<li><b>${esc(w.d)}</b><span>${esc(w.text)}</span></li>`).join('')}</ul></section>`:''}
+ ${arr(D.say).length?`<section id="say"><h2>Worth saying out loud</h2><ul class="say">${D.say.map(s=>`<li>“${esc(s)}”</li>`).join('')}</ul></section>`:''}
+ <footer><p>${esc(D.sourceNote||'Summaries are written fresh each morning from the linked sources. Tap a source to read the full story.')}</p>${arr(D.sources).length?`<details><summary>All sources (${D.sources.length})</summary><ul>${D.sources.map(s=>href(s.u)?`<li><a href="${href(s.u)}">${esc(s.t||s.u)}</a></li>`:'').join('')}</ul></details>`:''}</footer></div>`;
+}
+(async()=>{let j=null;try{const r=await fetch('news.json',{cache:'no-store'});if(r.ok)j=await r.json()}catch(e){}
+ if(!j||!j.build){app.innerHTML='<div class="mast"><h1>The Morning Brief</h1><p>No edition yet</p></div><div class="wrap"><section><p>The first news edition has not been published yet. Check back in the morning.</p></section></div>';return}
+ D=j;render()})();
+if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+}
+</script>
+</body>
+</html>
