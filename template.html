@@ -8,6 +8,7 @@
 <meta name="apple-mobile-web-app-title" content="Sports Brief">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" href="icon-180.png">
+<link rel="stylesheet" href="more.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -187,6 +188,7 @@ body[data-mode=quick] .deep{display:none}
 <div id="bar"></div>
 <div id="app"><div class="band"><div class="wrap"><p>Loading today's brief…</p></div></div></div>
 <script type="application/json" id="seed">/*SEED*/</script>
+<script src="more.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -257,7 +259,7 @@ function highlights(){
 }
 function ytReady(){if(window.YT&&YT.Player)return Promise.resolve();if(!ytP)ytP=new Promise((res,rej)=>{const prev=window.onYouTubeIframeAPIReady;window.onYouTubeIframeAPIReady=()=>{prev&&prev();res()};const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=()=>{ytP=null;rej()};document.head.appendChild(s);setTimeout(()=>{if(!(window.YT&&YT.Player)){ytP=null;rej()}},12000)});return ytP}
 function hlMsg(c,text){const m=$('#hlmsg');if(!m)return;const pg=c&&href(c.page);m.innerHTML=esc(text||'')+(pg?`${text?' ':''}<a href="${pg}">Open this clip on its own page</a>`:'')}
-function hlLoad(i,src){const c=HLI[i],f=$('#hlframe');if(!c||!f)return;HLi=i;src=src||c.src;
+function hlLoad(i,src){const c=HLI[i],f=$('#hlframe');if(!c||!f)return;HLi=i;src=src||c.src;document.dispatchEvent(new CustomEvent('sb:clip',{detail:{i,clip:c}}));
  if(HLP&&HLP.destroy){try{HLP.destroy()}catch(e){}}HLP=null;f.innerHTML='';
  document.querySelectorAll('[data-act=hl]').forEach(b=>b.setAttribute('aria-current',String(+b.dataset.i===i)));
  const n=HLI.filter(x=>!x.feed).length,pos=HLI.slice(0,i+1).filter(x=>!x.feed).length;
@@ -372,7 +374,7 @@ function render(){
  const parts=[header(),notices(),'<nav hidden><div class="scroll" id="navrow"></div></nav>',highlights(),gameday(),buzz(),recap(),...arr(D.teams).map(team),...arr(D.leagues).map(league),rumors(),seasonal(),tv(),texas(),explain(),ask(),quiz(),talk(),footer()];
  app.innerHTML=parts.join('');
  document.querySelectorAll('.fig[data-chart]').forEach(f=>{const c=arr(D.teams)[+f.dataset.chart]?.chart;if(c)drawLead(f.querySelector('svg'),c)});
- setMode(ls.get('mode')||'full');lightUp();fillArchive();restoreQuiz();hlStart();
+ setMode(ls.get('mode')||'full');lightUp();fillArchive();restoreQuiz();hlStart();try{window.SBafter&&window.SBafter()}catch(e){console.error(e)}
 }
 function buildNav(){const row=$('#navrow');if(!row)return;const quick=document.body.dataset.mode==='quick';
  row.innerHTML=[...document.querySelectorAll('section[data-nav]')].filter(s=>s.dataset.nav&&!s.hidden&&!(quick&&s.classList.contains('deep'))).map(s=>`<a href="#${s.id}">${esc(s.dataset.nav)}</a>`).join('');
@@ -398,6 +400,7 @@ function restoreQuiz(){const s=ls.get('quiz');if(s&&s.build===D.build)Object.ent
 function markQuiz(q,o,save=true){const item=arr(D.quiz)[q],box=document.querySelector(`.panel[data-q="${q}"]`);if(!item||!box||box.dataset.done)return;box.dataset.done='1';box.dataset.right=String(o===item.answer);
  box.querySelectorAll('button').forEach((b,i)=>{b.disabled=true;if(i===item.answer)b.classList.add('ok');else if(i===o)b.classList.add('no')});
  const w=box.querySelector('.why');w.hidden=false;w.textContent=(o===item.answer?'Right. ':'Not quite. ')+(item.why||'');
+ document.dispatchEvent(new CustomEvent('sb:quiz',{detail:{q,o,right:o===item.answer,save}}));
  if(save){const s=ls.get('quiz');const a=s&&s.build===D.build?s.a||{}:{};a[q]=o;ls.set('quiz',{build:D.build,a})}
  const done=[...document.querySelectorAll('.panel[data-q]')].filter(b=>b.dataset.done);if(done.length===arr(D.quiz).length){const sc=$('#qscore');sc.hidden=false;const r=done.filter(b=>b.dataset.right==='true').length;sc.textContent=`You got ${r} of ${done.length}.`+(r===done.length?' Perfect.':'')}
 }
@@ -414,6 +417,7 @@ app.addEventListener('change',e=>{if(e.target.id==='archsel'&&e.target.value)ope
 addEventListener('scroll',()=>{const h=document.documentElement;$('#bar').style.width=(100*h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight))+'%'},{passive:true});
 let loadedAt=Date.now();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!archived&&!speaking&&Date.now()-loadedAt>20*6e4&&!$('#askout')?.textContent){loadedAt=Date.now();boot()}});
+window.SB={get D(){return D},get prevB(){return prevB},get archived(){return archived},get clips(){return HLI},esc,href,arr,ls,good,fday,ftime,dkey,ddiff,colorOf,hlLoad,buildNav,setMode,openArchive};
 const boot=async()=>{
  let j=null;
  try{const c=new AbortController();const to=setTimeout(()=>c.abort(),7000);const r=await fetch('data.json',{cache:'no-store',signal:c.signal});clearTimeout(to);if(r.ok)j=await r.json()}catch(e){}

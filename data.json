@@ -55,6 +55,13 @@
    "note": "Final"
   },
   {
+   "team": "carroll",
+   "title": "Carroll 49, Walnut Grove 0",
+   "detail": "6A playoffs · 10 straight wins · Denton Guyer next",
+   "badge": "W",
+   "note": "Final"
+  },
+  {
    "team": "baylor",
    "title": "Baylor at Houston",
    "detail": "Football · ESPN2 · Houston favored by about 4.5",
@@ -92,7 +99,22 @@
     "Houston runs for about 209 yards a game, 15th in the country. Baylor's defense gives up just 18.3 points a game, 19th best.",
     "Houston won last year's game 31-24.",
     "Listen for coaching news. Reports say Jeff Traylor's deal with Baylor is close."
-   ]
+   ],
+   "party": {
+    "know": [
+     "It's the last game of the regular season for both teams.",
+     "Baylor is 6-5 and already going to a bowl. A seventh win means a better one.",
+     "Houston is 8-3, ranked No. 18 and 5-0 at home.",
+     "Baylor's offense scored 7 and 10 points in its last two games.",
+     "Reports say UTSA's Jeff Traylor is close to becoming Baylor's next coach."
+    ],
+    "players": [
+     "DJ Lagway, Baylor quarterback: 2,295 passing yards this season.",
+     "Houston's run game: about 209 yards a game, 15th in the country.",
+     "Baylor's defense: gives up 18.3 points a game, 19th best."
+    ],
+    "stat": "Houston's pass defense ranks 113th, so Baylor's best path is through the air."
+   }
   }
  ],
  "highlights": {
@@ -107,7 +129,8 @@
      "type": "espn",
      "id": "50607884"
     },
-    "page": "https://www.espn.com/video/clip/_/id/50607884"
+    "page": "https://www.espn.com/video/clip/_/id/50607884",
+    "kind": "play"
    },
    {
     "id": "hl-dal-phx",
@@ -711,6 +734,82 @@
     {
      "t": "Hoops recap (Baylor)",
      "u": "https://baylorbears.com/news/2026/11/27/mens-basketball-mbb-drops-88-69-contest-to-tcu-at-players-era-16"
+    }
+   ]
+  },
+  {
+   "key": "carroll",
+   "name": "Carroll Dragons",
+   "league": "Texas HS football · 6A",
+   "color": "#0b6b3a",
+   "record": "11-2",
+   "standing": "6A Division II regional final is next",
+   "headline": "Carroll wins 49-0 and is one step from the state semifinals",
+   "lede": "The Dragons shut out Prosper Walnut Grove 49-0 on Friday at Choctaw Stadium in Arlington. They led 35-0 at halftime. Next up is Denton Guyer in the regional final next week.",
+   "form": [
+    "W",
+    "W",
+    "W",
+    "W",
+    "W"
+   ],
+   "meter": {
+    "label": "Playoff path",
+    "text": "3 rounds down",
+    "mood": "good",
+    "note": "Wins over Weatherford (56-14), Midland (55-6) and Walnut Grove (49-0). Denton Guyer beat Aledo 27-21 to get here. Day and time for the regional final were not posted when this was written."
+   },
+   "stats": [
+    {
+     "n": "10",
+     "l": "Wins in a row.",
+     "hot": true
+    },
+    {
+     "n": "160-20",
+     "l": "Combined score in three playoff games."
+    },
+    {
+     "n": "125-3",
+     "l": "First-half score in those three games."
+    },
+    {
+     "n": "7-0",
+     "l": "District 4-6A record."
+    }
+   ],
+   "blocks": [
+    {
+     "h": "What happened",
+     "items": [
+      "Quarterback Hudson Tomcheck had 232 total yards and three touchdowns.",
+      "Carroll outgained Walnut Grove 338 yards to 66 in the first half.",
+      "Coach Lee Munn's team has built a big halftime lead in all three playoff games."
+     ]
+    },
+    {
+     "h": "What's next",
+     "items": [
+      "Denton Guyer in the Class 6A Division II regional final, next week.",
+      "Guyer got there by beating Aledo 27-21.",
+      "The state title games are at AT&T Stadium in Arlington."
+     ]
+    }
+   ],
+   "rivals": [
+    {
+     "name": "Denton Guyer",
+     "text": "Next opponent. Beat Aledo 27-21 in its regional semifinal."
+    }
+   ],
+   "links": [
+    {
+     "t": "Carroll cruises past Walnut Grove (Dallas Morning News via Yahoo)",
+     "u": "https://sports.yahoo.com/high-school-sports/articles/southlake-carroll-master-quick-draw-002122483.html"
+    },
+    {
+     "t": "Carroll on MaxPreps",
+     "u": "https://www.maxpreps.com/tx/southlake/southlake-carroll-dragons/football/"
     }
    ]
   }
@@ -1401,102 +1500,119 @@
    "start": "2026-11-28T11:00:00-06:00",
    "game": "Michigan at Ohio State",
    "tv": "FOX",
-   "why": "The biggest rivalry in the sport."
+   "why": "The biggest rivalry in the sport.",
+   "watch": 9
   },
   {
    "start": "2026-11-28T11:00:00-06:00",
    "game": "Notre Dame at Syracuse",
    "tv": "",
-   "why": "Notre Dame is No. 4."
+   "why": "Notre Dame is No. 4.",
+   "watch": 5
   },
   {
    "start": "2026-11-28T19:30:00-06:00",
    "game": "76ers at Rockets",
    "tv": "",
-   "why": "The East's best team visits Houston."
+   "why": "The East's best team visits Houston.",
+   "watch": 6
   },
   {
    "start": "2026-11-28T20:30:00-06:00",
    "game": "Baylor at Houston",
    "tv": "ESPN2",
-   "mine": true
+   "mine": true,
+   "watch": 8
   },
   {
    "start": "2026-11-29T12:00:00-06:00",
    "game": "Giants at Colts",
    "tv": "FOX",
-   "why": "Cowboys fans want a Colts win."
+   "why": "Cowboys fans want a Colts win.",
+   "watch": 5
   },
   {
    "start": "2026-11-29T12:00:00-06:00",
    "game": "Ravens at Texans",
-   "tv": "CBS"
+   "tv": "CBS",
+   "watch": 6
   },
   {
    "start": "2026-11-29T15:00:00-06:00",
    "game": "Celtics at Spurs",
-   "tv": ""
+   "tv": "",
+   "watch": 6
   },
   {
    "start": "2026-11-29T15:25:00-06:00",
    "game": "Seahawks at 49ers",
    "tv": "FOX",
-   "why": "Seattle is the Cowboys' next opponent."
+   "why": "Seattle is the Cowboys' next opponent.",
+   "watch": 7
   },
   {
    "start": "2026-11-29T19:20:00-06:00",
    "game": "Raiders at Browns",
    "tv": "NBC",
-   "why": "Sunday Night Football."
+   "why": "Sunday Night Football.",
+   "watch": 4
   },
   {
    "start": "2026-11-30T19:00:00-06:00",
    "game": "Celtics at Mavericks",
    "tv": "",
-   "mine": true
+   "mine": true,
+   "watch": 8
   },
   {
    "start": "2026-11-30T19:15:00-06:00",
    "game": "Panthers at Buccaneers",
    "tv": "",
-   "why": "Monday Night Football."
+   "why": "Monday Night Football.",
+   "watch": 5
   },
   {
    "start": "2026-12-02T19:00:00-06:00",
    "game": "Magic at Mavericks",
    "tv": "",
-   "mine": true
+   "mine": true,
+   "watch": 7
   },
   {
    "start": "2026-12-03T19:15:00-06:00",
    "game": "Chiefs at Rams",
    "tv": "",
-   "why": "Thursday Night Football."
+   "why": "Thursday Night Football.",
+   "watch": 7
   },
   {
    "start": "2026-12-04T19:00:00-06:00",
    "game": "Texas Tech vs Utah",
    "tv": "",
-   "why": "Big 12 Championship."
+   "why": "Big 12 Championship.",
+   "watch": 8
   },
   {
    "start": "2026-12-05T11:00:00-06:00",
    "game": "Memphis at Baylor (hoops)",
    "tv": "",
-   "mine": true
+   "mine": true,
+   "watch": 6
   },
   {
    "start": "2026-12-05T15:00:00-06:00",
    "game": "Texas vs Georgia",
    "tv": "",
-   "why": "SEC Championship."
+   "why": "SEC Championship.",
+   "watch": 9
   },
   {
    "start": "2026-12-07T19:15:00-06:00",
    "game": "Cowboys at Seahawks",
    "tv": "ABC",
    "mine": true,
-   "why": "Monday Night Football."
+   "why": "Monday Night Football.",
+   "watch": 9
   }
  ],
  "texas": [
@@ -1706,6 +1822,18 @@
   {
    "t": "SI: Baylor bowl projections",
    "u": "https://www.si.com/college/baylor/football/baylor-football-bowl-projections-houston-and-memphis-are-the-leading-destinations"
+  },
+  {
+   "t": "Texas HS playoff regional semifinal scores (Yahoo Sports)",
+   "u": "https://sports.yahoo.com/high-school-sports/articles/texas-high-school-football-playoff-124457893.html"
+  },
+  {
+   "t": "Southlake Carroll beats Walnut Grove 49-0 (Dallas Morning News via Yahoo)",
+   "u": "https://sports.yahoo.com/high-school-sports/articles/southlake-carroll-master-quick-draw-002122483.html"
+  },
+  {
+   "t": "Magic notes (NBA.com)",
+   "u": "https://www.nba.com/magic/news/magic-four-point-play-follow-up-vs-bucks-20261114"
   }
  ],
  "log": {
@@ -1725,6 +1853,59 @@
   },
   "debates": [
    "Should Dallas have gone for it on 4th-and-1 against the Eagles?"
+  ],
+  "learned": [
+   "Orlando Magic"
   ]
- }
+ },
+ "learn": {
+  "league": "NBA",
+  "team": "Orlando Magic",
+  "record": "",
+  "n": "1 of 62",
+  "star": "Franz Wagner. He scored 30 or more in four straight games this month, capped by 35 against the Bucks.",
+  "coach": "Sean Sweeney, in his first season as head coach.",
+  "story": "Defense is their identity. During one stretch this month, opponents got fewer shots near the rim against Orlando than against any other team.",
+  "say": "The Magic win with defense, and Franz Wagner is on a scoring tear.",
+  "fact": "They visit the Mavericks on Wednesday, so you'll see them this week."
+ },
+ "picks": [
+  {
+   "id": "2026-11-28-baylor-houston",
+   "start": "2026-11-28T20:30:00-06:00",
+   "a": "Baylor",
+   "b": "Houston",
+   "fav": "Houston",
+   "line": "Houston by about 4.5"
+  },
+  {
+   "id": "2026-11-30-celtics-mavs",
+   "start": "2026-11-30T19:00:00-06:00",
+   "a": "Celtics",
+   "b": "Mavs",
+   "fav": "",
+   "line": "No line yet"
+  }
+ ],
+ "pickResults": {},
+ "comebacks": [
+  {
+   "they": "The Cowboys' season is over.",
+   "you": "Almost. They're 5-7 and the playoff odds are around 8 to 12 percent. They'd likely have to win all five games left and get help."
+  },
+  {
+   "they": "The Mavs can't win without Kyrie.",
+   "you": "They just won a fifth straight without him. Flagg scored 34 and they erased a 21-point hole in Phoenix."
+  },
+  {
+   "they": "Nobody is stopping Carroll.",
+   "you": "They've won 10 straight and outscored three playoff teams 160-20. Denton Guyer in the regional final is the real test."
+  }
+ ],
+ "glossary": [
+  {
+   "term": "the NBA Cup",
+   "text": "A mini tournament inside the NBA regular season. Group games in November decide who moves on."
+  }
+ ]
 }

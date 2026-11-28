@@ -18,6 +18,22 @@ else:
         if not x.get('title') or not x.get('why'): errs.append(f'highlights.clips[{i}] needs title and why')
         if x.get('page') and not str(x['page']).startswith('https://'): errs.append(f'highlights.clips[{i}].page must be https')
     if not any(_src(x.get('src')) for x in _f): errs.append('highlights.feeds needs at least one valid feed (copy from yesterday)')
+_l=d.get('learn')
+if not (isinstance(_l,dict) and _l.get('team') and _l.get('star')): errs.append('learn: needs team, star, coach, story')
+_p=d.get('picks')
+if not isinstance(_p,list): errs.append('picks must be a list (may be empty)')
+else:
+    for i,x in enumerate(_p):
+        if not (x.get('id') and x.get('a') and x.get('b') and x.get('start')): errs.append(f'picks[{i}] needs id, start, a, b')
+        if x.get('fav') not in ('',None,x.get('a'),x.get('b')): errs.append(f'picks[{i}].fav must equal a or b exactly, or be ""')
+if not isinstance(d.get('pickResults',{}),dict): errs.append('pickResults must be an object')
+_cb=d.get('comebacks')
+if not (isinstance(_cb,list) and len(_cb)>=2 and all(x.get('they') and x.get('you') for x in _cb)): errs.append('comebacks: at least 2 items with they and you')
+if not isinstance(d.get('glossary'),list): errs.append('glossary must be a list')
+for i,x in enumerate(d.get('tv',[])):
+    w=x.get('watch')
+    if w is not None and not (isinstance(w,(int,float)) and 1<=w<=10): errs.append(f'tv[{i}].watch must be 1 to 10')
+if 'carroll' not in [t.get('key') for t in d.get('teams',[])]: errs.append('teams must include carroll (Southlake Carroll Dragons)')
 if len(d.get('top5',[]))!=5: errs.append('top5 must have 5')
 if [t.get('key') for t in d.get('teams',[])][:3]!=['cowboys','mavs','baylor']: errs.append('teams must be cowboys,mavs,baylor')
 def walk(o,p=''):
