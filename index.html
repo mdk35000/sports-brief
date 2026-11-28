@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>Clip test · Daily Sports Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sky:#4fb3e8; --ink:light-dark(#10223a,#eaf2fb); --page:light-dark(#f4f8fc,#0c1626);
+    --card:light-dark(#ffffff,#14233a); --line:light-dark(#d9e4ef,#24364f);
+    --muted:light-dark(#5a6b80,#9db0c7); --orange:#ff7a1a;
+    --good:light-dark(#0f7a43,#4fd18b); --bad:light-dark(#b3261e,#ff8a80);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+  header{background:var(--sky);color:#10223a;padding:calc(18px + env(safe-area-inset-top)) 18px 20px}
+  header p{margin:0;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+  h1{font:600 28px/1.15 Outfit,system-ui,sans-serif;margin:4px 0 6px;text-wrap:balance}
+  header span{font-size:15px}
+  main{max-width:640px;margin:0 auto;padding:16px 14px 48px}
+  .how{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:12px;padding:12px 14px;margin-bottom:18px;font-size:15px}
+  .how b{font-weight:600}
+  .clip{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:18px}
+  .top{display:flex;gap:12px;align-items:center;padding:12px 14px}
+  .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--page);display:grid;place-items:center;font:600 17px Outfit,system-ui,sans-serif}
+  h2{font:600 17px/1.25 Outfit,system-ui,sans-serif;margin:0}
+  .top small{display:block;color:var(--muted);font-size:13px}
+  .frame{position:relative;aspect-ratio:16/9;background:#000}
+  .frame iframe,.frame>div{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .st{padding:9px 14px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);min-height:40px}
+  .st.ok{color:var(--good);font-weight:600}
+  .st.no{color:var(--bad);font-weight:600}
+  footer{color:var(--muted);font-size:13px;text-align:center;padding:4px 14px 0}
+</style>
+</head>
+<body>
+<header>
+  <p>Daily Sports Brief</p>
+  <h1>Clip test</h1>
+  <span>Four videos. Tap play on each one.</span>
+</header>
+<main>
+  <div class="how"><b>What to do:</b> Brick your phone, open this page in Safari, and tap play on all four. Then tell Claude which numbers played, like “1 and 3 yes, 2 and 4 no.”</div>
+
+  <section class="clip">
+    <div class="top"><div class="n">1</div><div><h2>Mavericks vs. Suns highlights</h2><small>ESPN player · NBA</small></div></div>
+    <div class="frame"><iframe src="https://www.espn.com/core/video/iframe?id=50618749&endcard=false" title="Mavericks vs. Suns highlights" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+    <div class="st">ESPN can't report back. Just tell Claude if it played.</div>
+  </section>
+
+  <section class="clip">
+    <div class="top"><div class="n">2</div><div><h2>Broncos vs. Steelers highlights</h2><small>ESPN player · NFL</small></div></div>
+    <div class="frame"><iframe src="https://www.espn.com/core/video/iframe?id=50615648&endcard=false" title="Broncos vs. Steelers highlights" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+    <div class="st">ESPN can't report back. Just tell Claude if it played.</div>
+  </section>
+
+  <section class="clip">
+    <div class="top"><div class="n">3</div><div><h2>NBA’s newest videos</h2><small>YouTube player · official NBA channel</small></div></div>
+    <div class="frame"><div id="yt3"></div></div>
+    <div class="st" id="st3">Loading the player…</div>
+  </section>
+
+  <section class="clip">
+    <div class="top"><div class="n">4</div><div><h2>NFL’s newest videos</h2><small>YouTube player · official NFL channel</small></div></div>
+    <div class="frame"><div id="yt4"></div></div>
+    <div class="st" id="st4">Loading the player…</div>
+  </section>
+
+  <footer>Test page. The real brief moves here once the clips are proven.</footer>
+</main>
+<script>
+  var LISTS={yt3:'UUWJ2lWNubArHWmf3FIHbfcQ',yt4:'UUDVYQ4Zhbm3S2dlz7P1GBDg'};
+  function say(id,text,cls){var el=document.getElementById('st'+id.slice(2));el.textContent=text;el.className='st'+(cls?' '+cls:'')}
+  function onYouTubeIframeAPIReady(){
+    Object.keys(LISTS).forEach(function(id){
+      new YT.Player(id,{
+        width:'100%',height:'100%',
+        playerVars:{listType:'playlist',list:LISTS[id],playsinline:1,rel:0,modestbranding:1},
+        events:{
+          onReady:function(){say(id,'Player loaded. Tap play.')},
+          onStateChange:function(e){
+            if(e.data===1)say(id,'Playing. This one works.','ok');
+            else if(e.data===3)say(id,'Starting…');
+          },
+          onError:function(e){
+            var why=(e.data===101||e.data===150)?'The channel does not allow playing here':'YouTube could not play it';
+            say(id,why+' (code '+e.data+').','no');
+          }
+        }
+      });
+    });
+  }
+  setTimeout(function(){
+    ['yt3','yt4'].forEach(function(id){
+      var el=document.getElementById('st'+id.slice(2));
+      if(el.textContent.indexOf('Loading')===0)say(id,'The YouTube player never loaded. It may be blocked.','no');
+    });
+  },12000);
+</script>
+<script src="https://www.youtube.com/iframe_api" async></script>
+</body>
+</html>
