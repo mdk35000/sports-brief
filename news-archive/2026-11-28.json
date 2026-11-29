@@ -1,0 +1,423 @@
+{
+ "build": "2026-11-28T14:45:29-06:00",
+ "edition": "Saturday edition",
+ "lead": {
+  "kicker": "Holiday shopping",
+  "h": "Shoppers set an online Black Friday record despite tight budgets",
+  "dek": "Americans spent $13.1 billion online on Black Friday, 11% more than last year and above forecasts, Adobe data showed, while visits to physical stores fell 2.2%.",
+  "why": "Prices are rising about 3.8% a year, so holiday spending is an early read on how family budgets are holding up.",
+  "src": "Reuters via The Detroit News",
+  "url": "https://www.detroitnews.com/story/business/retail/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-u-s/92992601007/"
+ },
+ "top": [
+  {
+   "id": "thanksgiving-storm",
+   "h": "Power returns after the Thanksgiving storm, and the parade finally marches",
+   "text": "About 260,000 customers still lacked power Friday evening, down from a peak near 940,000 on Thanksgiving. New York held the 100th Macy's parade Saturday, two days late, after its first weather postponement.",
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/much-country-thanksgiving-featured-nasty-weather-rcna611521",
+   "since": "2026-11-28"
+  },
+  {
+   "id": "wall-street-week",
+   "h": "Wall Street posts its biggest weekly gain since May 2025",
+   "text": "Stocks jumped in Friday's short session, and the S&P 500 ended the week up 5.6%, the market's best week since May 2025, a market report said. The main indexes are still headed for a second straight losing month.",
+   "src": "Investrade market review",
+   "url": "https://investrade.com/market-review-november-27-2026/",
+   "since": "2026-11-28"
+  },
+  {
+   "id": "tariffs-14-partners",
+   "h": "White House proposes new import taxes on 14 trading partners",
+   "text": "The U.S. trade office proposed tariffs of up to 40% on Chinese goods, up to 35% on Vietnam's and 20% or 25% on others, including the European Union and Japan; none would start before next year. Officials say they protect American factories; economists warn they can raise prices.",
+   "src": "BBC News",
+   "url": "https://www.bbc.com/news/articles/c893r9ke5p97o",
+   "since": "2026-11-28"
+  },
+  {
+   "id": "nvidia-huang-return",
+   "h": "Trump says he pushed Nvidia's board to bring back its CEO",
+   "text": "Jensen Huang is running Nvidia again after 11 days out over reports about personal relationships, including one with a woman suspected of spying for China; President Trump told CNBC of the board, “And I convinced them.” Critics say such choices belong to boards and shareholders; the White House says its business dealings protect national security.",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/11/28/trump-jensen-huang-nvidia-intervention/",
+   "since": "2026-11-28"
+  },
+  {
+   "id": "iran-gulf-blockade",
+   "h": "U.S. disables a cargo ship as the standoff with Iran drags on",
+   "text": "The U.S. military said it disabled a commercial ship Thursday that tried to run its naval blockade of Iran's ports; the crew was unhurt. Talks to end the war that began in February remain stalled.",
+   "src": "ABC News",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
+   "since": "2026-11-28"
+  }
+ ],
+ "markets": {
+  "asof": "Friday's close (trading ended early). Mortgage rate is Freddie Mac's weekly average from Nov. 25; bitcoin is Saturday midday.",
+  "rows": [
+   {
+    "name": "S&P 500",
+    "val": "7,297.49",
+    "chg": "+1.6%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow",
+    "val": "50,774.94",
+    "chg": "+1.2%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "val": "24,129.50",
+    "chg": "+2.3%",
+    "dir": "up"
+   },
+   {
+    "name": "10-year Treasury",
+    "val": "4.93%",
+    "chg": "+0.08 pt",
+    "dir": "up"
+   },
+   {
+    "name": "30-year mortgage",
+    "val": "7.21%",
+    "chg": "-0.07 pt",
+    "dir": "down"
+   },
+   {
+    "name": "Oil (WTI)",
+    "val": "$82.82",
+    "chg": "-1.0%",
+    "dir": "down"
+   },
+   {
+    "name": "Bitcoin",
+    "val": "$59,508",
+    "chg": "-0.6%",
+    "dir": "down"
+   }
+  ],
+  "note": "Technology and chip stocks led Friday's rebound after a rough November. Gold, silver and copper also climbed."
+ },
+ "sections": [
+  {
+   "key": "business",
+   "name": "Business and economy",
+   "items": [
+    {
+     "id": "trade-gap-october",
+     "h": "The U.S. bought far more than it sold in October",
+     "text": "The goods trade deficit, the gap between imports and exports, widened 10.7% to $149.5 billion, more than forecasters expected.",
+     "src": "Investrade market review",
+     "url": "https://investrade.com/market-review-november-27-2026/",
+     "since": "2026-11-28"
+    },
+    {
+     "id": "jobs-report-fed",
+     "h": "Friday's jobs report could shape the Fed's next move",
+     "text": "Analysts expect about 90,000 new jobs for November, down from 165,000 in October. The Federal Reserve meets Dec. 8 and 9, and a strong report could add pressure for another interest-rate increase, a CMC Markets analyst wrote.",
+     "src": "CMC Markets",
+     "url": "https://www.cmcmarkets.com/en-ie/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings",
+     "since": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "key": "us",
+   "name": "U.S.",
+   "items": [
+    {
+     "id": "iowa-lead-azide",
+     "h": "First tests find no lead in water after Iowa blast",
+     "text": "The EPA said early lab results show no rise in lead in water near the Army plant in Middletown, Iowa, where crews detonated about five tons of unstable explosive Wednesday. More results are coming, and Gov.-elect Rob Sand wants an investigation.",
+     "src": "NPR",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+     "since": "2026-11-28"
+    },
+    {
+     "id": "democratic-attorneys-general",
+     "h": "Democrats will soon hold most state attorney general offices",
+     "text": "Voters flipped the job in Georgia, Iowa, Kansas, Ohio and Texas, where Democrat Nathan Johnson will replace Ken Paxton. Democrats say they will focus on costs and on challenging the Trump administration; the Republican attorneys general group called it the party's worst election since 1974.",
+     "src": "NPR",
+     "url": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
+     "since": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "name": "World",
+   "items": [
+    {
+     "id": "afghanistan-school-blast",
+     "h": "Explosion at an Afghan school kills 10",
+     "text": "A blast at a school in Kunar province Saturday killed 10 people and hurt 110, most of them children. Officials say it appears to have started at a neighboring storage site for mining explosives.",
+     "src": "AP via NPR",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+     "since": "2026-11-28"
+    },
+    {
+     "id": "cop31-no-deal",
+     "h": "U.N. climate summit ends without an agreement",
+     "text": "Talks in Antalya, Turkey, broke down over whether the final text should mention fossil fuels. Several countries and the European Union would not accept a proposal without it.",
+     "src": "NPR",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+     "since": "2026-11-28"
+    },
+    {
+     "id": "gaza-msf-strike",
+     "h": "Aid group says Israeli strike killed two of its guards in Gaza",
+     "text": "Doctors Without Borders said Friday's strike hit one of its clearly marked clinics. Israel's military confirmed the strike and said both men were Hamas members.",
+     "src": "ABC News",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
+     "since": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "key": "tech",
+   "name": "Tech and AI",
+   "items": [
+    {
+     "id": "spacex-orbital-data-centers",
+     "h": "FCC clears SpaceX plan for up to 1 million data-center satellites",
+     "text": "Regulators on Wednesday approved SpaceX's plan to put AI computers into orbit, with the first due by 2033. Some scientists doubt it can work, citing cost and environmental concerns.",
+     "src": "AP via NPR",
+     "url": "https://www.npr.org/2026/11/26/g-s1-155940/fcc-spacex-satellites-data-centers-in-space",
+     "since": "2026-11-28"
+    },
+    {
+     "id": "ai-shopping-agents",
+     "h": "AI shopping helpers face their first big holiday test",
+     "text": "Adobe says visits from chatbots and AI browsers turned into purchases 68% more effectively than a year ago. The Guardian reports some retailers are pairing up with tools such as Meta's Muse while smaller firms wait and see.",
+     "src": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse",
+     "since": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "key": "texas",
+   "name": "Texas and DFW",
+   "items": [
+    {
+     "id": "mavericks-arena-vote",
+     "h": "Dallas council could vote Tuesday on a Mavericks arena deal",
+     "text": "Council members meet privately at 1 p.m. Tuesday on a project tied to a new arena, then may vote to let the city manager negotiate agreements, including a lease. The team wants it open by 2031, when its current lease ends.",
+     "src": "NBC 5 Dallas-Fort Worth",
+     "url": "https://www.nbcdfw.com/news/sports/dallas-mavericks/dallas-city-council-vote-deal-new-arena-mavs-search/4110891/",
+     "since": "2026-11-28"
+    },
+    {
+     "id": "tsmc-brazos-county",
+     "h": "Chip giant TSMC seeks a Texas tax break for a $22.6 billion plant",
+     "text": "TSMC confirmed it applied for a property-tax break for a possible chip factory in Brazos County and said the plan is still being evaluated. Reuters reported the plant could create up to 2,099 jobs.",
+     "src": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/26/2003868388",
+     "since": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "key": "realestate",
+   "name": "Real estate and housing",
+   "items": [
+    {
+     "id": "mortgage-rates-weekly",
+     "h": "Mortgage rates ease a little, to 7.21%",
+     "text": "Freddie Mac's weekly average for a 30-year fixed loan fell from 7.28% to 7.21%. A year ago it was 6.23%.",
+     "src": "Freddie Mac",
+     "url": "https://www.globenewswire.com/news-release/2026/11/25/3410486/0/en/mortgage-rates-dip-to-7-21.html",
+     "since": "2026-11-28"
+    },
+    {
+     "id": "new-home-sales-october",
+     "h": "New-home sales jump as builders trim prices",
+     "text": "Sales of new homes rose 14.2% in October to an annual pace of 701,000, the fastest this year, with all of the gain in the South. The median price slipped to $392,600, down 3.2% from a year ago.",
+     "src": "Realtor.com",
+     "url": "https://www.realtor.com/research/new-home-sales-october-2026/",
+     "since": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "forYou": {
+  "title": "For your business",
+  "items": [
+   {
+    "id": "tad-board-runoff",
+    "h": "Early voting starts Monday for two Tarrant Appraisal District seats",
+    "text": "Runoffs for Place 1 (Rebecca Hardy and Byron Haynes) and Place 2 (Cary Cheshire and Ambika Sharma) are Dec. 12; early voting runs Nov. 30 to Dec. 8. The candidates differ on how often homes should be reappraised: yearly, every two years as now, or every five.",
+    "src": "Fort Worth Report",
+    "url": "https://fortworthreport.org/2026/11/27/early-voting-opens-nov-30-for-tarrant-appraisal-district-runoff-election/",
+    "since": "2026-11-28",
+    "why": "The board sets the appraisal schedule and hires the chief appraiser, so Tarrant County property owners may want to watch who wins."
+   },
+   {
+    "id": "texas-property-tax-plans",
+    "h": "Texas Democrats sketch a different property-tax approach",
+    "text": "Democratic lawmakers are weighing more homeowner breaks, direct relief for the state's 4.1 million renters and more state money for schools, The Texas Tribune reported this week. Any plan must pass the Republican-led Senate, and the expected surplus is smaller than before.",
+    "src": "The Texas Tribune",
+    "url": "https://www.texastribune.org/2026/11/23/texas-democrats-property-taxes-relief/",
+    "since": "2026-11-28",
+    "why": "Changes to exemptions and school tax rates change what owners owe, so property investors may want to follow the bills when the Legislature opens Jan. 12."
+   },
+   {
+    "id": "hb-1285-flood-disclosure",
+    "h": "Filed bill would add flood costs to Texas seller disclosures",
+    "text": "House Bill 1285, filed Nov. 24, would make home sellers state their flood insurance premium and report uninsured flood repairs, erosion and wetlands, The Texas Dispatch reports. It would cover contracts signed on or after Sept. 1, 2027.",
+    "src": "The Texas Dispatch",
+    "url": "https://thetexasdispatch.com/hb-1285-texas-seller-disclosure-flood-insurance-premium/",
+    "since": "2026-11-28",
+    "why": "It is only a filed bill, but people who buy, sell or close on Texas homes may want to track changes to this standard form."
+   },
+   {
+    "id": "manufactured-housing-report",
+    "h": "Report maps where factory-built homes could spread next",
+    "text": "A Realtor.com study says a federal law passed in June lets manufactured homes be built without a permanent steel frame and treated like regular houses for loans, titles and taxes. It notes only about 17% of zoned land clearly allows manufactured-home communities.",
+    "src": "Realtor.com",
+    "url": "https://www.realtor.com/news/trends/why-the-northeast-could-lead-a-factory-built-housing-boom/",
+    "since": "2026-11-28",
+    "why": "Owners of manufactured homes and parks may want to watch how lenders, title offices and zoning boards apply the new rules."
+   }
+  ]
+ },
+ "week": [
+  {
+   "d": "Mon",
+   "text": "Cyber Monday; Adobe expects a record $15.1 billion online. Early voting opens in the Tarrant Appraisal District runoff."
+  },
+  {
+   "d": "Tue",
+   "text": "Dallas council's closed session on the Mavericks arena, 1 p.m. Factory survey and job-openings data, 9 a.m."
+  },
+  {
+   "d": "Wed",
+   "text": "Salesforce and Snowflake report earnings after the close."
+  },
+  {
+   "d": "Thu",
+   "text": "Kroger and Dollar General report, a check on everyday spending."
+  },
+  {
+   "d": "Fri",
+   "text": "November jobs report, 7:30 a.m."
+  }
+ ],
+ "say": [
+  "Black Friday online spending hit a record $13.1 billion, about 11% more than last year, according to Adobe.",
+  "The Macy's parade was held on a Saturday this year after a storm forced its first weather postponement.",
+  "The average 30-year mortgage rate is 7.21%, about a full point higher than a year ago."
+ ],
+ "sources": [
+  {
+   "t": "Reuters via The Detroit News: Black Friday online spending",
+   "u": "https://www.detroitnews.com/story/business/retail/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-u-s/92992601007/"
+  },
+  {
+   "t": "NBC News: Thanksgiving storm and power outages",
+   "u": "https://www.nbcnews.com/news/us-news/much-country-thanksgiving-featured-nasty-weather-rcna611521"
+  },
+  {
+   "t": "Euronews: Macy's parade held Saturday",
+   "u": "https://www.euronews.com/2026/11/28/new-york-city-macys-100th-thanksgiving-day-parade-takes-place-after-historic-weather-delay"
+  },
+  {
+   "t": "NPR: Thanksgiving weather and the postponed parade",
+   "u": "https://www.npr.org/2026/11/27/nx-s1-6054884/thanksgiving-weather-black-friday"
+  },
+  {
+   "t": "Investrade: market review for Nov. 27",
+   "u": "https://investrade.com/market-review-november-27-2026/"
+  },
+  {
+   "t": "JBizNews: Friday's index closes",
+   "u": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
+  },
+  {
+   "t": "BBC News: new U.S. tariff proposals",
+   "u": "https://www.bbc.com/news/articles/c893r9ke5p97o"
+  },
+  {
+   "t": "Fortune: Trump and Nvidia's board",
+   "u": "https://fortune.com/2026/11/28/trump-jensen-huang-nvidia-intervention/"
+  },
+  {
+   "t": "ABC News: Iran and Gaza live updates",
+   "u": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+  },
+  {
+   "t": "CMC Markets: the week ahead",
+   "u": "https://www.cmcmarkets.com/en-ie/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings"
+  },
+  {
+   "t": "Stock Titan: earnings and data calendar",
+   "u": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026"
+  },
+  {
+   "t": "Investing.com: bitcoin",
+   "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180"
+  },
+  {
+   "t": "NPR: EPA test results in Iowa",
+   "u": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing"
+  },
+  {
+   "t": "NPR: Democratic attorneys general",
+   "u": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas"
+  },
+  {
+   "t": "AP via NPR: Afghanistan school explosion",
+   "u": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+  },
+  {
+   "t": "NPR: COP31 climate talks",
+   "u": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart"
+  },
+  {
+   "t": "AP via NPR: FCC and SpaceX satellites",
+   "u": "https://www.npr.org/2026/11/26/g-s1-155940/fcc-spacex-satellites-data-centers-in-space"
+  },
+  {
+   "t": "The Guardian: retailers and AI shopping assistants",
+   "u": "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse"
+  },
+  {
+   "t": "NBC 5 Dallas-Fort Worth: Mavericks arena vote",
+   "u": "https://www.nbcdfw.com/news/sports/dallas-mavericks/dallas-city-council-vote-deal-new-arena-mavs-search/4110891/"
+  },
+  {
+   "t": "Taipei Times: TSMC Texas tax application",
+   "u": "https://www.taipeitimes.com/News/biz/archives/2026/11/26/2003868388"
+  },
+  {
+   "t": "Freddie Mac: weekly mortgage rates",
+   "u": "https://www.globenewswire.com/news-release/2026/11/25/3410486/0/en/mortgage-rates-dip-to-7-21.html"
+  },
+  {
+   "t": "Realtor.com: October new-home sales",
+   "u": "https://www.realtor.com/research/new-home-sales-october-2026/"
+  },
+  {
+   "t": "Fort Worth Report: Tarrant Appraisal District runoff",
+   "u": "https://fortworthreport.org/2026/11/27/early-voting-opens-nov-30-for-tarrant-appraisal-district-runoff-election/"
+  },
+  {
+   "t": "The Texas Tribune: Democrats and property taxes",
+   "u": "https://www.texastribune.org/2026/11/23/texas-democrats-property-taxes-relief/"
+  },
+  {
+   "t": "The Texas Dispatch: House Bill 1285",
+   "u": "https://thetexasdispatch.com/hb-1285-texas-seller-disclosure-flood-insurance-premium/"
+  },
+  {
+   "t": "Texas Legislature Online: HB 1285 history",
+   "u": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1285"
+  },
+  {
+   "t": "Realtor.com: manufactured housing report",
+   "u": "https://www.realtor.com/news/trends/why-the-northeast-could-lead-a-factory-built-housing-boom/"
+  }
+ ],
+ "sourceNote": "Summaries are written fresh each morning from the linked sources. Tap a source to read the full story."
+}
