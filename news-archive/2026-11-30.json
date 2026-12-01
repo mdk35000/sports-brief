@@ -1,0 +1,447 @@
+{
+ "build": "2026-11-30T05:26:05-06:00",
+ "edition": "Monday edition",
+ "lead": {
+  "kicker": "Spain election",
+  "h": "Spain's conservatives and far right win, ending Sánchez's eight years in power",
+  "dek": "With nearly all votes counted, the conservative Popular Party won 132 of 350 seats and the far-right Vox 52 in Sunday's election, enough together to govern, and Prime Minister Pedro Sánchez conceded.",
+  "why": "It would put a far-right party in Spain's national government for the first time since 1975, and Sánchez has been one of President Trump's loudest critics in Europe.",
+  "src": "AP",
+  "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"
+ },
+ "top": [
+  {
+   "id": "nvidia-huang-hearings",
+   "h": "Nvidia's chief faces Congress this week over ties to a suspected spy",
+   "text": "Jensen Huang, reinstated last week at President Trump's urging, appears privately before three House committees Tuesday and publicly before the Senate Banking Committee Thursday. Lawmakers plan to ask about his reported relationship with a woman U.S. officials suspect of spying for China; China denies she was a spy.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+   "since": "2026-11-30"
+  },
+  {
+   "id": "iran-gulf-blockade",
+   "h": "Iran reports another tanker blast in the Strait of Hormuz; U.S. says routes are clear",
+   "text": "Iran's Revolutionary Guard said Monday a third tanker hit a mine on the southern route that the U.S. Navy oversees. U.S. Central Command said Sunday it struck an Iranian unmanned boat trying to lay mines and that the main routes remain clear.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+   "since": "2026-11-28"
+  },
+  {
+   "id": "israel-coalition",
+   "h": "Netanyahu's unity talks with his rival end without a deal",
+   "text": "A two-hour meeting Sunday between Prime Minister Benjamin Netanyahu and Gadi Eisenkot produced no agreement, and no more meetings are planned, the AP reports. Eisenkot has until Friday to form a government or ask for more time.",
+   "src": "AP",
+   "url": "https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb",
+   "since": "2026-11-29"
+  },
+  {
+   "id": "duterte-icc-trial",
+   "h": "Former Philippine president Duterte pleads not guilty as his trial opens",
+   "text": "Rodrigo Duterte, 81, faces three counts of crimes against humanity at the International Criminal Court over killings during his anti-drug campaigns from 2011 to 2019. His lawyers say the campaign was lawful.",
+   "src": "CNN",
+   "url": "https://www.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk",
+   "since": "2026-11-30"
+  },
+  {
+   "id": "fort-hood-execution",
+   "h": "Fort Hood gunman asks a court to stop Thursday's execution",
+   "text": "Nidal Hasan, sentenced to death for killing 13 people at the Texas Army post in 2009, was due in a Kansas federal court Monday. It would be the U.S. military's first execution since 1961; the Justice Department calls his request meritless.",
+   "src": "AP",
+   "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-443201f980dbeb3b5a81c2230861853b",
+   "since": "2026-11-30"
+  }
+ ],
+ "markets": {
+  "asof": "Friday's close (trading ended early). Mortgage rate is Freddie Mac's weekly average from Nov. 25; bitcoin is Monday morning.",
+  "rows": [
+   {
+    "name": "S&P 500",
+    "val": "7,297.49",
+    "chg": "+1.6%",
+    "dir": "up"
+   },
+   {
+    "name": "Dow",
+    "val": "50,774.94",
+    "chg": "+1.2%",
+    "dir": "up"
+   },
+   {
+    "name": "Nasdaq",
+    "val": "24,129.50",
+    "chg": "+2.3%",
+    "dir": "up"
+   },
+   {
+    "name": "10-year Treasury",
+    "val": "4.93%",
+    "chg": "+0.08 pt",
+    "dir": "up"
+   },
+   {
+    "name": "30-year mortgage",
+    "val": "7.21%",
+    "chg": "-0.07 pt",
+    "dir": "down"
+   },
+   {
+    "name": "Oil (WTI)",
+    "val": "$82.82",
+    "chg": "-1.0%",
+    "dir": "down"
+   },
+   {
+    "name": "Bitcoin",
+    "val": "$59,703",
+    "chg": "+1.1%",
+    "dir": "up"
+   }
+  ],
+  "note": "Stock futures rose early Monday, but all three indexes are still down for November, CNBC reports. Oil traded near $84 Monday morning and is on track to fall about 20% this month."
+ },
+ "sections": [
+  {
+   "key": "business",
+   "name": "Business and economy",
+   "items": [
+    {
+     "id": "tesla-spacex-merger",
+     "h": "SpaceX and Tesla are close to a merger, the Journal reports",
+     "text": "Elon Musk's two companies have discussed an all-stock deal and could agree by year-end or soon after, The Wall Street Journal reported Sunday. Musk said in October that both boards had formed special committees to study a combination.",
+     "src": "Investing.com via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html",
+     "since": "2026-11-30"
+    },
+    {
+     "id": "holiday-sales",
+     "h": "Cyber Monday may top $15 billion online for the first time",
+     "text": "Adobe expects U.S. online sales today to pass $15 billion, about 6% more than last year, after a record $13.1 billion on Black Friday. The National Retail Federation and Mastercard say higher prices account for about half of this year's expected growth in holiday sales.",
+     "src": "AP via ET Retail",
+     "url": "https://retail.economictimes.indiatimes.com/news/e-commerce/cyber-monday-could-set-a-daily-online-spending-record-as-shoppers-try-to-snag-more-discounts/136284809",
+     "since": "2026-11-28"
+    },
+    {
+     "id": "jobs-report-fed",
+     "h": "Friday's jobs report comes days before the Fed decides on rates",
+     "text": "Forecasts point to about 90,000 new jobs in November, with unemployment holding at 4.1%, CNBC reports. The Federal Reserve announces its next interest-rate decision Dec. 9.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
+     "since": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "key": "us",
+   "name": "U.S.",
+   "items": [
+    {
+     "id": "shutdown-deadline",
+     "h": "Congress returns with 11 days to fund the government",
+     "text": "Leading lawmakers in both chambers say a short-term spending bill is all but certain before the Dec. 11 deadline, The Hill reports. The White House wants it to run through March 31; top Democrats want a shorter one.",
+     "src": "The Hill",
+     "url": "https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/",
+     "since": "2026-11-29"
+    },
+    {
+     "id": "jfk-cia-report",
+     "h": "House report says CIA officers misled investigators about Oswald",
+     "text": "A House Oversight Committee report due Monday says three senior CIA officers misled investigators about what the agency knew of Lee Harvey Oswald before President Kennedy was killed in Dallas in 1963, The Guardian reports. It says the files do not implicate the CIA in the assassination.",
+     "src": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report",
+     "since": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "name": "World",
+   "items": [
+    {
+     "id": "kim-china-visit",
+     "h": "North Korea's Kim Jong Un will make a state visit to China",
+     "text": "Both countries announced the trip Monday without giving a date. Chinese state media called it a state visit, the first at that level since Kim took power in late 2011.",
+     "src": "AP via NPR",
+     "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+     "since": "2026-11-30"
+    },
+    {
+     "id": "pakistan-saudi-troops",
+     "h": "Pakistan will send troops to help defend Saudi Arabia",
+     "text": "Pakistan's military said Sunday the troops will serve inside Saudi Arabia, which faces missile and drone attacks from Yemen's Iran-backed Houthis. It did not say how many troops or when.",
+     "src": "NPR",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+     "since": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "key": "tech",
+   "name": "Tech and AI",
+   "items": [
+    {
+     "id": "amazon-quick-apps",
+     "h": "Amazon unveils AI-powered rivals to Word, Excel and PowerPoint",
+     "text": "Amazon Web Services announced Quick Docs, Quick Sheets and Quick Slides, which can open and save Microsoft file formats. Quick Docs enters preview in December and the other two in January; users need an AWS Quick subscription.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+     "since": "2026-11-30"
+    },
+    {
+     "id": "college-board-hack",
+     "h": "Hackers likely used AI to break into College Board accounts, it says",
+     "text": "The SAT's operator said intruders reached names and email addresses for some users, and it took its CSS Profile financial aid form offline. It said it has seen no evidence that test scores were accessed.",
+     "src": "NPR",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+     "since": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "key": "texas",
+   "name": "Texas and DFW",
+   "items": [
+    {
+     "id": "mavericks-arena-vote",
+     "h": "Dallas council meets Tuesday at 1 p.m. on a Mavericks arena deal",
+     "text": "After a closed session, the council may vote to let the city manager negotiate and sign an incentives agreement, an arena lease and related documents. The agenda lists no site or dollar total; the team has focused on the old Valley View Mall site.",
+     "src": "Dallas Hoops Journal",
+     "url": "https://dallassportsjournal.com/dallas-city-council-mavericks-arena-incentives-agreement-dec-1/",
+     "since": "2026-11-28"
+    },
+    {
+     "id": "dfw-apartments",
+     "h": "D-FW adds 45% fewer apartments this year, still more than almost anywhere",
+     "text": "About 20,392 new apartments are expected in Dallas-Fort Worth this year, behind only New York, a RentCafe study found. Fort Worth, with 4,059, is slightly ahead of Dallas.",
+     "src": "CandysDirt",
+     "url": "https://candysdirt.com/2026/11/30/d-fw-apartment-deliveries-drop-45-still-rank-second-in-the-nation/",
+     "since": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "key": "realestate",
+   "name": "Real estate and housing",
+   "items": [
+    {
+     "id": "fort-worth-home-prices",
+     "h": "Fort Worth-area home prices dip as sales slow",
+     "text": "Tarrant County's median home price fell 1.5% from a year earlier to $340,000 in October, and closed sales dropped 14.5%, the Greater Fort Worth Association of Realtors reports. Parker County's median rose 4.7% to $470,000.",
+     "src": "Fort Worth Report",
+     "url": "https://fortworthreport.org/2026/11/29/your-mileage-may-vary-latest-housing-stats-highlight-market-differences/",
+     "since": "2026-11-30"
+    },
+    {
+     "id": "case-shiller-september",
+     "h": "Home prices are up 2.1% nationally and down slightly in Dallas",
+     "text": "The S&P Cotality Case-Shiller index showed national prices up 2.1% in September from a year earlier, less than the 3.7% rise in consumer prices. Dallas prices fell 0.9%; Chicago led with a 6.9% gain.",
+     "src": "Mortgage Professional America",
+     "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/us-home-prices-rise-21-but-regional-markets-diverge/599202",
+     "since": "2026-11-30"
+    }
+   ]
+  }
+ ],
+ "forYou": {
+  "title": "For your business",
+  "items": [
+   {
+    "id": "tad-runoff-early-voting",
+    "h": "Early voting opens today for two Tarrant Appraisal District board seats",
+    "text": "The runoff is Dec. 12 and early voting runs through Dec. 8; any registered Tarrant County voter may take part. The candidates differ on how often homes should be reappraised: yearly, every two years as now, or every five.",
+    "src": "Fort Worth Report",
+    "url": "https://fortworthreport.org/2026/11/27/early-voting-opens-nov-30-for-tarrant-appraisal-district-runoff-election/",
+    "since": "2026-11-30",
+    "why": "The board sets the reappraisal schedule, which feeds into tax bills, so Tarrant property owners may want to compare the candidates before voting."
+   },
+   {
+    "id": "burleson-apartment-foreclosure",
+    "h": "A new Burleson apartment complex is set for a $47 million foreclosure sale",
+    "text": "The 288-unit 901 Rendon, which opened this year, is scheduled for a December sale on a Peachtree Group loan, CRE Daily reports, citing The Real Deal. Contractors have filed eight liens claiming more than $800,000 since August.",
+    "src": "CRE Daily via Yahoo Finance",
+    "url": "https://finance.yahoo.com/real-estate/articles/burleson-apartments-face-47m-foreclosure-183246248.html",
+    "since": "2026-11-30",
+    "why": "It shows loan trouble reaching brand-new North Texas buildings, and contractor liens are something buyers and title researchers may want to check on recent construction."
+   },
+   {
+    "id": "nc-mobile-home-parks",
+    "h": "Lot rents jump after a company buys a North Carolina mobile home park",
+    "text": "A resident of Idlewild Acres in Morganton says her lot rent went from $150 to $700 a month after Manufactured Housing Properties bought the park about five years ago, NC Newsline reports. Residents have formed a union to fight the increases.",
+    "src": "NC Newsline",
+    "url": "https://ncnewsline.com/2026/11/30/corporate-takeovers-of-mobile-home-parks-in-nc-are-stretching-budgets-of-low-income-residents/",
+    "since": "2026-11-30",
+    "why": "The same company owns properties in Texas, so park owners and investors here may want to watch how disputes over lot-rent increases play out."
+   },
+   {
+    "id": "huntsville-etj-deal",
+    "h": "Walker County takes up its Huntsville development agreement again today",
+    "text": "Commissioners return Monday to the agreement covering development just outside Huntsville's city limits. The last hurdle is a dispute over concrete streets, The Huntsville Item reports.",
+    "src": "The Huntsville Item",
+    "url": "https://www.itemonline.com/news/concrete-streets-last-hurdle-in-city-county-etj-deal/article_e234657e-c05f-469a-a5c0-8d51c3555042.html",
+    "since": "2026-11-30",
+    "why": "The agreement sets rules for developing land just outside the city, so owners and buyers there may want to follow the outcome."
+   }
+  ]
+ },
+ "week": [
+  {
+   "d": "Mon",
+   "text": "Cyber Monday. Early voting opens in the Tarrant Appraisal District runoff."
+  },
+  {
+   "d": "Tue",
+   "text": "Huang testifies privately to House committees. Senate Democrats choose a leader. Dallas council's Mavericks arena session, 1 p.m. Tarrant County tax sale. Job-openings and factory data."
+  },
+  {
+   "d": "Wed",
+   "text": "Supreme Court hears the AR-15 ban case. Salesforce and Snowflake report earnings."
+  },
+  {
+   "d": "Thu",
+   "text": "Huang testifies publicly to the Senate Banking Committee. Fort Hood gunman's execution is scheduled. Kroger and Dollar General report."
+  },
+  {
+   "d": "Fri",
+   "text": "November jobs report. Deadline for Israel's Eisenkot to form a government or ask for more time."
+  }
+ ],
+ "say": [
+  "Turnout in Spain's election was 79.52%, almost matching the modern record set in 1982.",
+  "If Nidal Hasan's execution goes ahead Thursday, it would be the U.S. military's first since 1961.",
+  "Dallas-Fort Worth is adding more new apartments this year than any U.S. metro except New York, even after a 45% drop."
+ ],
+ "sources": [
+  {
+   "t": "AP: Spain's election results",
+   "u": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"
+  },
+  {
+   "t": "CNBC: Jensen Huang's congressional hearings",
+   "u": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
+  },
+  {
+   "t": "AP: Trump, Vance and the week ahead on Nvidia",
+   "u": "https://apnews.com/article/trump-vance-golf-2028-congress-nvidia-51e5b2d59dde257803c1b231951eec87"
+  },
+  {
+   "t": "CNBC: third tanker and the Strait of Hormuz",
+   "u": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+  },
+  {
+   "t": "AP: Netanyahu-Eisenkot talks",
+   "u": "https://apnews.com/article/israel-netanyahu-eisenkot-elections-ab7a16233495af365228392d626d5dfb"
+  },
+  {
+   "t": "CNN: Duterte trial opens at the ICC",
+   "u": "https://www.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk"
+  },
+  {
+   "t": "AP: Fort Hood gunman's court hearing",
+   "u": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-443201f980dbeb3b5a81c2230861853b"
+  },
+  {
+   "t": "CNBC: stock futures and markets Monday",
+   "u": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+  },
+  {
+   "t": "JBizNews: Friday's index closes",
+   "u": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
+  },
+  {
+   "t": "Investrade: market review for Nov. 27",
+   "u": "https://investrade.com/market-review-november-27-2026/"
+  },
+  {
+   "t": "Freddie Mac: weekly mortgage rates",
+   "u": "https://www.globenewswire.com/news-release/2026/11/25/3410486/0/en/mortgage-rates-dip-to-7-21.html"
+  },
+  {
+   "t": "CoinDesk: bitcoin price",
+   "u": "https://www.coindesk.com/price/bitcoin"
+  },
+  {
+   "t": "CNBC: oil prices and OPEC+",
+   "u": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+  },
+  {
+   "t": "CNBC: Treasury yields and the week's data",
+   "u": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html"
+  },
+  {
+   "t": "Investing.com via Yahoo Finance: SpaceX and Tesla merger talks",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html"
+  },
+  {
+   "t": "AP via ET Retail: Cyber Monday spending",
+   "u": "https://retail.economictimes.indiatimes.com/news/e-commerce/cyber-monday-could-set-a-daily-online-spending-record-as-shoppers-try-to-snag-more-discounts/136284809"
+  },
+  {
+   "t": "The Hill: this week in Congress",
+   "u": "https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/"
+  },
+  {
+   "t": "The Guardian: House report on the CIA and Oswald",
+   "u": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report"
+  },
+  {
+   "t": "AP via NPR: Kim Jong Un's state visit to China",
+   "u": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
+  },
+  {
+   "t": "NPR: Pakistan to send troops to Saudi Arabia",
+   "u": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+  },
+  {
+   "t": "CNBC: Amazon's Quick Docs, Sheets and Slides",
+   "u": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+  },
+  {
+   "t": "NPR: College Board hack",
+   "u": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+  },
+  {
+   "t": "Dallas Hoops Journal: Mavericks arena agenda",
+   "u": "https://dallassportsjournal.com/dallas-city-council-mavericks-arena-incentives-agreement-dec-1/"
+  },
+  {
+   "t": "CandysDirt: D-FW apartment deliveries",
+   "u": "https://candysdirt.com/2026/11/30/d-fw-apartment-deliveries-drop-45-still-rank-second-in-the-nation/"
+  },
+  {
+   "t": "Fort Worth Report: October housing statistics",
+   "u": "https://fortworthreport.org/2026/11/29/your-mileage-may-vary-latest-housing-stats-highlight-market-differences/"
+  },
+  {
+   "t": "Mortgage Professional America: Case-Shiller home prices",
+   "u": "https://www.mpamag.com/us/mortgage-industry/market-updates/us-home-prices-rise-21-but-regional-markets-diverge/599202"
+  },
+  {
+   "t": "Fort Worth Report: Tarrant Appraisal District runoff",
+   "u": "https://fortworthreport.org/2026/11/27/early-voting-opens-nov-30-for-tarrant-appraisal-district-runoff-election/"
+  },
+  {
+   "t": "CRE Daily via Yahoo Finance: Burleson apartment foreclosure",
+   "u": "https://finance.yahoo.com/real-estate/articles/burleson-apartments-face-47m-foreclosure-183246248.html"
+  },
+  {
+   "t": "NC Newsline: mobile home park lot rents",
+   "u": "https://ncnewsline.com/2026/11/30/corporate-takeovers-of-mobile-home-parks-in-nc-are-stretching-budgets-of-low-income-residents/"
+  },
+  {
+   "t": "The Huntsville Item: city-county development agreement",
+   "u": "https://www.itemonline.com/news/concrete-streets-last-hurdle-in-city-county-etj-deal/article_e234657e-c05f-469a-a5c0-8d51c3555042.html"
+  },
+  {
+   "t": "Tarrant County: Dec. 1 tax sale listing",
+   "u": "https://www.tarrantcountytx.gov/en/constables/constable-3/delinquent-tax-sales/monthly-tax-sales-listings/december-1--2026.html"
+  },
+  {
+   "t": "TipRanks: the week ahead and earnings calendar",
+   "u": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-november-29"
+  },
+  {
+   "t": "AP via PBS NewsHour: Supreme Court and assault weapons bans",
+   "u": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment"
+  }
+ ],
+ "sourceNote": "Summaries are written fresh each morning from the linked sources. Tap a source to read the full story."
+}
