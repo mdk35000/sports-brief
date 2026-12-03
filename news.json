@@ -1,81 +1,81 @@
 {
- "build": "2026-12-02T05:23:41-06:00",
- "edition": "Wednesday edition",
+ "build": "2026-12-03T05:25:46-06:00",
+ "edition": "Thursday edition",
  "lead": {
-  "kicker": "Buffett dies",
-  "h": "Warren Buffett, who built Berkshire Hathaway and preached patience to investors, dies at 96",
-  "dek": "Berkshire said its longtime leader died Tuesday; he turned a failing textile mill into a company worth $1.2 trillion and gave at least $66 billion in stock to charity.",
-  "why": "Many everyday savers follow his advice to buy good businesses and hold them, and he left plans for his three children to give the rest of his Berkshire stock to charity.",
-  "src": "AP",
-  "url": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0"
+  "kicker": "Nvidia hearing",
+  "h": "Nvidia's Huang faces senators in public today after lawmakers say his own lawyer contradicted him",
+  "dek": "Jensen Huang's written statement says Nvidia never sold restricted AI chips to a customer it believed would send them to China; House members say the company's top lawyer undercut his account Wednesday.",
+  "why": "Nvidia is one of Wall Street's most influential stocks, and lawmakers are using the case to push tougher limits on selling advanced chips abroad.",
+  "src": "NPR",
+  "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
  },
  "top": [
   {
-   "id": "huang-hearings",
-   "h": "Lawmakers say Nvidia's Huang conceded that some AI chips reached China",
-   "text": "After nearly 12 hours of private questioning Tuesday, lawmakers from both parties said CEO Jensen Huang acknowledged that some AI chips were diverted to China, which he had earlier denied. His prepared remarks said Nvidia followed export laws. He testifies publicly in the Senate on Thursday.",
-   "src": "NPR",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-   "since": "2026-12-01"
+   "id": "encryption-warning",
+   "h": "NSA and big tech firms urge faster encryption upgrades; bitcoin drops 11%",
+   "text": "The National Security Agency said Wednesday that new AI math discoveries could weaken the codes that protect banking and other online data, though it sees no immediate, widespread threat. Eight companies, including Apple, Google and Microsoft, backed the call Thursday. Bitcoin fell to about $53,000.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+   "since": "2026-12-03"
   },
   {
-   "id": "senate-dem-leader",
-   "h": "Schumer stays Senate Democrats' leader on a 38-12 vote",
-   "text": "Democrats picked Chuck Schumer over Chris Van Hollen by secret ballot Tuesday, the AP reports, citing three people who know the count. Schumer becomes majority leader in January; both men called for unity.",
-   "src": "AP",
-   "url": "https://apnews.com/article/schumer-van-hollen-senate-democrats-cd7901af20eab71fd9a282c3a7d665c4",
-   "since": "2026-12-01"
+   "id": "epstein-files-bill",
+   "h": "Senate sends Trump a bill to force out more Epstein files",
+   "text": "It passed without objection Wednesday, a day after a 419-4 House vote. The bill lets lawmakers, prosecutors and survivors sue if the Justice Department holds back records. The department says it would force it to break court orders; the White House did not say whether Trump will sign.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
+   "since": "2026-12-03"
   },
   {
    "id": "iran-gulf-blockade",
-   "h": "Oil jumps about 5% after Iran says three tankers hit mines",
-   "text": "Iran's Revolutionary Guard said the tankers struck mines Tuesday while leaving the Strait of Hormuz. President Trump said the U.S. no longer needs an agreement with Iran, and three Senate Democrats proposed blocking money for attacks on Iran unless Congress approves.",
-   "src": "Reuters via Business Standard",
-   "url": "https://www.business-standard.com/markets/commodities/oil-rises-nearly-5-as-demand-rebounds-middle-east-supply-disrupted-126120200045_1.html",
+   "h": "Iran threatens the region's oil sites if its own are attacked",
+   "text": "Iran's armed forces chief said Wednesday that energy facilities across the Middle East would be destroyed if Iran's are hit. Fighting with U.S. forces near the Strait of Hormuz is the most intense since summer, CNBC said, citing The New York Times.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
    "since": "2026-11-28"
   },
   {
-   "id": "mlb-lockout",
-   "h": "Baseball owners lock out players in a fight over a salary cap",
-   "text": "Major League Baseball shut out its players early Wednesday when their labor contract expired, freezing signings and trades. Owners want a limit on team payrolls; the union says a cap would mainly raise owners' profits. Opening day is March 24.",
-   "src": "AP",
-   "url": "https://apnews.com/article/mlb-lockout-220b246da55c482cba2f517a3cf3e371",
-   "since": "2026-12-02"
+   "id": "kyiv-strikes",
+   "h": "Russian drones kill at least nine in Kyiv and damage Germany's embassy",
+   "text": "Ukrainian officials said 59 people were hurt Wednesday. Germany condemned the strike. Russia, which says it does not hit diplomatic buildings, again urged other countries to pull their staff out of Kyiv.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
+   "since": "2026-12-03"
   },
   {
-   "id": "california-storm",
-   "h": "Southern California storm floods roads and leaves one person missing",
-   "text": "Parts of Ventura County got nearly 10 inches of rain in 24 hours, and crews around Los Angeles used helicopters and boats to reach trapped people. One person swept away is presumed dead.",
-   "src": "AP",
-   "url": "https://apnews.com/article/california-storm-flooding-mudslides-bass-newsom-2c208c75568c69a15bdf73b9cf826a78",
-   "since": "2026-12-02"
+   "id": "scotus-ar15",
+   "h": "Supreme Court majority seems inclined to end AR-15 bans, but the outcome is not certain",
+   "text": "In Wednesday's arguments over laws in Connecticut and parts of Illinois, most conservative justices appeared to side with gun-rights groups, NPR reports. Chief Justice John Roberts and Justice Amy Coney Barrett asked skeptical questions, and the liberal justices pressed the states' case.",
+   "src": "NPR",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+   "since": "2026-12-01"
   }
  ],
  "markets": {
-  "asof": "Tuesday's close. Mortgage rate is Freddie Mac's weekly average from Nov. 25; bitcoin is Wednesday morning.",
+  "asof": "Wednesday's close. Mortgage rate is Freddie Mac's weekly average from Nov. 25; bitcoin is Thursday morning.",
   "rows": [
    {
     "name": "S&P 500",
-    "val": "7,404.20",
-    "chg": "+0.8%",
-    "dir": "up"
+    "val": "7,401.26",
+    "chg": "-0.04%",
+    "dir": "flat"
    },
    {
     "name": "Dow",
-    "val": "50,935.33",
-    "chg": "+0.2%",
+    "val": "51,257.32",
+    "chg": "+0.6%",
     "dir": "up"
    },
    {
     "name": "Nasdaq",
-    "val": "24,800.05",
-    "chg": "+1.3%",
-    "dir": "up"
+    "val": "24,689.01",
+    "chg": "-0.4%",
+    "dir": "down"
    },
    {
     "name": "10-year Treasury",
-    "val": "5.06%",
-    "chg": "+0.13 pt",
+    "val": "5.08%",
+    "chg": "+0.02 pt",
     "dir": "up"
    },
    {
@@ -86,18 +86,18 @@
    },
    {
     "name": "Oil (WTI)",
-    "val": "$86.41",
-    "chg": "+4.9%",
+    "val": "$86.99",
+    "chg": "+0.7%",
     "dir": "up"
    },
    {
     "name": "Bitcoin",
-    "val": "$59,721",
-    "chg": "-2.4%",
+    "val": "$52,827",
+    "chg": "-11.9%",
     "dir": "down"
    }
   ],
-  "note": "Nvidia and other AI stocks carried the S&P 500 to a third straight gain. Strong job and factory reports, plus the jump in oil, pushed the 10-year Treasury yield above 5%. Traders see a better than 90% chance the Federal Reserve raises rates Dec. 9, CNBC reports."
+  "note": "The Dow rose for a seventh straight day, its longest run since May 2025, while a 3% drop in Nvidia pulled tech stocks lower. Traders see about a 92% chance the Federal Reserve raises rates Dec. 9, CNBC reports."
  },
  "sections": [
   {
@@ -106,19 +106,27 @@
    "items": [
     {
      "id": "jobs-report-fed",
-     "h": "Job openings rise to 7.7 million, the most since May 2024",
-     "text": "October's count beat forecasts, though actual hiring slipped to 5.37 million. Friday's jobs report is expected to show about 85,000 jobs added in November and unemployment steady at 4.1%.",
-     "src": "AP",
-     "url": "https://apnews.com/article/job-openings-employment-layoffs-economy-f19b7adb0a9baabfa7a349a5421f40bc",
+     "h": "Private employers added 76,000 jobs in November, ADP says",
+     "text": "That is up from 67,000 in October. Friday's government jobs report is expected to show about 90,000 jobs added and unemployment steady at 4.1%.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
      "since": "2026-11-28"
     },
     {
-     "id": "holiday-sales",
-     "h": "Cyber Monday passes $15 billion in online sales for the first time",
-     "text": "Shoppers spent $15.6 billion online Monday, Adobe says. A record 219.7 million people shopped over the five-day holiday weekend, according to the National Retail Federation.",
+     "id": "salesforce-snowflake-earnings",
+     "h": "Salesforce shares sink on a weak forecast; Snowflake jumps",
+     "text": "Salesforce beat profit and sales estimates, but its outlook fell short and its shares dropped about 10% before Thursday's open. Data-software maker Snowflake rose 10% after hours on 43% revenue growth.",
      "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-     "since": "2026-11-28"
+     "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+     "since": "2026-12-03"
+    },
+    {
+     "id": "china-car-ban",
+     "h": "House to vote next week on barring cars tied to China",
+     "text": "A bipartisan bill would write into law a ban on importing, building or selling vehicles linked to China. Sponsors cite unfair competition and data security. China's embassy in Washington did not respond to CNBC.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+     "since": "2026-12-03"
     }
    ]
   },
@@ -127,28 +135,20 @@
    "name": "U.S.",
    "items": [
     {
-     "id": "scotus-ar15",
-     "h": "Supreme Court hears the AR-15 ban cases today",
-     "text": "The cases test laws in Connecticut and Cook County, Illinois, and could affect about a dozen states. Gun-rights groups and the Trump administration say the rifles are in common use; the laws' defenders say they are unusually dangerous.",
+     "id": "faa-ground-stop",
+     "h": "Duffy blames a contractor's router for November's nationwide ground stop",
+     "text": "The transportation secretary told senators Wednesday that a wrongly set-up router installed by L3Harris in Arkansas overwhelmed the air traffic network Nov. 13. L3Harris blames two incompatible router types and says it welcomes a watchdog review.",
      "src": "AP",
-     "url": "https://apnews.com/article/supreme-court-assault-weapons-bans-trump-administration-7371d9a97111adb88f681d051bdff427",
-     "since": "2026-12-01"
+     "url": "https://apnews.com/article/ground-stop-faa-duffy-router-contractor-l3harris-9aa384320986bf68462b6deab83591c8",
+     "since": "2026-12-03"
     },
     {
-     "id": "permitting-bill",
-     "h": "House sends Trump a bill to speed up energy and infrastructure permits",
-     "text": "The bill, passed 249-176, shortens federal reviews of big projects. Supporters say it will lower electricity prices; many Democrats and environmental groups say it weakens environmental protections.",
-     "src": "AP",
-     "url": "https://apnews.com/article/permitting-bill-house-power-grid-data-centers-83383dc30f5eabd8d75fd65d8d228cb7",
-     "since": "2026-12-02"
-    },
-    {
-     "id": "population-decline",
-     "h": "Study: U.S. population may shrink this year for the first time",
-     "text": "Brookings researchers project a drop of as many as 390,000 people in 2026, mostly because of deportations and fewer arrivals. A White House spokeswoman told NPR the policies are lowering rents and raising wages; many economists dispute that.",
+     "id": "school-lunch-rules",
+     "h": "Administration proposes less sugar and more protein in school lunches",
+     "text": "Officials also released the government's first proposed definition of ultraprocessed food, which could lay the groundwork for future restrictions.",
      "src": "NPR",
-     "url": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
-     "since": "2026-12-02"
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+     "since": "2026-12-03"
     }
    ]
   },
@@ -157,20 +157,20 @@
    "name": "World",
    "items": [
     {
-     "id": "kim-china-visit",
-     "h": "Xi and Kim say they agreed to deepen ties on day two in Beijing",
-     "text": "China's president said the two reached a new understanding on closer exchanges and cooperation, Chinese state television reported. It is Kim Jong Un's first state visit to China.",
-     "src": "AP",
-     "url": "https://apnews.com/article/china-north-korea-kim-xi-visit-beijing-26580317d2bd9f68709ebd09b1634b0a",
-     "since": "2026-11-30"
-    },
-    {
      "id": "israel-coalition",
-     "h": "Israeli opposition leader closes in on replacing Netanyahu",
-     "text": "Gadi Eisenkot says he has agreements with every party in his bloc, but it holds 48 of parliament's 120 seats, so he still needs outside support. His deadline is Dec. 6, with a possible two-week extension.",
+     "h": "Eisenkot and Netanyahu trade accusations as Sunday's deadline nears",
+     "text": "Gadi Eisenkot said Benjamin Netanyahu refused to discuss specifics of a unity government when they met Tuesday. Netanyahu urged Eisenkot to drop partners he called supporters of extremism.",
      "src": "AP",
      "url": "https://apnews.com/article/israel-netanyahu-election-eisenkot-knesset-c4089e0adcd2e751120e7f21deadbf83",
      "since": "2026-12-02"
+    },
+    {
+     "id": "india-parliament",
+     "h": "India's lower house votes to enlarge Parliament by about half",
+     "text": "The bill passed Tuesday raises elected seats from 543 to as many as 850 and reserves a third for women. Critics fear redrawn districts will shift power toward the populous north. The upper house must still approve.",
+     "src": "NPR",
+     "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+     "since": "2026-12-03"
     }
    ]
   },
@@ -179,20 +179,20 @@
    "name": "Tech and AI",
    "items": [
     {
-     "id": "microsoft-outlook-outage",
-     "h": "Microsoft says November's Outlook outage could cost nearly $500 million",
-     "text": "A top executive said the nearly daylong email failure will slow growth in its business cloud unit and that customers will get the credits their contracts promise.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
-     "since": "2026-12-02"
+     "id": "anthropic-lattice",
+     "h": "What set off the encryption warning",
+     "text": "Anthropic said Monday that unreleased versions of its Claude AI found a theoretical way to attack math used in next-generation encryption. The company and outside experts say it cannot be used against today's systems.",
+     "src": "AP",
+     "url": "https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596",
+     "since": "2026-12-03"
     },
     {
-     "id": "meta-muse-charm",
-     "h": "Meta prices its pocket AI gadget at $299",
-     "text": "The Muse Charm, a palm-sized device with cameras and a microphone for Meta's AI assistant app, comes with a year of Verizon 5G service. CNBC notes that phones can already do the same tasks.",
+     "id": "nvidia-iran-satellite",
+     "h": "Report: Nvidia chips helped train AI on a satellite Iran used against U.S. bases",
+     "text": "Documents reviewed by CNBC tie Nvidia's A800 chips to a Chinese-built satellite later sold to Iran's Revolutionary Guard. Nvidia says it has not sold that chip since 2023 and that deliveries to China followed U.S. export rules.",
      "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
-     "since": "2026-12-02"
+     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+     "since": "2026-12-03"
     }
    ]
   },
@@ -201,28 +201,28 @@
    "name": "Texas and DFW",
    "items": [
     {
-     "id": "mavericks-arena-vote",
-     "h": "Mavericks will stay downtown under a $3.2 billion arena deal",
-     "text": "The Dallas City Council approved an arena and entertainment complex on 48 acres of city land near City Hall, reversing the team's plan to move north. The city pays $885 million and the owner about $2.4 billion plus overruns, The Dallas Morning News reported.",
+     "id": "hasan-execution",
+     "h": "Army resets Fort Hood gunman's execution for Saturday",
+     "text": "An appeals court lifted a judge's pause Wednesday. Nidal Hasan, who killed 13 people at the Texas base in 2009, has asked the Supreme Court to step in. It would be the U.S. military's first execution since 1961.",
      "src": "AP",
-     "url": "https://apnews.com/article/dallas-mavericks-downtown-arena-80291d137f3d0ab13363044c0b36517b",
-     "since": "2026-11-28"
+     "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-19bcc80c8319ee53f42fb07ae51068c5",
+     "since": "2026-12-03"
     },
     {
-     "id": "dallas-federal-judge",
-     "h": "Trump swaps his pick for a Dallas federal judgeship after Cornyn objects",
-     "text": "The White House withdrew Justice Department official Elliot Gaiser, who Sen. John Cornyn said was not from Texas and had not been vetted, and nominated Stephen Fahey, whom Cornyn backs.",
-     "src": "AP",
-     "url": "https://apnews.com/article/trump-cornyn-judicial-nominee-d6960b6119e4e3585cd54c2423b26493",
-     "since": "2026-12-02"
+     "id": "tceq-cyber-incident",
+     "h": "Cyber incident knocks Texas' environmental agency offline",
+     "text": "The Texas Commission on Environmental Quality's website would not load and many of its phone lines appeared down Wednesday. A spokesman said permit reviews and investigations continue. Officials have not said whether data was taken.",
+     "src": "The Texas Tribune",
+     "url": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/",
+     "since": "2026-12-03"
     },
     {
-     "id": "fort-worth-bkv-hq",
-     "h": "Fort Worth could land a Colorado energy company's headquarters",
-     "text": "Natural gas producer BKV Corp. is weighing a move to a building on Heritage Parkway, bringing at least 110 jobs that pay $100,000 on average. The City Council votes Dec. 8 on an incentive grant capped at $500,000.",
-     "src": "Fort Worth Report",
-     "url": "https://fortworthreport.org/2026/12/01/fort-worth-could-land-headquarters-for-relocating-energy-company/",
-     "since": "2026-12-02"
+     "id": "denton-data-center-pause",
+     "h": "Denton pauses new data centers for 90 days",
+     "text": "The City Council voted 6-0 Tuesday, citing short supplies of water and electricity, and can renew the pause once in March. Fort Worth's council takes up its own data center rules Jan. 5, the Fort Worth Report says.",
+     "src": "KERA",
+     "url": "https://www.kera.org/2026/12/02/denton-city-council-approves-temporary-moratorium-on-data-centers-in-unanimous-vote/",
+     "since": "2026-12-03"
     }
    ]
   },
@@ -232,19 +232,27 @@
    "items": [
     {
      "id": "mortgage-rates-10yr",
-     "h": "Mortgage rates climb as the 10-year Treasury yield tops 5%",
-     "text": "One daily measure put the average 30-year rate at 7.26%, up about 0.13 point from a week earlier, Fortune reports. A HousingWire analyst expects rates above 7.3% soon.",
+     "h": "Daily mortgage rate measures keep climbing",
+     "text": "Fortune's daily tracker put the average 30-year rate at 7.305% Thursday, up about 0.2 point in a week; Mortgage News Daily's index showed 7.45%. Mortgage applications fell 3.6% last week, the Mortgage Bankers Association said.",
      "src": "Fortune",
-     "url": "https://fortune.com/article/current-mortgage-rates-12-02-2026/",
+     "url": "https://fortune.com/article/current-mortgage-rates-12-03-2026/",
      "since": "2026-12-02"
     },
     {
-     "id": "nar-capital-gains-study",
-     "h": "Realtors' study: a bigger home-sale tax break could add 638,000 sales a year",
-     "text": "The National Association of Realtors paid for the study, which estimates that doubling the tax-free profit on a home sale would trim the average price by about $9,650. The bill that would do it has not passed.",
+     "id": "fha-loan-limits-2027",
+     "h": "FHA raises its loan limits for 2027",
+     "text": "For a one-unit home, the limit on these government-insured mortgages rises to $556,010 in lower-cost areas and $1,283,100 in the most expensive markets, starting Jan. 1.",
+     "src": "HousingWire",
+     "url": "https://www.housingwire.com/articles/fha-2027-loan-limits-forward-mortgage-hecm/",
+     "since": "2026-12-03"
+    },
+    {
+     "id": "cotality-home-prices",
+     "h": "Home prices rose just 1.7% in October from a year earlier",
+     "text": "Prices slipped 0.3% from September, data firm Cotality reported. It now expects prices to fall over the next year in 21 of the 100 largest metro areas, up from 19.",
      "src": "The Mortgage Reports",
-     "url": "https://themortgagereports.com/138001/capital-gains-exclusion-home-prices-nar-study",
-     "since": "2026-12-02"
+     "url": "https://themortgagereports.com/138016/home-prices-october-2026-cotality",
+     "since": "2026-12-03"
     }
    ]
   }
@@ -253,46 +261,46 @@
   "title": "For your business",
   "items": [
    {
-    "id": "tx-circuit-breaker-expiry",
-    "h": "Texas' 20% appraisal cap on rentals and business property ends Dec. 31",
-    "text": "The so-called circuit breaker, Tax Code Section 23.231, limits yearly appraisal increases on non-homestead real estate valued up to $5.32 million. Bills filed so far would not bring a new cap until 2028, The Dallas Express reports.",
-    "src": "The Dallas Express",
-    "url": "https://dallasexpress.com/state/texas-20-property-appraisal-cap-expires-december-31-who-is-at-risk/",
-    "since": "2026-12-02",
-    "why": "Owners of rental houses or commercial buildings may want to read their 2027 appraisal notices closely, since values could again rise more than 20% in one year."
+    "id": "tx-homestead-cap-bills",
+    "h": "Texas bill would cut the homestead appraisal cap from 10% to 3%",
+    "text": "House Bill 563 by Rep. Jared Patterson would start in 2028 if voters approve a constitutional amendment. Rep. David Lowe of North Texas also plans to push appraisal changes in January's session, The Dallas Express reports.",
+    "src": "The Dallas Express via KLIF",
+    "url": "https://www.klif.com/2026/12/02/texas-rep-lowe-targets-tax-relief-and-child-protection/",
+    "since": "2026-12-03",
+    "why": "A lower cap slows how fast a homestead's taxable value can rise, so people who follow Texas property taxes may want to track these bills."
    },
    {
-    "id": "tad-board-runoff",
-    "h": "Tarrant appraisal board runoff: early voting runs through Dec. 8",
-    "text": "Two countywide seats are on the Dec. 12 ballot. The four candidates differ on how often homes should be reappraised: every year, every two years as now, or every five.",
-    "src": "Fort Worth Report",
-    "url": "https://fortworthreport.org/2026/11/27/early-voting-opens-nov-30-for-tarrant-appraisal-district-runoff-election/",
-    "since": "2026-12-02",
-    "why": "The winners help decide how often Tarrant County home values are reset, which matters to anyone who owns, buys or protests values there."
+    "id": "brookfield-yes-communities",
+    "h": "Three House members press Brookfield over a big mobile home park purchase",
+    "text": "Their letter asks whether Brookfield will keep yearly rent increases at 3% or less at Yes! Communities, which has almost 300 parks, says the Private Equity Stakeholder Project, a watchdog group, citing Bisnow. Brookfield did not respond to Bisnow.",
+    "src": "Private Equity Stakeholder Project",
+    "url": "https://pestakeholder.org/news/members-of-congress-question-brookfield-about-mass-mobile-home-purchase/",
+    "since": "2026-12-03",
+    "why": "Park owners and buyers may want to watch whether Congress takes up rent or fee rules for manufactured home communities."
    },
    {
-    "id": "walker-county-roads",
-    "h": "Walker County will not take over new roads that miss its standards",
-    "text": "Commissioners voted 4-0 Monday to stop taking over maintenance of new roads built under the county's development agreement with the city of Huntsville unless they meet county rules, The Huntsville Item reports.",
-    "src": "The Huntsville Item",
-    "url": "https://www.itemonline.com/news/commissioners-vote-to-reject-citys-substandard-roads-seek-meeting-with-city-council/article_7c5e8c85-7bea-4d8b-9a59-9644bb064dd3.html",
-    "since": "2026-12-02",
-    "why": "People developing or buying land covered by that agreement may want to ask who will maintain new roads."
+    "id": "salesforce-chatgptforce",
+    "h": "Salesforce adds a ChatGPT plugin for sales and marketing data",
+    "text": "ChatGPTforce, announced Wednesday, lets ChatGPT use a company's Salesforce records, including by voice, to plan client meetings and update sales pipelines. Salesforce says existing permissions carry over.",
+    "src": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+    "since": "2026-12-03",
+    "why": "A small firm that already uses Salesforce might test it on routine follow-up work before relying on it."
    }
   ]
  },
  "week": [
   {
-   "d": "Wed",
-   "text": "Supreme Court hears the AR-15 ban cases. Nvidia's top lawyer testifies to two House panels. Salesforce and Snowflake report earnings after the close."
-  },
-  {
    "d": "Thu",
-   "text": "Huang's public hearing at the Senate Banking Committee. Tesla's annual shareholder meeting in Austin. Service-sector business survey."
+   "text": "Huang testifies to the Senate Banking Committee at 9 a.m. Central. Weekly jobless claims."
   },
   {
    "d": "Fri",
    "text": "November jobs report."
+  },
+  {
+   "d": "Sat",
+   "text": "The Army's planned execution of Nidal Hasan at Fort Hood, unless the Supreme Court steps in."
   },
   {
    "d": "Sun",
@@ -300,7 +308,7 @@
   },
   {
    "d": "Tue",
-   "text": "Early voting ends in Texas local runoffs, including the Tarrant appraisal board. Fort Worth council votes on the BKV incentive."
+   "text": "Early voting ends in Texas local runoffs, including the Tarrant appraisal board. Election day is Dec. 12."
   },
   {
    "d": "Dec 9",
@@ -308,66 +316,86 @@
   }
  ],
  "say": [
-  "Warren Buffett led Berkshire Hathaway for six decades and earned almost double the S&P 500's yearly return.",
-  "The 10-year Treasury yield is back above 5%, and traders see a better than 90% chance the Fed raises rates next Wednesday.",
-  "Baseball's lockout is its second in five years and the sport's 10th work stoppage."
+  "The Dow has risen seven days in a row, its longest streak since May 2025.",
+  "Bitcoin fell about 11% this morning after the NSA urged faster encryption upgrades, though the agency sees no immediate threat.",
+  "The Senate passed the new Epstein files bill without objection, a day after a 419-4 vote in the House."
  ],
  "sources": [
   {
-   "t": "AP: Warren Buffett dies at 96",
-   "u": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0"
+   "t": "NPR: Huang's Senate hearing and opening statement",
+   "u": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
   },
   {
-   "t": "CNBC: Buffett obituary and Berkshire's value",
-   "u": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+   "t": "CNBC: Huang's written testimony",
+   "u": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
   },
   {
-   "t": "NPR: Huang's closed-door House testimony",
-   "u": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+   "t": "CNBC: Huang testimony live updates",
+   "u": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
   },
   {
-   "t": "CNBC: lawmakers on Huang and chip diversion",
-   "u": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+   "t": "CNBC: tech companies back NSA encryption warning",
+   "u": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
   },
   {
-   "t": "AP: Schumer reelected Senate Democratic leader",
-   "u": "https://apnews.com/article/schumer-van-hollen-senate-democrats-cd7901af20eab71fd9a282c3a7d665c4"
+   "t": "CNBC: NSA urges faster encryption upgrades",
+   "u": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
   },
   {
-   "t": "Reuters via Business Standard: oil settles about 5% higher",
-   "u": "https://www.business-standard.com/markets/commodities/oil-rises-nearly-5-as-demand-rebounds-middle-east-supply-disrupted-126120200045_1.html"
+   "t": "CNBC: bitcoin falls 11%",
+   "u": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
   },
   {
-   "t": "CNBC: Senate Democrats' Iran funding proposal and Trump remarks",
-   "u": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+   "t": "AP: Anthropic's encryption research",
+   "u": "https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596"
   },
   {
-   "t": "AP: MLB locks out its players",
-   "u": "https://apnews.com/article/mlb-lockout-220b246da55c482cba2f517a3cf3e371"
+   "t": "CNBC: Senate passes Epstein files bill",
+   "u": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html"
   },
   {
-   "t": "CNBC: MLB lockout and salary cap proposal",
-   "u": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html"
+   "t": "CNBC: Iran threatens regional energy sites",
+   "u": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
   },
   {
-   "t": "AP: Southern California storm",
-   "u": "https://apnews.com/article/california-storm-flooding-mudslides-bass-newsom-2c208c75568c69a15bdf73b9cf826a78"
+   "t": "CNBC: Russian strikes on Kyiv",
+   "u": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
   },
   {
-   "t": "AP: how major U.S. stock indexes fared Tuesday",
-   "u": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3"
+   "t": "NPR: Supreme Court arguments on AR-15 bans",
+   "u": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
   },
   {
-   "t": "AP: world markets and the 10-year Treasury yield",
-   "u": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+   "t": "CNBC: stock market live updates",
+   "u": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
   },
   {
-   "t": "CNBC: Treasury yields and Fed rate odds",
-   "u": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html"
+   "t": "AP: world markets and Wednesday's U.S. close",
+   "u": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de"
   },
   {
-   "t": "CNBC: stock market live updates and Wednesday earnings",
-   "u": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"
+   "t": "CNBC: S&P 500 quote",
+   "u": "https://www.cnbc.com/quotes/.SPX"
+  },
+  {
+   "t": "CNBC: Dow quote",
+   "u": "https://www.cnbc.com/quotes/.DJI"
+  },
+  {
+   "t": "CNBC: Nasdaq quote",
+   "u": "https://www.cnbc.com/quotes/.IXIC"
+  },
+  {
+   "t": "CNBC: 10-year Treasury quote",
+   "u": "https://www.cnbc.com/quotes/US10Y"
+  },
+  {
+   "t": "CNBC: Treasury yields, ADP jobs and Fed rate odds",
+   "u": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html"
+  },
+  {
+   "t": "Reuters via Business Standard: Wednesday's oil settlement",
+   "u": "https://www.business-standard.com/markets/commodities/oil-extends-rally-as-fresh-attacks-on-hormuz-shipments-raise-supply-fears-126120201364_1.html"
   },
   {
    "t": "Freddie Mac: weekly mortgage rates",
@@ -378,88 +406,88 @@
    "u": "https://www.coindesk.com/price/bitcoin"
   },
   {
-   "t": "AP: October job openings",
-   "u": "https://apnews.com/article/job-openings-employment-layoffs-economy-f19b7adb0a9baabfa7a349a5421f40bc"
+   "t": "CNBC: Salesforce earnings and ChatGPTforce",
+   "u": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
   },
   {
-   "t": "CNBC: Black Friday and Cyber Monday spending",
-   "u": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html"
+   "t": "CNBC: Snowflake earnings",
+   "u": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html"
   },
   {
-   "t": "AP: Supreme Court assault weapons cases",
-   "u": "https://apnews.com/article/supreme-court-assault-weapons-bans-trump-administration-7371d9a97111adb88f681d051bdff427"
+   "t": "CNBC: House vote on Chinese vehicles",
+   "u": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
   },
   {
-   "t": "AP: House passes permitting bill",
-   "u": "https://apnews.com/article/permitting-bill-house-power-grid-data-centers-83383dc30f5eabd8d75fd65d8d228cb7"
+   "t": "AP: Duffy on the FAA ground stop",
+   "u": "https://apnews.com/article/ground-stop-faa-duffy-router-contractor-l3harris-9aa384320986bf68462b6deab83591c8"
   },
   {
-   "t": "NPR: Brookings study on U.S. population",
-   "u": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population"
+   "t": "NPR: school lunch rules and ultraprocessed food",
+   "u": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food"
   },
   {
-   "t": "AP: Xi and Kim in Beijing",
-   "u": "https://apnews.com/article/china-north-korea-kim-xi-visit-beijing-26580317d2bd9f68709ebd09b1634b0a"
-  },
-  {
-   "t": "AP: Eisenkot's coalition talks in Israel",
+   "t": "AP: Eisenkot and Netanyahu",
    "u": "https://apnews.com/article/israel-netanyahu-election-eisenkot-knesset-c4089e0adcd2e751120e7f21deadbf83"
   },
   {
-   "t": "CNBC: cost of Microsoft's Outlook outage",
-   "u": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html"
+   "t": "NPR: India's plan to enlarge Parliament",
+   "u": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
   },
   {
-   "t": "CNBC: Meta's Muse Charm",
-   "u": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+   "t": "CNBC: Nvidia chips and an Iranian satellite",
+   "u": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
   },
   {
-   "t": "AP: Mavericks arena deal with Dallas",
-   "u": "https://apnews.com/article/dallas-mavericks-downtown-arena-80291d137f3d0ab13363044c0b36517b"
+   "t": "AP: Fort Hood gunman's execution reset",
+   "u": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-19bcc80c8319ee53f42fb07ae51068c5"
   },
   {
-   "t": "AP: Trump withdraws Texas judicial nominee",
-   "u": "https://apnews.com/article/trump-cornyn-judicial-nominee-d6960b6119e4e3585cd54c2423b26493"
+   "t": "The Texas Tribune: cyber incident at TCEQ",
+   "u": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/"
   },
   {
-   "t": "Fort Worth Report: BKV headquarters proposal",
-   "u": "https://fortworthreport.org/2026/12/01/fort-worth-could-land-headquarters-for-relocating-energy-company/"
+   "t": "KERA: Denton's data center pause",
+   "u": "https://www.kera.org/2026/12/02/denton-city-council-approves-temporary-moratorium-on-data-centers-in-unanimous-vote/"
   },
   {
-   "t": "Fortune: mortgage rates for Dec. 2",
-   "u": "https://fortune.com/article/current-mortgage-rates-12-02-2026/"
+   "t": "Fort Worth Report: Fort Worth data center rules",
+   "u": "https://fortworthreport.org/2026/12/01/data-center-regulation-possible-by-early-2027-fort-worth-council-to-discuss/"
   },
   {
-   "t": "HousingWire: 10-year yield and mortgage rates",
-   "u": "https://www.housingwire.com/articles/retail-sales-job-openings-10-year/"
+   "t": "Fortune: mortgage rates for Dec. 3",
+   "u": "https://fortune.com/article/current-mortgage-rates-12-03-2026/"
   },
   {
-   "t": "The Mortgage Reports: Realtors' capital gains study",
-   "u": "https://themortgagereports.com/138001/capital-gains-exclusion-home-prices-nar-study"
+   "t": "Mortgage News Daily: rate index",
+   "u": "https://www.mortgagenewsdaily.com/mortgage-rates"
   },
   {
-   "t": "The Dallas Express: 20% appraisal cap expires Dec. 31",
-   "u": "https://dallasexpress.com/state/texas-20-property-appraisal-cap-expires-december-31-who-is-at-risk/"
+   "t": "HousingWire: mortgage applications",
+   "u": "https://www.housingwire.com/articles/mortgage-applications-fall-3-6/"
   },
   {
-   "t": "Texas Tax Code Section 23.231",
-   "u": "https://texas.public.law/statutes/tex._tax_code_section_23.231"
+   "t": "HousingWire: FHA loan limits for 2027",
+   "u": "https://www.housingwire.com/articles/fha-2027-loan-limits-forward-mortgage-hecm/"
   },
   {
-   "t": "Fort Worth Report: Tarrant Appraisal District runoff",
-   "u": "https://fortworthreport.org/2026/11/27/early-voting-opens-nov-30-for-tarrant-appraisal-district-runoff-election/"
+   "t": "The Mortgage Reports: Cotality home prices",
+   "u": "https://themortgagereports.com/138016/home-prices-october-2026-cotality"
+  },
+  {
+   "t": "The Dallas Express via KLIF: Texas appraisal bills",
+   "u": "https://www.klif.com/2026/12/02/texas-rep-lowe-targets-tax-relief-and-child-protection/"
+  },
+  {
+   "t": "Private Equity Stakeholder Project: letter to Brookfield",
+   "u": "https://pestakeholder.org/news/members-of-congress-question-brookfield-about-mass-mobile-home-purchase/"
   },
   {
    "t": "The Texas Tribune: local runoff election dates",
    "u": "https://www.texastribune.org/2026/12/02/texas-local-runoff-elections-december-2026/"
   },
   {
-   "t": "The Huntsville Item: Walker County commissioners' road vote",
-   "u": "https://www.itemonline.com/news/commissioners-vote-to-reject-citys-substandard-roads-seek-meeting-with-city-council/article_7c5e8c85-7bea-4d8b-9a59-9644bb064dd3.html"
-  },
-  {
-   "t": "Fortune: Tesla shareholder meeting",
-   "u": "https://fortune.com/2026/12/01/tesla-spacex-merger-elon-musk-premium/"
+   "t": "The Dallas Express via KLIF: Tarrant appraisal runoff",
+   "u": "https://www.klif.com/2026/12/02/tarrant-county-runoffs-put-home-appraisals-on-the-ballot/"
   }
  ],
  "sourceNote": "Summaries are written fresh each morning from the linked sources. Tap a source to read the full story."
