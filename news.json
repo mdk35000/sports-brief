@@ -1,82 +1,82 @@
 {
- "build": "2026-12-04T05:22:32-06:00",
- "edition": "Friday edition",
+ "build": "2026-12-05T05:24:15-06:00",
+ "edition": "Saturday edition",
  "lead": {
-  "kicker": "Nvidia hearing",
-  "h": "Senators from both parties grill Nvidia's Huang, then clear the way to subpoena the commerce secretary",
-  "dek": "In more than three hours of testimony Thursday, Jensen Huang acknowledged that Nvidia AI chips were smuggled to China and that he never told his board about an affair with a woman suspected of spying for China; he said the company never diverted chips on purpose.",
-  "why": "Nvidia's chips are at the center of the AI boom and its stock sways the whole market, and senators signaled this hearing was the start of their inquiry, not the end.",
+  "kicker": "Jobs surprise",
+  "h": "U.S. employers cut 6,000 jobs in November when a gain of about 90,000 was expected",
+  "dek": "Friday's report also erased 78,000 jobs from earlier months, yet unemployment slipped to 4% because 178,000 people left the workforce.",
+  "why": "The Federal Reserve is still widely expected to raise interest rates Wednesday, which affects what people pay on mortgages, car loans and credit cards.",
   "src": "AP",
-  "url": "https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30"
+  "url": "https://apnews.com/article/jobs-unemployment-artificial-intelligence-trump-inflation-960e9cbeb042b9d0ef9607ade6684ae9"
  },
  "top": [
   {
-   "id": "openai-revenue-miss",
-   "h": "Chip stocks drop before the open on a report that OpenAI is behind on sales",
-   "text": "The Wall Street Journal reported that the ChatGPT maker's yearly revenue pace was about $50 billion at the end of November, nearly 20% below its own target. Nasdaq futures fell about 2% early Friday. OpenAI did not respond to CNBC.",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-   "since": "2026-12-04"
-  },
-  {
-   "id": "jobs-report-fed",
-   "h": "November jobs report is due at 7:30 a.m.; jobless claims hit their lowest since 1969",
-   "text": "Forecasters expect about 86,000 to 90,000 new jobs and unemployment steady at 4.1%. New claims for unemployment benefits fell to 181,000 last week, though one economist cautioned that numbers around Thanksgiving are hard to trust.",
+   "id": "nvidia-sec-filing",
+   "h": "Nvidia misses a filing deadline and its stock drops 7.8% as AI shares slide",
+   "text": "Nvidia told regulators Friday it could not file its quarterly report on time, citing weak internal controls tied to the conduct of chief Jensen Huang and a former executive. Its board has outside lawyers investigating. Broadcom and AMD each fell about 8%.",
    "src": "AP",
-   "url": "https://apnews.com/article/jobs-layoffs-economy-consumers-e4f86442b550736793527887f84f4cbb",
-   "since": "2026-11-28"
+   "url": "https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270",
+   "since": "2026-12-05"
   },
   {
    "id": "iran-gulf-blockade",
-   "h": "Iran says three more tankers hit mines; soldiers dispute the Army's account of a deadly strike",
-   "text": "Iran's Revolutionary Guard said Friday that three tankers struck mines in the Strait of Hormuz, a claim that could not be verified. Separately, survivors of a March strike in Kuwait that killed six U.S. soldiers told AP the site was poorly defended, CNBC reports; the Army says it made every effort to protect them.",
+   "h": "A U.S. F-16 goes down near the Strait of Hormuz; the pilot is rescued",
+   "text": "President Donald Trump said Friday it is not yet clear whether the jet was hit or had a mechanical problem. The military said the pilot ejected near Oman and is in good condition.",
    "src": "AP",
-   "url": "https://apnews.com/article/mideast-iran-saudi-yemen-israel-december-4-2026-ccff1468a2a8e87631164e28f37b5ffc",
+   "url": "https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46",
    "since": "2026-11-28"
   },
   {
    "id": "hasan-execution",
-   "h": "Army readies a firing squad for the Fort Hood gunman as he makes a last Supreme Court appeal",
-   "text": "Nidal Hasan, who killed 13 people at the Texas base in 2009, is set to die at 1 p.m. Saturday. His lawyers say he has had no chance to challenge his sentence in a civilian court; prosecutors say he waited too long to try.",
+   "h": "Supreme Court declines to stop today's execution of the Fort Hood gunman",
+   "text": "Nidal Hasan, who killed 13 people at the Texas base in 2009, is set to die by firing squad at 1 p.m. Saturday. The justices gave no reasons. His lawyers filed a new emergency request in a Kansas federal court late Friday; the government urged the court to reject it.",
    "src": "AP",
-   "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-2c648854425bc0e9068c92f7b7f77ddc",
+   "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-supreme-court-5ff014580e581425749a95ec80ebd4a5",
    "since": "2026-12-03"
   },
   {
-   "id": "kaliningrad-tensions",
-   "h": "Russia accuses Europe of plotting to cut off Kaliningrad; Britain and France call the evidence fake",
-   "text": "Moscow summoned the British and French ambassadors Thursday over an online transcript of a supposed call between the two countries' leaders. London and Paris say the call is fake, Reuters reported. Kaliningrad is a piece of Russia on the Baltic Sea between Poland and Lithuania.",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
-   "since": "2026-12-04"
+   "id": "bolton-sentenced",
+   "h": "John Bolton gets six months in prison for mishandling classified information",
+   "text": "The former Trump national security adviser, later a critic of the president, was sentenced for sending classified information to relatives and told the judge he was wrong. Prosecutors had asked for five years; his lawyers, probation.",
+   "src": "AP",
+   "url": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842",
+   "since": "2026-12-05"
+  },
+  {
+   "id": "waltz-press-secretary",
+   "h": "Trump names U.N. Ambassador Mike Waltz as White House press secretary",
+   "text": "Waltz starts Jan. 1. He was national security adviser until last year, when he mistakenly added a journalist to a group chat about military strikes. The job has been mostly empty since Karoline Leavitt left in August.",
+   "src": "AP",
+   "url": "https://apnews.com/article/trump-press-secretary-un-mike-waltz-65505a7128b82541f350eb46179e995c",
+   "since": "2026-12-05"
   }
  ],
  "markets": {
-  "asof": "Thursday's close. Mortgage rate is Freddie Mac's weekly average from Dec. 3; bitcoin is Friday morning.",
+  "asof": "Friday's close. Mortgage rate is Freddie Mac's weekly average from Dec. 3; bitcoin is Saturday morning.",
   "rows": [
    {
     "name": "S&P 500",
-    "val": "7,405.98",
-    "chg": "+0.06%",
-    "dir": "flat"
+    "val": "7,297.07",
+    "chg": "-1.5%",
+    "dir": "down"
    },
    {
     "name": "Dow",
-    "val": "51,156.87",
-    "chg": "-0.2%",
+    "val": "50,760.79",
+    "chg": "-0.8%",
     "dir": "down"
    },
    {
     "name": "Nasdaq",
-    "val": "24,773.02",
-    "chg": "+0.3%",
-    "dir": "up"
+    "val": "24,186.78",
+    "chg": "-2.4%",
+    "dir": "down"
    },
    {
     "name": "10-year Treasury",
-    "val": "5.08%",
-    "chg": "0.00 pt",
-    "dir": "flat"
+    "val": "5.02%",
+    "chg": "-0.06 pt",
+    "dir": "down"
    },
    {
     "name": "30-year mortgage",
@@ -86,18 +86,18 @@
    },
    {
     "name": "Oil (WTI)",
-    "val": "$84.36",
-    "chg": "-3.0%",
+    "val": "$83.07",
+    "chg": "-1.5%",
     "dir": "down"
    },
    {
     "name": "Bitcoin",
-    "val": "$51,302",
-    "chg": "-2.2%",
+    "val": "$43,892",
+    "chg": "-9.1%",
     "dir": "down"
    }
   ],
-  "note": "Stocks ended little changed Thursday as Nvidia swung during its chief's testimony and closed down 0.8%; oil fell about 3%. Stock futures dropped early Friday after the OpenAI report, and traders see about a 92% chance the Federal Reserve raises rates Wednesday, CNBC reports."
+  "note": "AI stocks led Friday's drop after the Nvidia news and a Wall Street Journal report that OpenAI is behind on sales; more S&P 500 stocks rose than fell. Bitcoin fell below $50,000 for the first time in two years and kept sliding early Saturday."
  },
  "sections": [
   {
@@ -105,20 +105,20 @@
    "name": "Business and economy",
    "items": [
     {
-     "id": "trump-warsh-call",
-     "h": "Trump says the Fed chair phoned him days before a rate decision",
-     "text": "The president said Kevin Warsh called to praise the economy, and added that he thinks rates should go down, not up. The Fed, which Congress designed to set rates independently of the White House, declined to comment.",
+     "id": "jobs-report-fed",
+     "h": "Traders still expect the Fed to raise rates Wednesday",
+     "text": "Markets put the odds of a quarter-point increase above 94%; the Fed's rate now sits at 3.75% to 4%. One economist, Apollo's Torsten Slok, said weak hiring means a hike is no longer obvious.",
      "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-     "since": "2026-12-04"
+     "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+     "since": "2026-11-28"
     },
     {
-     "id": "tesla-spacex-merger",
-     "h": "Tesla's chair says there is no merger deal with SpaceX yet",
-     "text": "Robyn Denholm told shareholders Thursday she is leading Tesla's side of the talks. CNBC reported the two Elon Musk companies hope to announce a deal by Christmas; shareholders and regulators would have to approve it.",
+     "id": "tsmc-arizona-100b",
+     "h": "TSMC adds $100 billion to its Arizona chip campus",
+     "text": "The Taiwanese chipmaker broke ground Friday on a fifth Phoenix factory, lifting its planned spending there to $265 billion. Trump spoke at the event.",
      "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-     "since": "2026-11-30"
+     "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+     "since": "2026-12-05"
     }
    ]
   },
@@ -127,20 +127,20 @@
    "name": "U.S.",
    "items": [
     {
-     "id": "scotus-maine-vaccines",
-     "h": "Supreme Court turns down a father's religious challenge to Maine's school vaccine rule",
-     "text": "The court on Thursday denied his emergency request to exempt his son; Justices Samuel Alito and Neil Gorsuch would have granted it. Maine ended religious exemptions in 2019, and the father says that violates his right to practice his faith.",
-     "src": "NPR",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
-     "since": "2026-12-04"
+     "id": "shutdown-deadline-dec11",
+     "h": "Congress has until Friday to fund the government",
+     "text": "Federal funding runs out Dec. 11. Travel groups warn a shutdown could snarl holiday trips, as last year's 43-day lapse did.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+     "since": "2026-12-05"
     },
     {
-     "id": "saudi-nuclear-deal",
-     "h": "Senate nears a vote on Trump's civilian nuclear deal with Saudi Arabia",
-     "text": "Democrats are forcing a vote to disapprove it, possible as early as Thursday or next week, and aides expect it to be close. Critics, including some Republicans, say it lacks safeguards; Trump says it bars uranium enrichment.",
+     "id": "congress-stock-trading",
+     "h": "House Republicans plan a vote on limiting stock trades by top officials",
+     "text": "Two bills unveiled Friday would cover Congress, the president, the vice president and the Supreme Court. Democrats, set to lead the House in January, say they will pass a broader ban then.",
      "src": "AP",
-     "url": "https://apnews.com/article/trump-saudi-nuclear-deal-senate-vote-420c5fa79d04ff0c8256aff3fc808800",
-     "since": "2026-12-04"
+     "url": "https://apnews.com/article/congress-stock-trading-bill-ban-republicans-democrats-c26fc452f6e41dbc3e3ba2b400fff876",
+     "since": "2026-12-05"
     }
    ]
   },
@@ -149,20 +149,20 @@
    "name": "World",
    "items": [
     {
-     "id": "israel-coalition",
-     "h": "Eisenkot's bid to replace Netanyahu may come down to two rabbis in their 90s",
-     "text": "The opposition leader has until Sunday to form a government or ask for two more weeks. He needs an ultra-Orthodox party whose spiritual leaders must approve any deal; the sticking point is drafting ultra-Orthodox men into the military.",
+     "id": "ukraine-russia-losses",
+     "h": "Britain's spy chief says more than 600,000 Russian troops have died in Ukraine",
+     "text": "MI6 head Blaise Metreweli gave the estimate Saturday, about 100,000 above Britain's September figure. Russia did not immediately comment; neither side regularly reports its losses.",
      "src": "AP",
-     "url": "https://apnews.com/article/israel-elections-netanyahu-eisenkot-knesset-middle-east-c3c451618d4538910a905083b0e44f83",
-     "since": "2026-12-02"
+     "url": "https://apnews.com/article/russia-ukraine-war-kyiv-aerial-bombardment-21e5dbd1accf1235548f3487fea4590b",
+     "since": "2026-12-05"
     },
     {
-     "id": "nobel-chair-replaced",
-     "h": "Norway's ruling party declines to renew the Nobel Peace Prize committee's chair",
-     "text": "Labour lawmakers picked a theologian to replace Jørgen Watne Frydnes when his term ends Dec. 31. The committee had warned against any appointment that could look political; the party praised his work.",
-     "src": "AP via NPR",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
-     "since": "2026-12-04"
+     "id": "israel-coalition",
+     "h": "Israel's Eisenkot faces a Sunday deadline to form a government",
+     "text": "Israeli media report he may declare this weekend that he can form one, or ask for 14 more days. Benjamin Netanyahu renewed his offer of a unity government Friday; Eisenkot dismissed it.",
+     "src": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/",
+     "since": "2026-12-02"
     }
    ]
   },
@@ -171,19 +171,19 @@
    "name": "Tech and AI",
    "items": [
     {
-     "id": "anthropic-nasdaq-100",
-     "h": "Anthropic will join the Nasdaq-100 on Dec. 21",
-     "text": "The Claude maker's shares rose 8% Thursday to $121.04, two weeks after its record stock debut. Joining the index could bring new buying from funds that track it.",
+     "id": "bitcoin-encryption-fears",
+     "h": "Bitcoin sinks on worries that AI could one day crack its security",
+     "text": "The slide followed a National Security Agency warning that AI can now solve hard math problems that matter for digital security; the agency said there is no immediate, widespread threat. On Monday, Anthropic said its models found a theoretical way to crack encryption math that cannot be used in attacks today.",
      "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-     "since": "2026-12-04"
+     "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+     "since": "2026-12-05"
     },
     {
-     "id": "meta-eu-scam-ads",
-     "h": "EU says Meta is not doing enough to stop scam ads",
-     "text": "In a preliminary finding Thursday, the European Commission said Facebook and Instagram carried millions of deceptive ads, including AI-made fakes of public figures, and that Meta could face a large fine. Meta said it firmly rejects the findings.",
-     "src": "AP",
-     "url": "https://apnews.com/article/meta-scam-ads-european-union-fine-c2a5025bc30bd59fc81495f0a5a05774",
+     "id": "openai-revenue-miss",
+     "h": "OpenAI tells staff to brace for life as a public company",
+     "text": "In a memo seen by CNBC, President Greg Brockman said revenue will be the company's most important measure. Its stock listing is expected next year.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
      "since": "2026-12-04"
     }
    ]
@@ -193,28 +193,20 @@
    "name": "Texas and DFW",
    "items": [
     {
-     "id": "mattie-parker-exit",
-     "h": "Fort Worth Mayor Mattie Parker won't run again",
-     "text": "Parker, 43, mayor since 2021, said Thursday that her family has to come first and that she will hand off to a successor this spring. She is one of the few Republican mayors of a major U.S. city.",
+     "id": "hd93-lomick-ineligible",
+     "h": "State rules a Tarrant County Democrat ineligible for the Texas House seat she won",
+     "text": "Secretary of State Robert Howden said Friday that Ericka Lomick cannot serve in House District 93 because of a 2011 federal fraud conviction. Lomick has said she is fully qualified. Who will represent the Fort Worth-area district is unsettled.",
      "src": "The Texas Tribune",
-     "url": "https://www.texastribune.org/2026/12/03/fort-worth-mayor-mattie-parker-will-not-seek-reelection/",
-     "since": "2026-12-04"
+     "url": "https://www.texastribune.org/2026/12/04/texas-house-district-93-ericka-lomick-felony-ineligible-secretary-of-state/",
+     "since": "2026-12-05"
     },
     {
-     "id": "tx-ag-johnson",
-     "h": "Texas' incoming Democratic attorney general plans to drop some of the state's court fights",
-     "text": "Nathan Johnson, the first Democrat elected to the job since 1994, told The Texas Tribune he will stop defending some Republican-passed laws and review cases he considers political. He takes office in January.",
+     "id": "hisd-miles-resigns",
+     "h": "Houston schools chief Mike Miles plans to resign",
+     "text": "Miles, appointed in 2023 when the state took over Texas' largest district, confirmed the plan to The Texas Tribune. Supporters point to far fewer failing campuses; critics cite teachers and students leaving.",
      "src": "The Texas Tribune",
-     "url": "https://www.texastribune.org/2026/12/04/texas-attorney-general-nathan-johnson-democrat-conservative-legal-power/",
-     "since": "2026-12-04"
-    },
-    {
-     "id": "ercot-data-center-disclosure",
-     "h": "Only 6 of 400-plus Texas data center projects agree to share water and power details",
-     "text": "Grid operator ERCOT wants to publish their water use, power demand and noise levels. It will drop a request for exact locations and extend Friday's deadline; an industry group says some details are sensitive.",
-     "src": "The Texas Tribune",
-     "url": "https://www.texastribune.org/2026/12/03/texas-data-centers-water-electricty-noise-information/",
-     "since": "2026-12-04"
+     "url": "https://www.texastribune.org/2026/12/04/houston-superintendent-mike-miles-takeover-resigns/",
+     "since": "2026-12-05"
     }
    ]
   },
@@ -224,19 +216,27 @@
    "items": [
     {
      "id": "mortgage-rates-10yr",
-     "h": "Mortgage rates hold near this year's high",
-     "text": "Freddie Mac's weekly 30-year average stayed at 7.21%, up from 6.19% a year ago. Mortgage News Daily's daily index was 7.44% on Thursday.",
-     "src": "AP",
-     "url": "https://apnews.com/article/mortgages-housing-homebuyers-interest-rates-4e5adec8ab992437070eb32e063e3367",
+     "h": "Daily mortgage rates dip after the jobs report",
+     "text": "Mortgage News Daily's 30-year index fell to 7.37% Friday from 7.44%. Freddie Mac's weekly average, released Thursday, held at 7.21%, up from 6.19% a year ago.",
+     "src": "Mortgage News Daily",
+     "url": "https://www.mortgagenewsdaily.com/mortgage-rates",
      "since": "2026-12-02"
     },
     {
      "id": "realtor-2027-forecast",
-     "h": "Realtor.com expects 2027 home sales to be the slowest since 1995",
-     "text": "Its forecast sees mortgage rates averaging 6.9% and prices rising 1.2%, less than inflation. Buyers would gain bargaining power in many markets, but homes would not get more affordable.",
+     "h": "Forecast sees Dallas-Fort Worth home prices slipping 3.2% in 2027",
+     "text": "Realtor.com projects price drops in 11 of the 100 largest metro areas, four of them in Texas. Its economist says a building boom left more homes for sale.",
      "src": "Realtor.com",
-     "url": "https://www.realtor.com/research/2027-national-housing-forecast/",
+     "url": "https://www.realtor.com/news/trends/home-prices-forecast-2027-cities/",
      "since": "2026-12-04"
+    },
+    {
+     "id": "tx-hb1320-disaster-tax-rate",
+     "h": "Texas bill would let disaster-hit counties raise property taxes more without a vote",
+     "text": "House Bill 1320, filed Dec. 1 by Rep. Trey Martinez Fischer, would let local governments in large federally declared disaster areas use an 8% limit, instead of the usual 3.5%, before needing voter approval.",
+     "src": "The Texas Dispatch",
+     "url": "https://thetexasdispatch.com/hb-1320-disaster-area-voter-approval-tax-rate",
+     "since": "2026-12-05"
     }
    ]
   }
@@ -245,225 +245,214 @@
   "title": "For your business",
   "items": [
    {
-    "id": "tx-hb1322-officer-exemption",
-    "h": "Texas bill would let local governments exempt a peace officer's home from property tax",
-    "text": "House Bill 1322, filed Dec. 1 by Rep. Katrina Pierson, scales the optional exemption from 20% after five years of service to 100% after 25. It would start in 2028 only if voters approve a constitutional amendment.",
-    "src": "The Texas Dispatch",
-    "url": "https://thetexasdispatch.com/hb-1322-hjr-82-peace-officer-homestead-exemption/",
-    "since": "2026-12-04",
-    "why": "Anyone who tracks Texas property tax law may want to add it to the list of prefiled exemption bills to watch when the Legislature meets in January."
+    "id": "openai-openworks",
+    "h": "OpenAI starts a free AI coaching program for small businesses",
+    "text": "OpenWorks pairs independently owned businesses with a local helper for a hands-on project, plus three free months of ChatGPT Business. Inc. reports the pilot covers more than 20 cities, including Austin. Software, venture-backed and private equity-owned firms are not eligible.",
+    "src": "OpenAI",
+    "url": "https://openai.com/openworks/",
+    "since": "2026-12-05",
+    "why": "A small-business owner curious about AI might check whether the pilot reaches their city and what it involves."
    },
    {
     "id": "michigan-mh-reforms",
-    "h": "Michigan House passes six bills rewriting manufactured housing law",
-    "text": "The package passed Thursday with broad bipartisan support. A sponsor said it gives residents the right to buy their community as a co-op if it is sold. It goes back to the Senate, then to Gov. Gretchen Whitmer.",
-    "src": "Michigan Advance",
-    "url": "https://michiganadvance.com/2026/12/03/michigan-house-passes-manufactured-housing-reforms-with-broad-bipartisan-support/",
+    "h": "Michigan's mobile home park overhaul needs one more Senate vote",
+    "text": "The House-passed bills would give residents a first chance to negotiate when a park is for sale and give owners who sell to residents a 15% tax credit. The Senate meets Dec. 8-10.",
+    "src": "Bridge Michigan via AP",
+    "url": "https://apnews.com/article/michigan-mobile-home-laws-overhaul-9378d5023621f7cced5f757b06fbc5df",
     "since": "2026-12-04",
-    "why": "Park owners and buyers may want to watch whether resident purchase rights like these spread to other states."
+    "why": "Park owners and buyers may want to watch whether resident-purchase rules like these spread to other states."
    },
    {
-    "id": "southlake-term-limits",
-    "h": "Southlake voters will decide on a longer sit-out for term-limited council members",
-    "text": "The council voted unanimously Dec. 1 to put a charter change on the May 1 ballot. Anyone who has served two full three-year terms would have to wait three years, up from one, before running again.",
-    "src": "Community Impact",
-    "url": "https://communityimpact.com/grapevine-colleyville-southlake/government/southlake-city-council-term-limits-put-to-a-vote-in-may-1-election/",
-    "since": "2026-12-04",
-    "why": "Residents and people who do business with the city may want to mark the May 1 election."
+    "id": "saco-blue-haven-coop",
+    "h": "Residents of a 251-home Maine park are buying it for $23.8 million",
+    "text": "The Blue Haven co-op in Saco voted Nov. 21 to buy the park, helped by a $500,000 federal grant to the city. The effort began after lot rents rose nearly 30%; the city later capped yearly increases at 5%.",
+    "src": "The Maine Wire",
+    "url": "https://www.themainewire.com/2026/12/saco-awarded-500000-federal-grant-to-support-resident-purchase-of-blue-haven-mobile-home-park/",
+    "since": "2026-12-05",
+    "why": "Park investors may want to watch how cities answer steep lot-rent increases."
+   },
+   {
+    "id": "walker-county-etj-roads",
+    "h": "Walker County won't take over new roads near Huntsville unless they meet county standards",
+    "text": "Commissioners voted 4-0 Monday. The decision covers roads built under the county's development agreement with the city of Huntsville.",
+    "src": "The Huntsville Item",
+    "url": "https://www.itemonline.com/news/commissioners-vote-to-reject-citys-substandard-roads-seek-meeting-with-city-council/article_7c5e8c85-7bea-4d8b-9a59-9644bb064dd3.html",
+    "since": "2026-12-05",
+    "why": "Anyone buying or developing lots just outside Huntsville may want to ask who will maintain the road."
    }
   ]
  },
  "week": [
   {
-   "d": "Fri",
-   "text": "November jobs report at 7:30 a.m. Central. Consumer sentiment survey."
-  },
-  {
    "d": "Sat",
-   "text": "The Army's planned execution of Nidal Hasan at Fort Hood at 1 p.m., unless the Supreme Court steps in."
+   "text": "The Army's planned execution of Nidal Hasan at Fort Hood at 1 p.m."
   },
   {
    "d": "Sun",
-   "text": "Deadline for Israel's Eisenkot to form a government or ask for a two-week extension."
+   "text": "Deadline for Israel's Eisenkot to form a government or ask for a 14-day extension."
   },
   {
    "d": "Tue",
-   "text": "Early voting ends in Texas local runoffs, including the Tarrant appraisal board; election day is Dec. 12. Texas school voucher applications open."
+   "text": "Early voting ends in Texas local runoffs, including the Tarrant appraisal board."
   },
   {
    "d": "Wed",
-   "text": "Federal Reserve decision on interest rates."
+   "text": "Federal Reserve decision on interest rates. Nvidia has said it expects to file its late quarterly report by Wednesday."
   },
   {
    "d": "Thu",
-   "text": "November consumer price report at 7:30 a.m. Central."
+   "text": "November consumer price report. Houston school board considers its superintendent's resignation."
+  },
+  {
+   "d": "Fri",
+   "text": "Deadline for Congress to fund the government and avoid a shutdown."
+  },
+  {
+   "d": "Next Sat",
+   "text": "Election day in Texas local runoffs."
   }
  ],
  "say": [
-  "Senators from both parties pressed Nvidia's chief for more than three hours, then approved a possible subpoena for the commerce secretary with no audible dissent.",
-  "New claims for unemployment benefits fell to 181,000 last week, the lowest since May 1969.",
-  "Fort Worth Mayor Mattie Parker says she won't seek another term."
+  "The economy lost 6,000 jobs in November, yet unemployment fell to 4%, the lowest since January 2025.",
+  "The S&P 500 fell 1.5% Friday even though more of its stocks rose than fell, because big AI names dropped hard.",
+  "A Tarrant County candidate who won a Texas House seat was ruled ineligible Friday over a 2011 fraud conviction."
  ],
  "sources": [
   {
-   "t": "AP: takeaways from Huang's Senate hearing",
-   "u": "https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30"
+   "t": "AP: November jobs report",
+   "u": "https://apnews.com/article/jobs-unemployment-artificial-intelligence-trump-inflation-960e9cbeb042b9d0ef9607ade6684ae9"
   },
   {
-   "t": "CNBC: takeaways from Huang's Senate hearing",
-   "u": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+   "t": "CNBC: November jobs report",
+   "u": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
   },
   {
-   "t": "CNBC: OpenAI revenue report and chip stocks",
-   "u": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-  },
-  {
-   "t": "CNBC: stock market live updates",
-   "u": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
-  },
-  {
-   "t": "AP: world markets and Thursday's U.S. close",
+   "t": "AP: Friday's stock market close",
    "u": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"
-  },
-  {
-   "t": "AP: weekly jobless claims",
-   "u": "https://apnews.com/article/jobs-layoffs-economy-consumers-e4f86442b550736793527887f84f4cbb"
-  },
-  {
-   "t": "CNBC: what to expect from the jobs report",
-   "u": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
-  },
-  {
-   "t": "AP: Iran says tankers struck mines",
-   "u": "https://apnews.com/article/mideast-iran-saudi-yemen-israel-december-4-2026-ccff1468a2a8e87631164e28f37b5ffc"
-  },
-  {
-   "t": "CNBC: soldiers' accounts of the Kuwait strike",
-   "u": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html"
-  },
-  {
-   "t": "AP: Army prepares for Hasan's execution",
-   "u": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-2c648854425bc0e9068c92f7b7f77ddc"
-  },
-  {
-   "t": "CNBC: Russia, Kaliningrad and the disputed call",
-   "u": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html"
-  },
-  {
-   "t": "CNBC: S&P 500 quote",
-   "u": "https://www.cnbc.com/quotes/.SPX"
-  },
-  {
-   "t": "CNBC: Dow quote",
-   "u": "https://www.cnbc.com/quotes/.DJI"
-  },
-  {
-   "t": "CNBC: Nasdaq quote",
-   "u": "https://www.cnbc.com/quotes/.IXIC"
-  },
-  {
-   "t": "CNBC: 10-year Treasury quote",
-   "u": "https://www.cnbc.com/quotes/US10Y"
   },
   {
    "t": "CNBC: Treasury yields and Fed rate odds",
    "u": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
   },
   {
+   "t": "CNBC: 10-year Treasury quote",
+   "u": "https://www.cnbc.com/quotes/US10Y"
+  },
+  {
    "t": "CNBC: WTI crude quote",
    "u": "https://www.cnbc.com/quotes/@CL.1"
   },
   {
-   "t": "Newsquawk: Thursday's oil settlement",
-   "u": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-263-lower-at-usd-8436bbl-brent-g7-settles-usd-239-lower-at-usd-9294bbl"
+   "t": "CNBC: bitcoin quote",
+   "u": "https://www.cnbc.com/quotes/BTC.CM="
   },
   {
-   "t": "CoinDesk: bitcoin price",
-   "u": "https://www.coindesk.com/price/bitcoin"
+   "t": "CNBC: bitcoin falls below $50,000",
+   "u": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
   },
   {
-   "t": "AP: Freddie Mac weekly mortgage rates",
-   "u": "https://apnews.com/article/mortgages-housing-homebuyers-interest-rates-4e5adec8ab992437070eb32e063e3367"
+   "t": "Freddie Mac: weekly mortgage rates",
+   "u": "https://www.freddiemac.com/pmms"
   },
   {
    "t": "Mortgage News Daily: rate index",
    "u": "https://www.mortgagenewsdaily.com/mortgage-rates"
   },
   {
-   "t": "CNBC: Trump on his call with Warsh",
-   "u": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+   "t": "AP: Nvidia misses its filing deadline",
+   "u": "https://apnews.com/article/nvidia-jensen-huang-sec-deadline-missed-0c915a08f80750566fd90d8086f9e270"
   },
   {
-   "t": "CNBC: Tesla chair on SpaceX merger talks",
-   "u": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+   "t": "CNBC: Nvidia delays its quarterly filing",
+   "u": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
   },
   {
-   "t": "NPR: Supreme Court and Maine's vaccine rule",
-   "u": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs"
+   "t": "AP: F-16 down near the Strait of Hormuz",
+   "u": "https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46"
   },
   {
-   "t": "AP: Senate vote on the Saudi nuclear deal",
-   "u": "https://apnews.com/article/trump-saudi-nuclear-deal-senate-vote-420c5fa79d04ff0c8256aff3fc808800"
+   "t": "AP: Supreme Court and Hasan's execution",
+   "u": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-supreme-court-5ff014580e581425749a95ec80ebd4a5"
   },
   {
-   "t": "AP: Eisenkot's coalition talks",
-   "u": "https://apnews.com/article/israel-elections-netanyahu-eisenkot-knesset-middle-east-c3c451618d4538910a905083b0e44f83"
+   "t": "AP: Bolton sentenced",
+   "u": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842"
   },
   {
-   "t": "AP via NPR: Nobel Peace Prize committee chair",
-   "u": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted"
+   "t": "AP: Waltz named press secretary",
+   "u": "https://apnews.com/article/trump-press-secretary-un-mike-waltz-65505a7128b82541f350eb46179e995c"
   },
   {
-   "t": "CNBC: Anthropic to join the Nasdaq-100",
-   "u": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+   "t": "CNBC: TSMC expands in Arizona",
+   "u": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
   },
   {
-   "t": "AP: EU finding on Meta scam ads",
-   "u": "https://apnews.com/article/meta-scam-ads-european-union-fine-c2a5025bc30bd59fc81495f0a5a05774"
+   "t": "CNBC: shutdown deadline and holiday travel",
+   "u": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html"
   },
   {
-   "t": "The Texas Tribune: Mattie Parker will not seek reelection",
-   "u": "https://www.texastribune.org/2026/12/03/fort-worth-mayor-mattie-parker-will-not-seek-reelection/"
+   "t": "AP: House stock-trading bills",
+   "u": "https://apnews.com/article/congress-stock-trading-bill-ban-republicans-democrats-c26fc452f6e41dbc3e3ba2b400fff876"
   },
   {
-   "t": "The Texas Tribune: Attorney General-elect Nathan Johnson",
-   "u": "https://www.texastribune.org/2026/12/04/texas-attorney-general-nathan-johnson-democrat-conservative-legal-power/"
+   "t": "AP: MI6 chief on Russian losses",
+   "u": "https://apnews.com/article/russia-ukraine-war-kyiv-aerial-bombardment-21e5dbd1accf1235548f3487fea4590b"
   },
   {
-   "t": "The Texas Tribune: front page",
-   "u": "https://www.texastribune.org/"
+   "t": "The Times of Israel: Eisenkot's coalition deadline",
+   "u": "https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/"
   },
   {
-   "t": "The Texas Tribune: ERCOT and data center disclosures",
-   "u": "https://www.texastribune.org/2026/12/03/texas-data-centers-water-electricty-noise-information/"
+   "t": "AP: Anthropic's encryption research",
+   "u": "https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596"
   },
   {
-   "t": "The Texas Tribune: school voucher applications",
-   "u": "https://www.texastribune.org/2026/12/03/texas-comptroller-2027-school-voucher-applications/"
+   "t": "CNBC: OpenAI memo to employees",
+   "u": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+  },
+  {
+   "t": "The Texas Tribune: House District 93 ruling",
+   "u": "https://www.texastribune.org/2026/12/04/texas-house-district-93-ericka-lomick-felony-ineligible-secretary-of-state/"
+  },
+  {
+   "t": "The Texas Tribune: Houston superintendent to resign",
+   "u": "https://www.texastribune.org/2026/12/04/houston-superintendent-mike-miles-takeover-resigns/"
   },
   {
    "t": "The Texas Tribune: local runoff election dates",
    "u": "https://www.texastribune.org/2026/12/02/texas-local-runoff-elections-december-2026/"
   },
   {
-   "t": "Realtor.com: 2027 housing forecast",
-   "u": "https://www.realtor.com/research/2027-national-housing-forecast/"
+   "t": "Realtor.com: metro areas where prices may fall in 2027",
+   "u": "https://www.realtor.com/news/trends/home-prices-forecast-2027-cities/"
   },
   {
-   "t": "The Texas Dispatch: House Bill 1322",
-   "u": "https://thetexasdispatch.com/hb-1322-hjr-82-peace-officer-homestead-exemption/"
+   "t": "The Texas Dispatch: House Bill 1320",
+   "u": "https://thetexasdispatch.com/hb-1320-disaster-area-voter-approval-tax-rate"
   },
   {
-   "t": "Michigan Advance: manufactured housing bills",
-   "u": "https://michiganadvance.com/2026/12/03/michigan-house-passes-manufactured-housing-reforms-with-broad-bipartisan-support/"
+   "t": "OpenAI: OpenWorks",
+   "u": "https://openai.com/openworks/"
   },
   {
-   "t": "Community Impact: Southlake term limits",
-   "u": "https://communityimpact.com/grapevine-colleyville-southlake/government/southlake-city-council-term-limits-put-to-a-vote-in-may-1-election/"
+   "t": "Inc.: OpenWorks eligibility and cities",
+   "u": "https://www.inc.com/moses-jeanfrancois/openai-offering-small-businesses-free-hands-on-help/91444724"
   },
   {
-   "t": "Bureau of Labor Statistics: consumer price report schedule",
-   "u": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   "t": "Bridge Michigan via AP: mobile home park bills",
+   "u": "https://apnews.com/article/michigan-mobile-home-laws-overhaul-9378d5023621f7cced5f757b06fbc5df"
+  },
+  {
+   "t": "The Maine Wire: Blue Haven resident purchase",
+   "u": "https://www.themainewire.com/2026/12/saco-awarded-500000-federal-grant-to-support-resident-purchase-of-blue-haven-mobile-home-park/"
+  },
+  {
+   "t": "The Huntsville Item: county vote on roads",
+   "u": "https://www.itemonline.com/news/commissioners-vote-to-reject-citys-substandard-roads-seek-meeting-with-city-council/article_7c5e8c85-7bea-4d8b-9a59-9644bb064dd3.html"
+  },
+  {
+   "t": "AP: the week ahead for the Fed and inflation",
+   "u": "https://apnews.com/article/inflation-fed-interest-rates-home-sales-cc2e8f5783d96fd7e7a75d716bf09f0d"
   }
  ],
  "sourceNote": "Summaries are written fresh each morning from the linked sources. Tap a source to read the full story."
