@@ -1,190 +1,187 @@
 {
  "_guide": "This file is the whole daily edition. The page (index.html) only renders it. Keep every key name and shape exactly as shown here. All text is plain text (no HTML). Write for a smart 12-year-old: short sentences, plain words. Times: put real ISO timestamps with the Central offset in every 'start' field; the page formats them. 'since' = the date (YYYY-MM-DD) an item first appeared in an edition; copy it forward unchanged while the item stays, set it to today's date for anything new (the page shows a New tag from it). Every url must start with https:// and be a real page you opened or found in search results; clip urls are YouTube search links. Leave out any section you cannot fill with checked facts rather than guessing.",
- "build": "2026-12-05T05:55:13-06:00",
- "edition": "Saturday edition",
- "headline": "Carroll's season ends four yards short. The Mavs are out of the Cup, too.",
- "sub": "A rough Friday night for your teams: Carroll lost 35-27 and the Mavs lost 129-122. Baylor basketball gets a chance to lift the mood today at 11. Tap 2 min if you're in a hurry.",
+ "build": "2026-12-06T05:54:29-06:00",
+ "edition": "Sunday edition",
+ "headline": "Baylor beats Memphis 90-76, and the playoff bracket and Baylor's bowl game come out at 11 today",
+ "sub": "A good Saturday for Baylor basketball. At 11 this morning the playoff field and the bowl games are announced, and the Cowboys play Monday night in Seattle without Turpin and Ferguson. Tap 2 min if you're in a hurry.",
  "signoff": "A fresh edition lands every morning around 6.",
  "top5": [
   {
-   "id": "carroll-guyer-final",
-   "bold": "Guyer 35, Carroll 27. The Dragons' season is over.",
-   "text": "Carroll led 10-6 at halftime of the regional final. Then Denton Guyer scored four touchdowns in about a quarter, one of them on a punt return. Carroll got the ball back late, needing a touchdown and a two-point play to tie, and reached Guyer's 4-yard line. A fourth-down pass missed with 12 seconds left. The Dragons finish 11-3.",
-   "since": "2026-12-05"
-  },
-  {
-   "id": "mavs-spurs-cup-final",
-   "bold": "Spurs 129, Mavs 122. Dallas is out of the NBA Cup.",
-   "text": "Cooper Flagg scored 38 and Daniel Gafford had a career-high 32. Dallas came from 17 down to tie it at 108 with under five minutes left. Then Victor Wembanyama, who scored 40, and the Spurs pulled away. It's three losses in a row for the Mavs, who are 12-10. They play again Thursday.",
-   "since": "2026-12-05"
-  },
-  {
    "id": "cowboys-turpin-out",
-   "bold": "KaVontae Turpin is out for Monday night.",
-   "text": "The Cowboys' kick returner has a toe injury and is in a boot. Right guard Tyler Booker was listed as limited for a second day, and the team says he thinks he can play. In Seattle, backup quarterback Drew Lock will have elbow surgery and is done for the year.",
+   "bold": "The Cowboys play Monday night in Seattle, and five of them are out.",
+   "text": "KaVontae Turpin (toe), tight end Jake Ferguson, receiver Jonathan Mingo, guard T.J. Bass and tackle L.T. Overton will not play. Right guard Tyler Booker and rookie pass rusher Malachi Lawrence are questionable, and Cowboys Wire reports both are expected back. Seattle is favored by 6.5 and is missing its starting right tackle and right guard.",
    "since": "2026-12-05"
   },
   {
-   "id": "baylor-memphis-mccurdy",
-   "bold": "Baylor hosts Memphis at 11, and the quarterback signed.",
-   "text": "The basketball team is favored by 10.5 points this morning on ESPN2 and wants to stop a two-game losing streak. In football, quarterback Brice McCurdy made it official with Baylor on Friday, so TCU did not get him back. Baylor finds out its bowl game on Sunday.",
-   "since": "2026-12-05"
+   "id": "baylor-memphis-win",
+   "bold": "Baylor 90, Memphis 76. The Bears snapped their two-game skid.",
+   "text": "Kayden Mingo had 18 points, nine assists and six rebounds, his brother Dylan scored 16, and Isaac Celiscar added 18. Baylor is 6-3 and has now won 57 nonconference home games in a row, the longest active streak in the country. Queens visits Waco on Wednesday.",
+   "since": "2026-12-06"
   },
   {
-   "id": "utah-tech-big12",
-   "bold": "Utah won the Big 12 with three seconds left.",
-   "text": "Texas Tech led 33-14 late in the third quarter in Arlington. Unbeaten Utah came all the way back and won 34-33 on a short touchdown pass. Also Friday: the Hawks knocked the 76ers out of the NBA Cup, and Ohio State said it will skip its bowl game.",
-   "since": "2026-12-05"
+   "id": "cfp-selection-sunday",
+   "bold": "The playoff bracket and every bowl game come out at 11 this morning.",
+   "text": "ESPN shows it live. Wake Forest beat Miami 34-31 for the ACC title, Indiana beat UCLA 31-21, and Utah is 13-0, so the 12 teams look set and the fight is over who gets a first-round bye. Baylor (6-6) learns its bowl game too. ESPN and CBS both project Baylor against Missouri in the Texas Bowl in Houston on Dec 31, but that is a guess until the real one comes out.",
+   "since": "2026-12-06"
+  },
+  {
+   "id": "georgia-texas-sec",
+   "bold": "Georgia 34, Texas 17 in the last SEC title game.",
+   "text": "The top-ranked Bulldogs built a 21-point lead and held off a Texas rally in the third quarter. Georgia has now won three SEC titles in a row. Texas is 10-3, still in the playoff, but it may lose its first-round bye.",
+   "since": "2026-12-06"
+  },
+  {
+   "id": "mavs-next-portland",
+   "bold": "The Mavs play Thursday at home, with five days to heal.",
+   "text": "Dallas hosts Portland at 7 PM Thursday at American Airlines Center, its first game since the Cup loss. Kyrie Irving has a bruised back and has made 4 of his last 28 threes. Portland (15-8) lost 102-88 at Memphis on Saturday without Damian Lillard.",
+   "since": "2026-12-06"
   }
  ],
  "scoreboard": [
   {
-   "team": "carroll",
-   "title": "Guyer 35, Carroll 27",
-   "detail": "Regional final · Friday · led 10-6 at halftime · stopped at the 4-yard line with 12 seconds left",
-   "badge": "L",
-   "note": "Final"
-  },
-  {
-   "team": "mavs",
-   "title": "Spurs 129, Mavs 122",
-   "detail": "NBA Cup quarterfinal · Friday · Flagg 38 points, Gafford 32 · Wembanyama 40",
-   "badge": "L",
-   "note": "Final"
-  },
-  {
    "team": "baylor",
-   "title": "Memphis at Baylor",
-   "detail": "Basketball · Today · ESPN2 · Baylor favored by 10.5",
-   "badge": "NEXT",
-   "start": "2026-12-05T11:00:00-06:00"
+   "title": "Baylor 90, Memphis 76",
+   "detail": "Basketball · Saturday · Mingo 18 points and 9 assists, Celiscar 18 · 57th straight nonconference home win",
+   "badge": "W",
+   "note": "Final"
   },
   {
    "team": "cowboys",
    "title": "Cowboys at Seahawks",
-   "detail": "Monday Night Football, Dec 7 · ESPN and ABC · Seattle favored by 6.5",
+   "detail": "Monday Night Football, Dec 7 · ESPN and ABC · Seattle favored by 6.5 · Turpin and Ferguson out",
    "badge": "NEXT",
    "start": "2026-12-07T19:15:00-06:00"
+  },
+  {
+   "team": "baylor",
+   "title": "Queens at Baylor",
+   "detail": "Basketball · Wednesday · ESPN+ · A home game Baylor should win",
+   "badge": "NEXT",
+   "start": "2026-12-09T19:00:00-06:00"
+  },
+  {
+   "team": "mavs",
+   "title": "Trail Blazers at Mavericks",
+   "detail": "Thursday, Dec 10 · American Airlines Center · first game since the Cup loss",
+   "badge": "NEXT",
+   "start": "2026-12-10T19:00:00-06:00"
   }
  ],
  "gameday": [
   {
-   "team": "baylor",
-   "start": "2026-12-05T11:00:00-06:00",
-   "title": "Memphis at Baylor (basketball)",
-   "tv": "ESPN2",
-   "line": "Baylor is favored by 10.5 points",
-   "odds": "Baylor about 80% to win, per ESPN's model",
-   "preview": "Baylor is 5-3 and has lost two in a row, 72-64 to Gonzaga and 88-69 to TCU. Memphis is 7-2 and has gone 6-1 against teams with winning records. The Tigers make about eight three-pointers a game, one more than Baylor usually allows.",
-   "stakes": "It's a non-conference game, so it does not count in the Big 12 standings. But Baylor needs good wins for March, and it does not want a three-game losing streak in early December.",
-   "prediction": "The betting line and ESPN's model both like Baylor, and the Bears are 4-0 at home. Lean Baylor, as long as it slows down Memphis guard Jayden Reid.",
+   "team": "cowboys",
+   "start": "2026-12-07T19:15:00-06:00",
+   "title": "Cowboys at Seahawks (Monday Night Football)",
+   "tv": "ESPN / ABC",
+   "line": "Seattle is favored by 6.5 points",
+   "odds": "The over/under is 51.5 total points. NFL Playoff Path gives Dallas about a 2.5% chance to make the playoffs",
+   "preview": "Dallas is 5-7 and Seattle is 6-5, and both teams lost last week after leading in the second half. Dallas has the NFL's top-scoring offense at 31.3 points a game, but its defense is near the bottom in points and yards allowed. Seattle has given up a 100-yard game to only one receiver all season, but its best receiver, Jaxon Smith-Njigba, leads the league in yards.",
+   "stakes": "Dallas is 11th in the NFC and two games behind the Rams for the last wild-card spot. A win makes it 6-7 and sends the Cowboys into their bye week with a path. A loss makes it 5-8, and the rest of December starts to look like a tryout for next year.",
+   "prediction": "Lean Seattle. The Seahawks are favored by 6.5 and are at home, and Dallas is missing its returner, its tight end and two linemen. Dallas can keep it close because it scores, but it has allowed 20 or more points in 19 games in a row.",
    "watch": [
-    "Jayden Reid. The Memphis guard averages 22.0 points and 5.8 assists.",
-    "Kayden Mingo. Baylor's top scorer had 26 in the loss to TCU.",
-    "The three-point line. Memphis makes 7.8 threes a game. Baylor gives up 6.8.",
-    "Caden Powell. Baylor's senior center is from Waco. Against a team that likes to shoot from outside, Baylor can use his size near the basket."
+    "Smith-Njigba against the Dallas secondary. He leads the NFL with 1,345 receiving yards, and Dallas has the second-worst pass defense, giving up 243 yards a game.",
+    "CeeDee Lamb and George Pickens. Lamb has 1,242 yards, second in the league. Pickens has 23 catches, 314 yards and four touchdowns in his last three games.",
+    "Who returns kicks. With Turpin and Mingo out, rookie Anthony Smith and receiver Marquez Valdes-Scantling are the names to watch.",
+    "The inactive lists, due about 5:45 PM Central, which say whether Tyler Booker and Malachi Lawrence play."
    ],
    "party": {
     "know": [
-     "Today, 11 AM, Foster Pavilion in Waco, on ESPN2.",
-     "Baylor is 5-3 overall and 0-1 in the Big 12. Memphis is 7-2.",
-     "Baylor's last five: a 75-72 loss to Texas, wins over Jackson State and Alabama, then losses to Gonzaga and TCU.",
-     "Baylor scores 82.9 points a game and is 4-0 at home.",
-     "Memphis has played only one true road game this season, and lost it."
+     "Monday, 7:15 PM Central, on ESPN and ABC. In Dallas-Fort Worth it is on WFAA, Channel 8.",
+     "Cowboys 5-7, Seahawks 6-5. Seattle won the Super Bowl last year, and Dallas leads the all-time series 12-10.",
+     "Dallas is out five players: Turpin, Ferguson, Mingo, T.J. Bass and L.T. Overton. Booker and Lawrence are questionable.",
+     "Seattle is without right tackle Abraham Lucas, guard Anthony Bradford, rookie running back Jadarian Price and defensive tackle Jarran Reed.",
+     "Dak Prescott has 3,340 passing yards and 27 touchdown passes. Javonte Williams has 12 rushing touchdowns."
     ],
     "players": [
-     "Kayden Mingo, Baylor guard: about 16 points and 4 assists a game.",
-     "Brett Decker Jr., Baylor guard: 12.9 points a game.",
-     "Jayden Reid, Memphis guard: 22.0 points a game."
+     "Jaxon Smith-Njigba, Seattle receiver: 1,345 yards, the most in the NFL.",
+     "CeeDee Lamb, Dallas receiver: 1,242 yards, with 35 catches in his last four games.",
+     "Javonte Williams, Dallas running back: one rushing touchdown from passing Emmitt Smith's team record for a player's first two seasons."
     ],
-    "stat": "Baylor is 4-0 at home this season. Memphis is 0-1 on the road."
+    "stat": "Dallas is the only team in NFL history to score 30 points a game and have a losing record through 12 games."
    }
   }
  ],
  "highlights": {
   "clips": [
    {
-    "id": "hl-sa-dal-1204",
-    "team": "mavs",
-    "title": "Spurs 129, Mavs 122",
-    "why": "The Cup quarterfinal. Flagg scored 38 and Gafford 32, but Wembanyama's 40 sent the Spurs on.",
-    "dur": "1:16",
-    "since": "2026-12-05",
-    "src": {
-     "type": "espn",
-     "id": "50690012"
-    },
-    "alt": {
-     "type": "yt",
-     "id": "3yzuH9mJBuw"
-    },
-    "page": "https://www.espn.com/video/clip/_/id/50690012"
-   },
-   {
-    "id": "hl-guyer-carroll-1204",
-    "team": "carroll",
-    "title": "Guyer 35, Carroll 27",
-    "why": "NBC 5's highlights of the regional final in Prosper, the last game of Carroll's season.",
+    "id": "hl-memphis-baylor-1205",
+    "team": "baylor",
+    "title": "Baylor 90, Memphis 76",
+    "why": "The Mingo brothers scored 34 together and Baylor pulled away late for its 57th straight nonconference home win.",
     "dur": "",
-    "since": "2026-12-05",
-    "src": {
-     "type": "yt",
-     "id": "Xorgo5RmJT4"
-    },
-    "page": "https://www.youtube.com/watch?v=Xorgo5RmJT4"
-   },
-   {
-    "id": "hl-gafford-wemby-1204",
-    "team": "mavs",
-    "title": "Gafford dunks over Wembanyama",
-    "why": "Daniel Gafford's best moment in the best scoring night of his career.",
-    "dur": "0:16",
-    "since": "2026-12-05",
+    "since": "2026-12-06",
     "src": {
      "type": "espn",
-     "id": "50689085"
+     "id": "50694078"
     },
-    "page": "https://www.espn.com/video/clip/_/id/50689085"
+    "page": "https://www.espn.com/video/clip/_/id/50694078"
    },
    {
-    "id": "hl-parker-td-1204",
+    "id": "hl-georgia-texas-1205",
     "team": "",
-    "title": "Utah wins the Big 12 with 3 seconds left",
-    "why": "Wayshawn Parker catches a short pass and dives in to finish a comeback from 19 points down against Texas Tech.",
-    "dur": "0:39",
-    "since": "2026-12-05",
+    "title": "Georgia 34, Texas 17",
+    "why": "The last SEC title game. Georgia wins its third in a row, and Texas now waits to see if it keeps a playoff bye.",
+    "dur": "1:31",
+    "since": "2026-12-06",
     "src": {
      "type": "espn",
-     "id": "50689792"
+     "id": "50697472"
     },
-    "page": "https://www.espn.com/video/clip/_/id/50689792",
+    "page": "https://www.espn.com/video/clip/_/id/50697472"
+   },
+   {
+    "id": "hl-wake-miami-stop-1205",
+    "team": "",
+    "title": "Wake Forest stuffs Miami on 4th down",
+    "why": "Wake Forest stops Miami on fourth down with 16 seconds left and wins the ACC title 34-31.",
+    "dur": "0:19",
+    "since": "2026-12-06",
+    "src": {
+     "type": "espn",
+     "id": "50694582"
+    },
+    "page": "https://www.espn.com/video/clip/_/id/50694582",
     "kind": "play"
    },
    {
-    "id": "hl-flagg-buzzer-1204",
-    "team": "mavs",
-    "title": "Flagg's three at the buzzer",
-    "why": "Cooper Flagg ends the first quarter with a three-pointer. He finished with 38 points.",
-    "dur": "0:19",
-    "since": "2026-12-05",
+    "id": "hl-utsa-trick-1205",
+    "team": "",
+    "title": "UTSA's jump-pass touchdown on fourth down",
+    "why": "A 67-yard trick play in the American Conference title game, which UTSA won in overtime in Jeff Traylor's last game before he coaches Baylor.",
+    "dur": "0:51",
+    "since": "2026-12-06",
     "src": {
      "type": "espn",
-     "id": "50689071"
+     "id": "50699555"
     },
-    "page": "https://www.espn.com/video/clip/_/id/50689071"
+    "page": "https://www.espn.com/video/clip/_/id/50699555"
    },
    {
-    "id": "hl-phi-atl-1204",
+    "id": "hl-memphis-portland-1205",
     "team": "",
-    "title": "Hawks 107, 76ers 98",
-    "why": "The other Cup quarterfinal on Friday. Atlanta's Aaron Wiggins scored 18 in the fourth quarter.",
+    "title": "Grizzlies 102, Trail Blazers 88",
+    "why": "Memphis wins its Cup quarterfinal and gets the Spurs at home on Tuesday.",
     "dur": "",
-    "since": "2026-12-05",
+    "since": "2026-12-06",
     "src": {
      "type": "espn",
-     "id": "50688783"
+     "id": "50700028"
     },
-    "page": "https://www.espn.com/video/clip/_/id/50688783"
+    "page": "https://www.espn.com/video/clip/_/id/50700028"
+   },
+   {
+    "id": "hl-cignetti-title-1205",
+    "team": "",
+    "title": "Cignetti after the Big Ten title",
+    "why": "Indiana's coach talks after the 31-21 win over UCLA that gave the Hoosiers back-to-back Big Ten titles.",
+    "dur": "1:59",
+    "since": "2026-12-06",
+    "src": {
+     "type": "espn",
+     "id": "50700200"
+    },
+    "page": "https://www.espn.com/video/clip/_/id/50700200",
+    "kind": "sound"
    }
   ],
   "feeds": [
@@ -201,24 +198,24 @@
  },
  "clips": [],
  "quote": {
-  "text": "They've set the program up for the next 10 years.",
-  "who": "Lee Munn",
-  "context": "Carroll's first-year head coach on his senior class, minutes after the season ended against Guyer",
-  "url": "https://sports.yahoo.com/high-school-sports/articles/denton-guyer-scoring-spree-downs-035947637.html"
+  "text": "Our team is playing as well as anybody in the country.",
+  "who": "Jake Dickert",
+  "context": "Wake Forest's coach after his team beat Miami 34-31 for the ACC title. The Deacons were picked to finish 13th in the league before the season.",
+  "url": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title"
  },
  "number": {
-  "n": "2,000",
-  "text": "Career points for Cooper Flagg, a mark he passed on Friday night. The only other player in NBA history to get there before turning 20 is LeBron James."
+  "n": "57",
+  "text": "Nonconference home games Baylor basketball has won in a row, after beating Memphis on Saturday. ESPN says it is the longest active streak in the country."
  },
  "debate": {
-  "q": "Should a team be allowed to skip its bowl game?",
+  "q": "Should Texas keep a first-round bye after a 17-point loss in the SEC title game?",
   "a": {
    "label": "Yes. ",
-   "text": "Ohio State, 8-4 and out of the playoff, says it is too short on healthy players at some positions to play safely. Its coach said many players need surgery, and some stars were thinking about sitting out anyway."
+   "text": "Texas has the better strength of record, the tougher schedule and more top-25 wins than Notre Dame or Wake Forest, CBS notes. The Longhorns also played nine SEC games in a row without a break, and they beat Tennessee in September."
   },
   "b": {
    "label": "No. ",
-   "text": "Bowl games are built on teams showing up. Big Ten rules say its teams must accept bowl invitations, and fans and other teams plan around the matchups. One Kentucky writer complained that the big names now treat bowls like a chore."
+   "text": "Texas has three losses, two of them to teams likely ranked between 14 and 20, and no conference title. Wake Forest has one loss and just won its league, and Notre Dame's only loss was to BYU."
   }
  },
  "recap": null,
@@ -230,8 +227,8 @@
    "color": "#003594",
    "record": "5-7",
    "standing": "3rd in NFC East · 11th in NFC",
-   "headline": "Cowboys: Turpin is out for Monday, and Booker is still limited",
-   "lede": "Friday brought one firm answer and a few maybes. KaVontae Turpin, the kick returner, will not play Monday night in Seattle because of a toe injury. Right guard Tyler Booker was listed as limited for a second straight day, and Stephen Jones says Booker believes he can play. Friday's practice was only a walkthrough, so the team's injury report was an estimate. The real answers come after today's full-speed practice.",
+   "headline": "Cowboys: five players are out for Monday in Seattle",
+   "lede": "Saturday's final injury report is in. Kick returner KaVontae Turpin, tight end Jake Ferguson, receiver Jonathan Mingo, guard T.J. Bass and defensive tackle L.T. Overton are out. Right guard Tyler Booker and rookie pass rusher Malachi Lawrence are questionable, and Cowboys Wire reports both are expected to play. Seattle lost its starting right tackle and right guard too. Kickoff is Monday at 7:15 PM Central on ESPN and ABC.",
    "form": [
     "L",
     "W",
@@ -241,24 +238,24 @@
    ],
    "meter": {
     "label": "Playoff chances",
-    "text": "Under 7%",
-    "pct": 7,
+    "text": "About 2.5%",
+    "pct": 3,
     "mood": "bad",
-    "note": "From ESPN Analytics earlier this week. Dallas has not played since Thanksgiving, so not much has changed. The five games left are against the Seahawks, Rams, Jaguars, Giants and Commanders. Sunday's games involving the Giants and Commanders matter to Dallas."
+    "note": "From NFL Playoff Path's simulations, updated Dec 4. Dallas has not played since Thanksgiving. Sunday's results matter: Cowboys fans want the 49ers to beat the Giants, the Titans to upset the Commanders, the Packers to lose at New Orleans and the Eagles to lose at Arizona."
    },
    "stats": [
     {
-     "n": "Out",
-     "l": "KaVontae Turpin's status for Monday. He has a toe injury and has scored a touchdown in each of the last two games",
+     "n": "5",
+     "l": "Cowboys ruled out for Monday, including returner KaVontae Turpin and tight end Jake Ferguson",
      "hot": true
     },
     {
-     "n": "30.8",
+     "n": "31.3",
      "l": "Points Dallas scores per game, the most in the NFL"
     },
     {
-     "n": "16.5",
-     "l": "Points Seattle allows per game, third-fewest in the NFL"
+     "n": "1,345",
+     "l": "Receiving yards for Seattle's Jaxon Smith-Njigba, the most in the NFL. CeeDee Lamb is second with 1,242"
     },
     {
      "n": "6.5",
@@ -267,33 +264,32 @@
    ],
    "blocks": [
     {
-     "h": "Friday's injury report",
+     "h": "Saturday's final injury report",
      "items": [
-      "It was a walkthrough, a slow practice with no real contact. So the report shows what the team guessed each player could have done.",
-      "Out: KaVontae Turpin (toe) and receiver Jonathan Mingo (ankle). Coach Brian Schottenheimer ruled both out. Stephen Jones said Turpin is in a boot.",
-      "Listed as not practicing: guard T.J. Bass (knee), tight end Jake Ferguson (knee and ankle), defensive tackle L.T. Overton (shoulder, a step back from Thursday) and rookie receiver Camden Brown, who is sick.",
-      "Limited again: Tyler Booker (ankle) and Quinnen Williams (ribs). Jones said Booker feels he can make it, and that the team is very optimistic about Williams.",
-      "Full: rookie linebacker Malachi Lawrence, an upgrade from Thursday. He is still on injured reserve, so Dallas has to add him back to the roster before he can play. Safety P.J. Locke was full again too."
+      "Out: KaVontae Turpin (toe), Jake Ferguson (knee and ankle), Jonathan Mingo (ankle), T.J. Bass (knee) and L.T. Overton (shoulder).",
+      "Questionable: right guard Tyler Booker (ankle) and rookie edge rusher Malachi Lawrence. Cowboys Wire reports both are expected back.",
+      "Booker was limited in all three practices. If he cannot go, coach Brian Schottenheimer named rookie Drew Shelton as the leading option at right guard.",
+      "Lawrence is still on injured reserve, so Dallas has to add him back to the roster before he can play. The team opened his 21-day practice window on Nov 30.",
+      "Teams turn in their inactive lists 90 minutes before kickoff, so the final answer comes around 5:45 PM Central on Monday."
      ]
     },
     {
      "h": "Around the team",
      "items": [
-      "Who returns kicks? The team website says the front-runners are veteran Marquez Valdes-Scantling, who rejoined the practice squad this week, and rookie Anthony Smith, who has not played in a game yet.",
-      "Turpin will be missed. His 757 kick-return yards are among the 10 best totals in the league, and his 12.7 yards per punt return rank third, Cowboys Wire notes.",
-      "If Booker cannot go at right guard, Dallas has been looking at rookie Drew Shelton and veteran Nick Leverett.",
-      "Jerry Jones defended Dak Prescott's big contract on the radio Friday. He said he knew what it would mean for the rest of the roster and that, in his mind, it was worth it.",
-      "Prescott leads the NFL in passes thrown, completions and passing yards. He told reporters this week that he plays like his job is on the line, and that everyone in the building should."
+      "Who returns kicks? Turpin handled all three kickoff returns and both punt returns on Thanksgiving, and he caught a 31-yard touchdown. Next on the depth chart is Mingo, who is also out. Rookie Anthony Smith and receiver Marquez Valdes-Scantling are the candidates, and the team has not named one.",
+      "At tight end, Brevyn Spann-Ford is next up behind Ferguson. He caught one pass for 15 yards on Thanksgiving.",
+      "Dallas waived Von Miller on Tuesday to make room for Lawrence. Miller had one sack in 12 games. Without him, snaps go to starters Donovan Ezeiruaku and Rashan Gary and to Lawrence.",
+      "Dallas has scored 30 or more points in eight games, the most in the NFL, but is 4-4 in them. ESPN says no other team in league history has scored 30 a game and had a losing record through 12 games."
      ]
     },
     {
      "h": "Seattle's side",
      "items": [
-      "Backup quarterback Drew Lock will have elbow surgery next week and is out for the season, ESPN reports. He won all four games he played in. Sam Darnold starts, with Jalen Milroe behind him.",
-      "Receiver Cooper Kupp (hip) and running back Jadarian Price (knee) went from limited on Thursday to not practicing on Friday.",
-      "Good news for Seattle: guard Quenton Nelson practiced in full after missing three games. Guard Anthony Bradford, tackle Abraham Lucas and defensive tackle Jarran Reed sat out again.",
-      "It's strength against strength. Dallas has the top-scoring offense in the league. Seattle has let only one receiver gain 100 yards all season.",
-      "Seattle is 5-1 when it has one turnover or none, and 1-4 when it has more. ESPN's model gives Dallas about a 42% chance. Of three ESPN writers who picked a score, two took Seattle."
+      "Out for Seattle: right tackle Abraham Lucas (ankle) and defensive tackle Jarran Reed (toe), both for a second straight game. Guard Anthony Bradford and rookie running back Jadarian Price are out for the season.",
+      "Guard Quenton Nelson returns at left guard, and Grey Zabel moves to right guard, so the line Dallas sees is different from the one Seattle has used.",
+      "Smith-Njigba has 53% of Seattle's receiving yards, and Dallas allows 243 passing yards a game, the second most in the NFL, ESPN says.",
+      "Both teams lost last week after leading in the second half. Dallas fell 39-38 to the Eagles, and Seattle lost 20-17 to the 49ers.",
+      "Seattle is favored by 6.5. The total is 51.5 points."
      ]
     }
    ],
@@ -302,106 +298,89 @@
      "player": "KaVontae Turpin",
      "pos": "WR",
      "status": "Out",
-     "note": "Toe. Ruled out for Monday by the head coach. He is in a boot, Stephen Jones said.",
+     "note": "Toe. Ruled out for Monday. He is also the kick and punt returner.",
      "since": "2026-12-04"
+    },
+    {
+     "player": "Jake Ferguson",
+     "pos": "TE",
+     "status": "Out",
+     "note": "Knee and ankle. Has not played since Nov 8.",
+     "since": "2026-12-05"
     },
     {
      "player": "Jonathan Mingo",
      "pos": "WR",
      "status": "Out",
-     "note": "Ankle. Also ruled out for Monday.",
+     "note": "Ankle. Ruled out for Monday.",
      "since": "2026-12-01"
     },
     {
      "player": "T.J. Bass",
      "pos": "G",
      "status": "Out",
-     "note": "Knee, hurt on Thanksgiving. Has not practiced this week.",
+     "note": "Knee, hurt on Thanksgiving. He started in Booker's place.",
      "since": "2026-12-01"
-    },
-    {
-     "player": "Tyler Booker",
-     "pos": "G",
-     "status": "Limited",
-     "note": "High ankle sprain. Has missed two games. Limited Thursday and Friday. He thinks he can play, Stephen Jones said."
-    },
-    {
-     "player": "Quinnen Williams",
-     "pos": "DT",
-     "status": "Limited",
-     "note": "Ribs. Limited Thursday and Friday. The team says it is very optimistic.",
-     "since": "2026-12-03"
-    },
-    {
-     "player": "Jake Ferguson",
-     "pos": "TE",
-     "status": "Did not practice",
-     "note": "Knee and ankle. Has not played since Nov 8 and has not practiced this week."
-    },
-    {
-     "player": "Camden Brown",
-     "pos": "WR",
-     "status": "Did not practice",
-     "note": "Illness. New on Friday's report. The team hopes he is well enough to travel.",
-     "since": "2026-12-05"
     },
     {
      "player": "L.T. Overton",
      "pos": "DT",
-     "status": "Did not practice",
-     "note": "Shoulder. Limited Thursday, then listed as not practicing Friday.",
+     "status": "Out",
+     "note": "Shoulder. Ruled out Saturday.",
      "since": "2026-12-04"
     },
     {
-     "player": "P.J. Locke",
-     "pos": "S",
-     "status": "Full practice",
-     "note": "Concussion. Full practice two days in a row, a good sign.",
-     "since": "2026-12-01"
+     "player": "Tyler Booker",
+     "pos": "G",
+     "status": "Questionable",
+     "note": "High ankle sprain. Limited in all three practices. Expected to return, Cowboys Wire reports."
     },
     {
      "player": "Malachi Lawrence",
      "pos": "LB",
-     "status": "Injured reserve",
-     "note": "Ankle. Listed as a full participant Friday. Stephen Jones said he gets back this week.",
+     "status": "Questionable",
+     "note": "Rookie edge rusher on injured reserve. Practiced in full Friday and Saturday, but Dallas still has to activate him.",
      "since": "2026-12-01"
+    },
+    {
+     "player": "Quinnen Williams",
+     "pos": "DT",
+     "status": "Limited Friday",
+     "note": "Ribs. Limited Thursday and Friday. He was not among the five out or two questionable players in Saturday's reports.",
+     "since": "2026-12-03"
     }
    ],
    "player": {
-    "name": "Anthony Smith",
-    "role": "Wide receiver and possible kick returner",
-    "text": "No. 83 is a 24-year-old rookie from East Carolina. Dallas drafted him in the seventh and last round, and he has not played in an NFL game yet. That could change Monday. With Turpin and Mingo out, the team website names him as one of the front-runners to return kicks in Seattle. His calling card is speed: he ran the 40-yard dash in 4.40 seconds and had more than 1,000 yards in his last college season.",
+    "name": "George Pickens",
+    "role": "Wide receiver, No. 3",
+    "text": "Pickens has had an up-and-down season, but lately he has found his rhythm. In the last three games he has 23 catches for 314 yards and four touchdowns. ESPN picked his matchup with Seattle cornerback Josh Jobe as the one to watch on Monday. Seattle is tough on receivers, with only one 100-yard game allowed all season, so Pickens will need to win the one-on-one battles.",
     "stats": [
      {
-      "n": "4.40",
-      "label": "seconds in the 40-yard dash"
+      "n": "23",
+      "label": "catches in the last three games"
      },
      {
-      "n": "1,000+",
-      "label": "yards in his last college season"
+      "n": "314",
+      "label": "receiving yards in the last three games"
      },
      {
-      "n": "0",
-      "label": "NFL games played so far"
-     },
-     {
-      "n": "7th",
-      "label": "round of the draft"
+      "n": "4",
+      "label": "touchdowns in the last three games"
      }
     ]
    },
    "rivals": [
     {
      "name": "Giants (7-3-1)",
-     "text": "Lead the division by two games. They host the 10-1 49ers on Sunday at noon on FOX, and San Francisco is favored by 6.5. Running back Cam Skattebo is out, and receiver Malik Nabers is questionable. The 49ers get quarterback Brock Purdy back."
+     "text": "Lead the division by two games. They host the 10-1 49ers at noon on FOX, and San Francisco is favored by 6.5. NFL Playoff Path says Dallas's division odds go up when the 49ers win."
     },
     {
      "name": "Commanders (5-5-1)",
-     "text": "Have won three straight. At the 1-10 Titans on Sunday, favored by 3.5."
+     "text": "A game ahead of Dallas for 10th in the NFC. At the 1-10 Titans on Sunday, favored by 3.5."
     },
     {
      "name": "Eagles (4-7)",
-     "text": "At the 3-9 Cardinals on Sunday, favored by 3.5. Arizona is starting Kedon Slovis, its fifth starting quarterback of the season."
+     "text": "At the 3-9 Cardinals on Sunday, favored by 3.5. If Philadelphia wins, it moves a half-game ahead of Dallas."
     }
    ],
    "next": [
@@ -438,12 +417,12 @@
    ],
    "links": [
     {
-     "t": "Seahawks-Cowboys practice and injury report (Seahawks.com)",
-     "u": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys"
+     "t": "Cowboys injury report for Seattle (DFW Daily Brief)",
+     "u": "https://dfwdailybrief.com/cowboys-seahawks-week-13-injury-report"
     },
     {
-     "t": "Turpin ruled out, and the options to replace him (DallasCowboys.com)",
-     "u": "https://www.dallascowboys.com/news/kavontae-turpin-ruled-out-vs-seahawks-cowboys-options"
+     "t": "Final injury report: Seahawks rule out 2 OL, rook (Cowboys Wire)",
+     "u": "https://cowboyswire.usatoday.com/story/sports/nfl/cowboys/2026/12/05/cowboys-seahawks-final-injury-report-week-13/93108493007"
     },
     {
      "t": "Cowboys at Seahawks preview (ESPN / AP)",
@@ -595,7 +574,7 @@
      "name": "George Pickens",
      "pos": "WR",
      "num": "3",
-     "note": "The other starting receiver."
+     "note": "23 catches, 314 yards and 4 touchdowns in the last three games."
     },
     {
      "name": "KaVontae Turpin",
@@ -607,7 +586,7 @@
      "name": "Jake Ferguson",
      "pos": "TE",
      "num": "87",
-     "note": "Starting tight end. Has not played since Nov 8 (knee and ankle)."
+     "note": "Starting tight end. Out Monday. Has not played since Nov 8 (knee and ankle)."
     },
     {
      "name": "Tyler Smith",
@@ -619,13 +598,13 @@
      "name": "Tyler Booker",
      "pos": "G",
      "num": "52",
-     "note": "Starting right guard. Limited in practice. Trying to return after missing two games."
+     "note": "Starting right guard. Questionable (ankle). Trying to return after missing two games."
     },
     {
      "name": "Quinnen Williams",
      "pos": "DT",
      "num": "92",
-     "note": "Leads the team with 9 sacks. Limited in practice with a rib injury."
+     "note": "Leads the team with 9 sacks. Limited Thursday and Friday with a rib injury."
     },
     {
      "name": "Rashan Gary",
@@ -666,8 +645,8 @@
    "color": "#00538C",
    "record": "12-10",
    "standing": "8th in the West",
-   "headline": "Mavs: Flagg scores 38 and Gafford 32, but the Spurs end the Cup run",
-   "lede": "The Mavs lost 129-122 to San Antonio in the NBA Cup quarterfinals, and it was a better game than the score from halftime suggested. Dallas trailed by 17 in the second quarter, then tied it at 108 with 4:47 left. The Spurs answered with big three-pointers and eight straight points from Dylan Harper. Coach Dusty May said there are \"no moral victories,\" but that his team played better than it had in its last two games. It is three losses in a row.",
+   "headline": "Mavs: five days off, then Portland at home on Thursday",
+   "lede": "There is no game for the Mavs until Thursday. They host the Trail Blazers at 7 PM at American Airlines Center. Portland lost 102-88 at Memphis on Saturday without Damian Lillard, which sent the Grizzlies into a Cup semifinal against the Spurs on Tuesday. Kyrie Irving's bruised back gets five days to heal. Caleb Martin has missed three straight games with an ankle sprain, and Dallas lost all three.",
    "form": [
     "W",
     "W",
@@ -679,56 +658,52 @@
     "label": "Where they stand",
     "text": "8th in the West",
     "mood": "ok",
-    "note": "12-10. The top 6 in each conference skip the play-in games. Memphis holds 6th at 15-8, 2.5 games ahead of Dallas. Denver is 7th at 11-9, a hair ahead of the Mavs. Friday's loss counted in these standings even though it was a Cup game."
+    "note": "12-10. The top 6 in each conference skip the play-in games. Memphis is 5th at 16-8 and Portland is 6th at 15-8, so the Blazers are 2.5 games ahead of Dallas, and Thursday's game can close that gap. Denver is 7th at 11-9. Records adjusted for Saturday's results."
    },
    "stats": [
     {
-     "n": "38",
-     "l": "Points for Cooper Flagg, with 8 assists and 7 rebounds in 41 minutes",
+     "n": "5",
+     "l": "Days between the Cup loss and Thursday's game, enough time for Irving's back to heal",
      "hot": true
     },
     {
-     "n": "32",
-     "l": "Points for Daniel Gafford, the most of his career. He made all three of his three-pointers"
+     "n": "4 of 28",
+     "l": "Kyrie Irving's three-point shooting since Nov 24, including 2 of 10 against the Spurs"
     },
     {
-     "n": "15",
-     "l": "Points Dallas scored in the second quarter. It lost that quarter by 14"
+     "n": "28%",
+     "l": "Dallas's three-point shooting over its three-game losing streak (30 of 107)"
     },
     {
-     "n": "40",
-     "l": "Points for Victor Wembanyama. He and Dylan Harper combined for 71"
+     "n": "48.8%",
+     "l": "Caleb Martin's three-point shooting this season. He has missed the last three games"
     }
    ],
    "blocks": [
     {
-     "h": "What happened",
+     "h": "Thursday: Portland comes to Dallas",
      "items": [
-      "The first quarter was even. Flagg hit a three at the buzzer and Dallas trailed 34-33.",
-      "The second quarter lost the game. Dallas scored only 15 points and missed all eight of its threes, Mavs Moneyball notes. San Antonio led 63-48 at halftime.",
-      "Dallas won the second half 74-66 and tied the game at 108 with 4:47 to play.",
-      "Then Stephon Castle and Dylan Harper hit back-to-back threes, and Harper scored eight straight points. A Wembanyama three finished a 17-4 Spurs run.",
-      "Kyrie Irving had a rough night: 16 points on 6-of-19 shooting. De'Aaron Fox had 19 points, 13 assists and 10 rebounds for the Spurs, his first triple-double since 2018."
+      "7 PM Thursday at American Airlines Center. The reports I found did not list a TV channel.",
+      "The Trail Blazers are 15-8. They lost 102-88 at Memphis on Saturday, their lowest score and worst shooting night of the season, ESPN says. Lillard was out, and Ja Morant led Portland with 26 points against his old team.",
+      "After Thursday: Milwaukee at home on Dec 14, then at Brooklyn on Dec 16 and at Philadelphia on Dec 17."
      ]
     },
     {
-     "h": "What it means",
+     "h": "Who's hurt",
      "items": [
-      "The Cup run is over. Every Mavs player gets about 60,000 dollars for reaching the quarterfinals. The Spurs' players are now sure of about twice that.",
-      "Dallas plays again Thursday against the loser of tonight's Grizzlies-Trail Blazers game. If Portland loses, the Blazers come to Dallas. If Memphis loses, the Mavs go to Memphis. No time or TV has been set.",
-      "After that the schedule gets softer: Milwaukee at home on Dec 14, then at Brooklyn on Dec 16. Those teams are a combined 11-33.",
-      "Flagg said the Cup game was the closest thing to a playoff game he has played in. May called it a measuring stick against one of the best teams in the league.",
-      "Flagg moved up to 7th on NBA.com's weekly MVP ranking before the game. Wembanyama is the new No. 1."
+      "Kyrie Irving dove into the stands for a loose ball Friday. Coach Dusty May said it is probably a back contusion, which is a bruise. He sat from late in the third quarter until the last three minutes.",
+      "Caleb Martin (left ankle) has missed three games in a row. May says the team misses his winning habits, offensive rebounds and point-of-attack defense. Martin started 11 straight games before the injury.",
+      "Also out: Marcus Sasser (left leg tendon trouble), Dereck Lively II (foot surgery) and Sergio de Larrea (knee).",
+      "May tried both Zaccharie Risacher and Max Christie as the starter in Martin's place. The Smoking Cuban says neither fit as smoothly."
      ]
     },
     {
-     "h": "Who's hurt, and what the coach said",
+     "h": "The Cup picture",
      "items": [
-      "Kyrie Irving chased a loose ball into the stands. May said afterward it is probably a bruised back.",
-      "Caleb Martin (ankle) missed his third straight game, and Dallas has lost all three. May said the team misses his rebounding and defense as much as his shooting. Martin has made 20 of his 41 threes this season.",
-      "Also out: Marcus Sasser (leg), Dereck Lively II (foot surgery), Sergio de Larrea (knee) and Tarik Biberovic (heel).",
-      "On guarding Wembanyama, May said Dallas tried both man-to-man and zone and wanted to keep him off the free-throw line. He still shot 13 free throws. May's view: short of sending two defenders at him, Dallas could not have guarded his toughest shots any better.",
-      "Santi Aldama, who played about two minutes Wednesday, got 32 and grabbed 11 rebounds. May said his presence gave Flagg more room to attack."
+      "Semifinals are Tuesday on Prime Video. Celtics at Hawks at 6 PM, then Spurs at Grizzlies at 8:30.",
+      "Boston beat Detroit 117-103 Saturday. Memphis beat Portland 102-88.",
+      "The final is Friday, Dec 11 at Hinkle Fieldhouse in Indianapolis, the first Cup final on a college campus.",
+      "The Mavs lost 129-122 to the Spurs on Friday. Cooper Flagg had 38 points and Daniel Gafford had a career-high 32."
      ]
     }
    ],
@@ -736,8 +711,8 @@
     {
      "player": "Kyrie Irving",
      "pos": "G",
-     "status": "Hurt Friday",
-     "note": "Went into the stands for a loose ball Friday. The coach said it is probably a bruised back. He finished the game.",
+     "status": "Bruised back",
+     "note": "Hurt diving into the stands Friday. The coach called it probably a back contusion. He gets five days before Thursday's game.",
      "since": "2026-12-05"
     },
     {
@@ -751,7 +726,7 @@
      "player": "Marcus Sasser",
      "pos": "G",
      "status": "Out",
-     "note": "Lower left leg. Missed the last two games.",
+     "note": "Left tibialis posterior tendinopathy, an irritated tendon in the lower leg.",
      "since": "2026-12-02"
     },
     {
@@ -764,7 +739,7 @@
      "player": "Sergio de Larrea",
      "pos": "F",
      "status": "Out",
-     "note": "Right knee. Out since late October."
+     "note": "Right knee sprain. Out since late October."
     },
     {
      "player": "Tarik Biberovic",
@@ -775,47 +750,47 @@
     }
    ],
    "player": {
-    "name": "Santi Aldama",
+    "name": "Caleb Martin",
     "role": "Forward",
-    "text": "No. 34 is a 7-foot forward from Spain in his sixth NBA season. He is 25. On Wednesday he played about two minutes. On Friday the coach gave him 32, and he answered with 11 rebounds, tied with Gafford for the most on the team. Dusty May said just having Aldama on the floor spread out the defense and gave Cooper Flagg more room to drive to the basket.",
+    "text": "Martin is the glue player the Mavs miss most. He sprained his left ankle and has missed three games, and Dallas lost all three. He averages 6.5 points, 3.5 rebounds and 2.7 assists, and he shoots 48.8% from three. Dusty May says the team misses his offensive rebounds, his point-of-attack defense and his communication.",
     "stats": [
      {
-      "n": "32",
-      "label": "minutes on Friday"
+      "n": "48.8%",
+      "label": "three-point shooting"
+     },
+     {
+      "n": "6.5",
+      "label": "points a game"
      },
      {
       "n": "11",
-      "label": "rebounds on Friday"
+      "label": "straight starts before the injury"
      },
      {
-      "n": "6.2",
-      "label": "points a game this season"
-     },
-     {
-      "n": "14.0",
-      "label": "minutes a game this season"
+      "n": "0-3",
+      "label": "Dallas record without him"
      }
     ]
    },
    "rivals": [
     {
-     "name": "Spurs (19-5)",
-     "text": "Best record in the NBA. They have beaten Dallas three times this season and play a Cup semifinal on the road Tuesday."
+     "name": "Trail Blazers (15-8)",
+     "text": "Thursday's opponent and 6th in the West. They lost at Memphis without Damian Lillard on Saturday. Dallas is 2.5 games behind them."
     },
     {
-     "name": "Grizzlies (15-8)",
-     "text": "Hold 6th, the last spot that skips the play-in. They have lost three straight and play at Portland in a Cup quarterfinal tonight at 9. The loser of that game plays Dallas on Thursday."
+     "name": "Grizzlies (16-8)",
+     "text": "Hold 5th. They host the Spurs on Tuesday at 8:30 PM in the Cup semifinal. Memphis has never been this far in the tournament."
     },
     {
      "name": "Nuggets (11-9)",
-     "text": "Just ahead of Dallas in 7th, and on a three-game losing streak. They host the 2-19 Kings on Sunday."
+     "text": "Just ahead of Dallas in 7th. They host the 2-19 Kings on Sunday."
     }
    ],
    "next": [
     {
-     "when": "Thu, Dec 10, time TBA",
-     "opp": "vs Trail Blazers or at Grizzlies (whichever loses tonight)",
-     "rec": "",
+     "start": "2026-12-10T19:00:00-06:00",
+     "opp": "vs Trail Blazers",
+     "rec": "15-8",
      "tv": ""
     },
     {
@@ -845,16 +820,16 @@
    ],
    "links": [
     {
-     "t": "Spurs 129, Mavericks 122: recap and box score (ESPN / AP)",
-     "u": "https://www.espn.com/nba/recap?gameId=401909451"
+     "t": "Mavs announce next opponent after the Cup loss (SportsDay via Yahoo)",
+     "u": "https://sports.yahoo.com/nba/articles/dallas-mavericks-announce-next-regular-060649087.html"
     },
     {
-     "t": "What the Cup experience means for the Mavericks (Mavs.com)",
-     "u": "https://www.nba.com/mavs/news/nba-cups-knockout-round-experience-should-serve-the-mavericks-well"
+     "t": "Kyrie Irving joins the Mavs' injury list (Dallas News via Yahoo)",
+     "u": "https://sports.yahoo.com/nba/articles/kyrie-irving-joins-mavericks-growing-120000969.html"
     },
     {
-     "t": "Dusty May on Kyrie Irving's back (Dallas Sports Journal)",
-     "u": "https://dallassportsjournal.com/kyrie-irving-back-injury-dusty-may-mavericks-spurs/"
+     "t": "NBA Cup semifinals set (ESPN)",
+     "u": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
     }
    ],
    "season": {
@@ -1052,7 +1027,7 @@
      "name": "Kyrie Irving",
      "pos": "G",
      "num": "11",
-     "note": "Second on the team in scoring, 20.3 points a game. The coach says he probably bruised his back Friday."
+     "note": "Second on the team in scoring, 20.3 points a game. Bruised his back Friday."
     },
     {
      "name": "P.J. Washington",
@@ -1126,51 +1101,17 @@
      "num": "14",
      "note": "Rookie big man from Michigan. Played 14 minutes Friday."
     }
-   ],
-   "chart": {
-    "type": "linescore",
-    "title": "Spurs 129, Mavs 122",
-    "labels": [
-     "1st",
-     "2nd",
-     "3rd",
-     "4th"
-    ],
-    "teams": [
-     {
-      "name": "Spurs",
-      "vals": [
-       34,
-       29,
-       37,
-       29
-      ],
-      "total": 129
-     },
-     {
-      "name": "Mavs",
-      "vals": [
-       33,
-       15,
-       38,
-       36
-      ],
-      "total": 122,
-      "me": true
-     }
-    ],
-    "note": "Dallas lost the second quarter 29-15. It won the second half 74-66."
-   }
+   ]
   },
   {
    "key": "baylor",
    "name": "Baylor",
    "league": "Big 12",
    "color": "#154734",
-   "record": "Football 6-6 · Hoops 5-3",
-   "standing": "Football: 4-5 in the Big 12, tied for 7th",
-   "headline": "Baylor: Memphis at 11 this morning, and the quarterback is signed",
-   "lede": "Two things today. The basketball team hosts Memphis at 11 AM on ESPN2, favored by 10.5 points and trying to stop a two-game slide. And in football, quarterback Brice McCurdy and receiver Dylan Medlock, teammates at nearby Robinson High School, signed with Baylor on Friday. That ends the worry that TCU would win McCurdy back. New coach Jeff Traylor coaches UTSA one last time tonight, and Baylor learns its bowl game on Sunday.",
+   "record": "Football 6-6 · Hoops 6-3",
+   "standing": "Football: 4-5 in the Big 12, bowl-eligible · Hoops: 6-3",
+   "headline": "Baylor: the Mingo brothers lead a 90-76 win, and the bowl game is announced today",
+   "lede": "Baylor basketball snapped a two-game losing streak with a 90-76 win over Memphis on Saturday. Kayden Mingo had 18 points, nine assists and six rebounds, Dylan Mingo scored 16, and Isaac Celiscar added 18. In football, the bowl matchups come out after the playoff show at 11 this morning. UTSA beat North Texas 39-38 in overtime on Saturday night in Jeff Traylor's last game as the Roadrunners' coach, so Traylor is now free to start at Baylor. His welcome event in Waco is Monday.",
    "form": [
     "W",
     "W",
@@ -1180,106 +1121,83 @@
    ],
    "meter": {
     "label": "Bowl game",
-    "text": "Locked in",
-    "pct": 100,
+    "text": "Projected in",
     "mood": "good",
-    "note": "Football. Baylor is 6-6, which is enough for a bowl game. Several published projections on Friday pointed to the Texas Bowl in Houston on Dec 31, but they did not agree on the opponent: LSU, Oklahoma, Ole Miss and Kentucky were all named. The real matchup comes out Sunday."
+    "note": "Football. Baylor is 6-6, which makes it bowl-eligible. ESPN says 88 teams are bowl-eligible for 84 spots, and Ohio State has opted out. ESPN's and CBS's projections both put Baylor against Missouri in the Texas Bowl in Houston on Dec 31, but the real matchup comes out today."
    },
    "stats": [
     {
-     "n": "10.5",
-     "l": "Points Baylor is favored by against Memphis today. ESPN's model gives the Bears about an 80% chance",
+     "n": "90-76",
+     "l": "Baylor's win over Memphis. Four Bears scored in double figures",
      "hot": true
     },
     {
-     "n": "3",
-     "l": "Quarterbacks in Baylor's new recruiting class: Grant Sweeney, Khylan Davis and Brice McCurdy"
+     "n": "57",
+     "l": "Nonconference home wins in a row, the longest active streak in the country"
     },
     {
-     "n": "9",
-     "l": "Recruits who switched from UTSA to Baylor to follow Jeff Traylor, by Sports Illustrated's count"
+     "n": "34",
+     "l": "Points from the Mingo brothers, Kayden (18) and Dylan (16)"
     },
     {
-     "n": "4-0",
-     "l": "Baylor basketball's record at home this season"
+     "n": "39-38",
+     "l": "UTSA's overtime win over North Texas, in Jeff Traylor's last game as its coach"
     }
    ],
    "blocks": [
     {
-     "h": "Basketball: Memphis today",
+     "h": "Basketball: the Memphis win",
      "items": [
-      "Today, 11 AM at Foster Pavilion, on ESPN2. Baylor is favored by 10.5.",
-      "The Bears are 5-3 and have lost two in a row, to Gonzaga and then 88-69 to TCU. Kayden Mingo scored 26 in that one.",
-      "Memphis is 7-2. Guard Jayden Reid averages 22.0 points and 5.8 assists.",
-      "Memphis has played one true road game this season and lost it. Baylor is 4-0 at home.",
-      "Next after that: Queens visits Waco on Wednesday at 7 PM on ESPN+."
+      "Baylor led 41-34 at halftime after scoring the last seven points of the first half, then won the second half 49-42.",
+      "Brett Decker Jr. hit back-to-back threes after the break to make it 50-39. Memphis cut it to 59-51, and then the Mingo brothers scored Baylor's next 15 points.",
+      "Luke Almodovar led Memphis with 18 points. Jayden Reid, who averages 22.0, had 13. Elijah Williams scored 14 for Baylor.",
+      "Baylor is 6-3, and 5-0 at home. Next: Queens on Wednesday, then at Washington on Dec 19 on FS1."
      ]
     },
     {
-     "h": "Recruiting (football)",
+     "h": "Football: bowl day and the Traylor era",
      "items": [
-      "Brice McCurdy and Dylan Medlock signed Friday, KCEN-TV reports. They have played together since seventh grade. McCurdy had been committed to TCU and Medlock to UTSA.",
-      "Running back Dalton Walker also switched from UTSA to Baylor on Friday morning. Sports Illustrated counts him as the ninth UTSA recruit to follow Traylor.",
-      "One that got away: Whitney's Kobe Haynes stayed with TCU despite a late push from Baylor.",
-      "Sports Illustrated graded the class by position. Quarterback and receiver got A's. Offensive line got a C-minus, and linebacker and kicker got F's because Baylor signed nobody there.",
-      "The transfer portal, where Traylor can add players from other colleges, is the next step."
+      "The playoff show is at 11 AM Central on ESPN. The bowl matchups are set after it.",
+      "ESPN's two bowl writers and CBS all project Baylor against Missouri in the Kinder's Texas Bowl. These are guesses, not announcements.",
+      "UTSA won its first American Conference title when Owen McCown threw the two-point pass to Mekhi Anderson in overtime. Traylor went 63-28 in seven seasons there.",
+      "Traylor's welcome event is Monday in Waco. His first press conference is at 3 PM on Baylor+, and a free public celebration starts at 5."
      ]
     },
     {
-     "h": "Around the program (football)",
+     "h": "Around the program",
      "items": [
-      "Traylor's welcome event is Monday in Waco. His first press conference is at 3 PM on Baylor+, and a free public celebration starts at 5.",
-      "First he coaches UTSA against North Texas tonight at 7 on ABC for the American Conference title.",
       "Defensive end Garrick Ponder, who led the team in sacks, has been granted a sixth season, On3's Pete Nakos reports.",
       "Punter Palmer Williams was named Big 12 Special Teams Player of the Year for the second year in a row.",
-      "Baylor learns its bowl game on Sunday."
+      "The transfer portal, where Traylor can add players from other colleges, is the next step."
      ]
     }
    ],
    "player": {
-    "name": "Caden Powell",
-    "role": "Center, men's basketball",
-    "text": "No. 44 is a 6-foot-9 senior from Waco, so he plays his college games in his hometown. He averages 5.1 points and 4.4 rebounds in about 18 minutes a game and makes more than half his shots. Memphis likes to shoot from far out, so a big body near the basket is one place Baylor should have an edge today.",
+    "name": "Isaac Celiscar",
+    "role": "Men's basketball",
+    "text": "Celiscar scored 18 points against Memphis, tying Kayden Mingo for the team high. Yahoo Sports' recap says he sparked Baylor's comeback after Memphis took an early lead. Baylor outscored the Tigers 65-50 after that stretch.",
     "stats": [
      {
-      "n": "5.1",
-      "label": "points a game"
-     },
-     {
-      "n": "4.4",
-      "label": "rebounds a game"
-     },
-     {
-      "n": "52.2%",
-      "label": "shooting"
-     },
-     {
-      "n": "18.1",
-      "label": "minutes a game"
+      "n": "18",
+      "label": "points against Memphis"
      }
     ]
    },
    "rivals": [
     {
-     "name": "Houston (9-3)",
-     "text": "No. 18 in the playoff rankings. Its basketball team is No. 1 at 9-0 and hosts unbeaten Texas State today at 4:30 on ESPN2."
+     "name": "Houston",
+     "text": "Beat Baylor 30-27 on a last-second field goal on Nov 28. Its basketball team is No. 1 and beat Texas State 73-51 on Saturday. Alabama visits Tuesday on ESPN."
     },
     {
      "name": "Texas Tech (11-2)",
-     "text": "Lost the Big 12 title game to Utah 34-33 on Friday after leading by 19. Still hopes to host a playoff game."
+     "text": "Lost the Big 12 title game to Utah 34-33 after leading by 19. AP says it is hard to see the committee dropping the Red Raiders much."
     },
     {
-     "name": "TCU (5-7)",
-     "text": "Kept recruit Kobe Haynes away from Baylor but lost Brice McCurdy. TCU's basketball team, which beat Baylor last week, plays at Notre Dame today."
+     "name": "TCU",
+     "text": "The basketball team beat Notre Dame 76-73 on Gavin Sykes' three with 14 seconds left, its first road win of the season. TCU beat Baylor 88-69 on Nov 27."
     }
    ],
    "next": [
-    {
-     "start": "2026-12-05T11:00:00-06:00",
-     "opp": "Hoops vs Memphis",
-     "rec": "7-2",
-     "tv": "ESPN2"
-    },
     {
      "start": "2026-12-09T19:00:00-06:00",
      "opp": "Hoops vs Queens",
@@ -1293,7 +1211,7 @@
      "tv": "FS1"
     },
     {
-     "when": "Announced Sunday, projected Dec 31",
+     "when": "Announced today at 11 AM, projected Dec 31",
      "opp": "Football: bowl game",
      "rec": "",
      "tv": ""
@@ -1301,16 +1219,16 @@
    ],
    "links": [
     {
-     "t": "Memphis at Baylor preview (ESPN)",
-     "u": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909754"
+     "t": "Baylor surges past Memphis, 90-76 (BaylorBears.com)",
+     "u": "https://baylorbears.com/news/2026/12/5/mens-basketball-mbb-surges-past-memphis-90-76"
     },
     {
-     "t": "McCurdy and Medlock sign with Baylor (KCEN-TV)",
-     "u": "https://www.kcentv.com/article/sports/football/robinson-football-qb-wr-duo-flips-commitment-to-baylor/500-7bbd2af2-e63e-4ea4-bf53-40aba168e301"
+     "t": "Baylor 90-76 Memphis: game recap (ESPN / AP)",
+     "u": "https://www.espn.com/mens-college-basketball/recap?gameId=401909754"
     },
     {
-     "t": "Grading Baylor's recruiting class (Sports Illustrated via Yahoo)",
-     "u": "https://sports.yahoo.com/college-football/articles/grading-baylor-footballs-2027-class-190703390.html"
+     "t": "Bowl projections after championship week (ESPN)",
+     "u": "https://www.espn.com/college-football/story/_/id/50696853/2026-champ-week-college-football-playoff-bowl-projections"
     }
    ],
    "season": {
@@ -1429,6 +1347,10 @@
     {
      "d": "Dec 2",
      "text": "Signing day. Traylor's first Baylor class included three quarterbacks he flipped in three days."
+    },
+    {
+     "d": "Dec 5",
+     "text": "Basketball beat Memphis 90-76. UTSA won the American title in Jeff Traylor's last game as its coach."
     }
    ],
    "roster": [
@@ -1436,7 +1358,7 @@
      "name": "Jeff Traylor",
      "pos": "Head football coach",
      "num": "",
-     "note": "Hired Nov 29. Went 63-28 at UTSA. Coaches UTSA one last time tonight. Welcome event in Waco on Monday."
+     "note": "Hired Nov 29. Went 63-28 at UTSA and won the American title in his last game there. Welcome event in Waco on Monday."
     },
     {
      "name": "Joe Klanderman",
@@ -1490,13 +1412,13 @@
      "name": "Kayden Mingo",
      "pos": "G (hoops)",
      "num": "4",
-     "note": "Top scorer, about 16 points a game. Had 26 against TCU."
+     "note": "Top scorer, about 16 points a game. Had 18 points, 9 assists and 6 rebounds against Memphis."
     },
     {
      "name": "Dylan Mingo",
      "pos": "G (hoops)",
      "num": "5",
-     "note": "Leads the team in rebounds, 5.6 a game."
+     "note": "Leads the team in rebounds, 5.6 a game. Scored 16 against Memphis."
     },
     {
      "name": "Brett Decker Jr.",
@@ -1510,7 +1432,35 @@
      "num": "44",
      "note": "Senior center from Waco. 5.1 points and 4.4 rebounds a game."
     }
-   ]
+   ],
+   "chart": {
+    "type": "linescore",
+    "title": "Baylor 90, Memphis 76",
+    "labels": [
+     "1st half",
+     "2nd half"
+    ],
+    "teams": [
+     {
+      "name": "Memphis",
+      "vals": [
+       34,
+       42
+      ],
+      "total": 76
+     },
+     {
+      "name": "Baylor",
+      "vals": [
+       41,
+       49
+      ],
+      "total": 90,
+      "me": true
+     }
+    ],
+    "note": "Baylor led 41-34 at the break and won the second half 49-42."
+   }
   },
   {
    "key": "carroll",
@@ -1519,8 +1469,8 @@
    "color": "#0b6b3a",
    "record": "11-3",
    "standing": "Season over · lost in the 6A Division II regional final",
-   "headline": "Carroll: the season ends 35-27 against Guyer, four yards short of a tie",
-   "lede": "It ended in Prosper. Carroll led Denton Guyer 10-6 at halftime of the regional final, then gave up four touchdowns in about a quarter and lost 35-27. The Dragons had one last chance. They reached Guyer's 4-yard line, needing a touchdown and a two-point play to tie, and a fourth-down pass missed with 12 seconds left. Carroll finishes 11-3 in Lee Munn's first season as head coach. It was the program's 10th straight trip to the regional final.",
+   "headline": "Carroll: the season is over at 11-3, and Guyer plays unbeaten North Crowley next",
+   "lede": "Carroll's season ended Friday in Prosper. The Dragons led Denton Guyer 10-6 at halftime of the regional final, then gave up four touchdowns in about a quarter and lost 35-27. A fourth-down pass from the 4-yard line fell incomplete with 12 seconds left. Carroll finishes 11-3 in Lee Munn's first season as head coach. Guyer (12-2) plays North Crowley (14-0) in the state semifinal at 7 PM Friday, Dec 11 at McKinney ISD Stadium.",
    "form": [
     "W",
     "W",
@@ -1532,7 +1482,7 @@
     "label": "Playoff path",
     "text": "Ended in round 4",
     "mood": "bad",
-    "note": "Beat Weatherford 56-14, Midland 55-6 and Walnut Grove 49-0, then lost to Guyer 35-27. Guyer (12-2) moves on to the state semifinals against North Crowley or Spring Westfield, who play today. Carroll had won this region four years in a row."
+    "note": "Beat Weatherford 56-14, Midland 55-6 and Walnut Grove 49-0, then lost to Guyer 35-27. Guyer moves on to play North Crowley, which beat Spring Westfield 34-14 on Saturday."
    },
    "stats": [
     {
@@ -1590,11 +1540,11 @@
    "rivals": [
     {
      "name": "Denton Guyer (12-2)",
-     "text": "Beat Carroll for the first time since 2022, after losing to the Dragons at this stage the last two years. Now in the state semifinals."
+     "text": "Beat Carroll for the first time since 2022, after losing to the Dragons at this stage the last two years. Plays North Crowley in the state semifinal at 7 PM Friday at McKinney ISD Stadium."
     },
     {
-     "name": "North Crowley (13-0)",
-     "text": "Beat Carroll 40-10 back on Sept 4. Plays Spring Westfield in the Region II final today. The winner gets Guyer."
+     "name": "North Crowley (14-0)",
+     "text": "Beat Carroll 40-10 on Sept 4. Beat Spring Westfield on Saturday to reach the state semifinal against Guyer."
     }
    ],
    "next": [],
@@ -1740,7 +1690,7 @@
   {
    "key": "nfl",
    "name": "NFL",
-   "headline": "NFL: Lock is done for the year, Purdy is back, and the league reviews the Hurts case",
+   "headline": "NFL: a full Sunday slate, led by Jaguars at Bears and 49ers at Giants at noon",
    "tables": [
     {
      "title": "Best records",
@@ -1788,7 +1738,7 @@
        "7-5"
       ]
      ],
-     "note": "Through Thursday night. Nobody played Friday. Everybody else plays Sunday or Monday."
+     "note": "Through Thursday night. Nobody has played since. Everybody else plays Sunday or Monday."
     }
    ],
    "race": {
@@ -1819,38 +1769,39 @@
    },
    "news": [
     {
+     "id": "nfl-sunday-1206",
+     "bold": "Today's best game: Jaguars at Bears.",
+     "text": "Jacksonville is 8-3 and Chicago is 9-2. Kickoff is noon on FOX, and the Bears are favored by 3. Also: 49ers at Giants at noon (49ers by 6.5), Bills at Patriots at 3:25 on CBS (Bills by 8.5), and Texans at Steelers tonight on NBC (Texans by 1.5). Cowboys fans have extra reasons to watch the Giants, Commanders and Eagles games.",
+     "url": "https://www.espn.com/nfl/scoreboard",
+     "since": "2026-12-04"
+    },
+    {
+     "id": "nfl-burrow-1206",
+     "bold": "Joe Burrow is questionable but likely to play.",
+     "text": "The Bengals quarterback has an ankle sprain, and Cincinnati is at Cleveland. ESPN says he practiced in full this week and appears likely to play. The Bengals are favored by 7. He is also the favorite in the MVP race.",
+     "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
+     "since": "2026-12-06"
+    },
+    {
+     "id": "nfl-purdy-giants",
+     "bold": "Brock Purdy is expected to play for the 49ers.",
+     "text": "Yahoo's injury blog says the 49ers quarterback is expected to start at the Giants after a late flight. The Giants, who lead the Cowboys' division, are without running back Cam Skattebo, and receiver Malik Nabers and linebacker Abdul Carter were questionable. The Chargers' Justin Herbert is also expected to play.",
+     "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-13-163138734.html",
+     "since": "2026-12-05"
+    },
+    {
      "id": "nfl-lock-out",
      "bold": "Seattle's backup quarterback needs surgery.",
-     "text": "Drew Lock will have an elbow tendon repaired next week and miss the rest of the season, sources told ESPN. He went 4-0 filling in this year with seven touchdown passes and no interceptions. Sam Darnold starts Monday against Dallas, with Jalen Milroe behind him and newly signed Nick Mullens third.",
+     "text": "Drew Lock will have an elbow tendon repaired next week and miss the rest of the season, sources told ESPN. He went 4-0 filling in this year with seven touchdown passes and no interceptions. Sam Darnold starts Monday against Dallas.",
      "url": "https://www.espn.com/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season",
      "since": "2026-12-04"
     },
     {
      "id": "nfl-hurts-review",
      "bold": "The league and the players' union are reviewing the Jalen Hurts case.",
-     "text": "Three outside doctors will look at how the Eagles quarterback's blood clots were found and handled around an October game in London. Hurts played in that game and practiced before more clots were found in his lungs. He is expected to miss the rest of the season. The NFL's top doctor has said the Eagles handled it carefully.",
+     "text": "Three outside doctors will look at how the Eagles quarterback's blood clots were found and handled around an October game in London. Hurts is expected to miss the rest of the season. The NFL's top doctor has said the Eagles handled it carefully.",
      "url": "https://www.espn.com/nfl/story/_/id/50685354/nflpa-nfl-launch-review-jalen-hurts-medical-diagnosis",
      "since": "2026-12-05"
-    },
-    {
-     "id": "nfl-purdy-giants",
-     "bold": "Brock Purdy is back, and the Giants are banged up.",
-     "text": "The 49ers quarterback missed one game with a sprained ankle and will start Sunday at New York. The Giants, who lead the Cowboys' division, ruled out running back Cam Skattebo. Receiver Malik Nabers and linebacker Abdul Carter are questionable, and neither practiced this week.",
-     "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
-     "since": "2026-12-05"
-    },
-    {
-     "id": "nfl-rams-injuries",
-     "bold": "Myles Garrett is week-to-week.",
-     "text": "The Rams star has a strained hamstring, the team said. He insists he will play next week against the 49ers. Quarterback Matthew Stafford did not need tests on his shoulder. The Rams host the Cowboys on Dec 20.",
-     "url": "https://www.espn.com/nfl/story/_/id/50687151/rams-star-myles-garrett-week-week-hamstring-strain",
-     "since": "2026-12-04"
-    },
-    {
-     "id": "nfl-sunday-1206",
-     "bold": "Sunday's best game: Jaguars at Bears.",
-     "text": "Jacksonville is 8-3 and Chicago is 9-2. Kickoff is noon on FOX, and the Bears are favored by 3. Also: 49ers at Giants at noon, Bills at Patriots at 3:25 on CBS, and Texans at Steelers at night on NBC. Two quarterback notes: Atlanta's Michael Penix Jr. is questionable with a sore back, and Arizona will start Kedon Slovis for the first time.",
-     "since": "2026-12-04"
     }
    ],
    "results": [
@@ -1871,7 +1822,7 @@
   {
    "key": "nba",
    "name": "NBA",
-   "headline": "NBA: the Spurs and Hawks reach the Cup semifinals, and Wembanyama takes over the MVP race",
+   "headline": "NBA: the Celtics and Grizzlies join the Hawks and Spurs in the Cup semifinals",
    "tables": [
     {
      "title": "West standings",
@@ -1897,11 +1848,11 @@
        "17-6"
       ],
       [
-       "Trail Blazers",
-       "15-7"
+       "Grizzlies",
+       "16-8"
       ],
       [
-       "Grizzlies",
+       "Trail Blazers",
        "15-8"
       ],
       [
@@ -1924,7 +1875,7 @@
      "hl": [
       7
      ],
-     "note": "Through Friday. The top 6 skip the play-in games, and teams 7 through 10 play in them. In the East, the 76ers are first at 18-6, and Miami and Detroit are next at 14-7."
+     "note": "Through Saturday's Cup games. The top 6 skip the play-in games, and teams 7 through 10 play in them. In the East, the 76ers are first at 18-6, and Miami and Detroit are next at 14-7."
     }
    ],
    "race": {
@@ -1961,21 +1912,28 @@
    "news": [
     {
      "id": "nba-cup",
-     "bold": "Two teams are through to the Cup semifinals.",
-     "text": "San Antonio beat Dallas and Atlanta beat Philadelphia on Friday. Tonight: Celtics at Pistons at 6:30, then Grizzlies at Trail Blazers at 9, both on Prime Video. The semifinals are next week and the final is Dec 11 in Indianapolis.",
+     "bold": "The Cup semifinals are set for Tuesday.",
+     "text": "Celtics at Hawks at 6 PM, then Spurs at Grizzlies at 8:30, both on Prime Video. Boston is in its first semifinal, and Memphis has never been this far. The final is Friday in Indianapolis at Butler's Hinkle Fieldhouse.",
      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
     },
     {
-     "id": "nba-hawks-76ers",
-     "bold": "The Hawks knocked out the 76ers.",
-     "text": "Atlanta won 107-98 after trailing by 13 in the third quarter. Reserve Aaron Wiggins had no points through three quarters, then scored 18 in the fourth. That was more than the whole Philadelphia team. LeBron James had 28 for the 76ers, who had been 13-0 in close games this season.",
-     "url": "https://www.espn.com/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals",
-     "since": "2026-12-05"
+     "id": "nba-celtics-pistons",
+     "bold": "The Celtics beat the Pistons 117-103.",
+     "text": "Jayson Tatum scored 27 and Payton Pritchard added 23 off the bench. Detroit played without Cade Cunningham and Jalen Duren, and Boston won the third quarter 38-23. Pistons forward Ausar Thompson had a triple-double with 18 points, 13 rebounds and 10 assists.",
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "since": "2026-12-06"
+    },
+    {
+     "id": "nba-grizzlies-blazers",
+     "bold": "Memphis beat Portland 102-88 and gets the Spurs.",
+     "text": "Cam Spencer hit five threes off the bench for 24 points, and Ty Jerome had 15. Portland, without Damian Lillard, had its lowest score and worst shooting night of the season. Ja Morant scored 26 for the Blazers against his old team.",
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "since": "2026-12-06"
     },
     {
      "id": "nba-wemby-ladder",
      "bold": "Wembanyama is the new MVP favorite, and he likes his teammates.",
-     "text": "NBA.com moved him past Luka Dončić to No. 1 on its weekly list. After Friday's win he said the Spurs' starting five feels like the best in the league. The numbers agree: that group has outscored opponents by 100 points in 146 minutes together, ESPN reports.",
+     "text": "NBA.com moved him past Luka Dončić to No. 1 on its weekly list. After Friday's win he said the Spurs' starting five feels like the best in the league. He and Dylan Harper (31 points) scored 71 together against Dallas.",
      "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
      "since": "2026-12-05"
     },
@@ -1985,33 +1943,26 @@
      "text": "The Warriors star practiced Friday for the first time since tearing a muscle in his side on Nov 11. He has missed nine games and hopes to play Monday at New Orleans. Golden State is 7-3 with him and 3-6 without him.",
      "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
      "since": "2026-12-05"
-    },
-    {
-     "id": "nba-cade-out",
-     "bold": "Detroit plays tonight without Cade Cunningham.",
-     "text": "The Pistons guard will miss his sixth straight game with a sore right knee. Detroit has gone 4-1 without him. The winner of Celtics-Pistons plays Atlanta in the semifinals.",
-     "url": "https://www.espn.com/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics",
-     "since": "2026-12-05"
     }
    ],
    "results": [
     {
-     "title": "Spurs 129, Mavericks 122",
-     "note": "Friday, Cup quarterfinal. Wembanyama 40, Harper 31. Flagg 38, Gafford 32."
+     "title": "Celtics 117, Pistons 103",
+     "note": "Saturday, Cup quarterfinal in Detroit. Tatum 27, Pritchard 23."
     },
     {
-     "title": "Hawks 107, 76ers 98",
-     "note": "Friday, Cup quarterfinal. Atlanta outscored Philadelphia 30-16 in the fourth quarter."
+     "title": "Grizzlies 102, Trail Blazers 88",
+     "note": "Saturday, Cup quarterfinal in Portland. Spencer 24 off the bench. Morant 26 for Portland."
     }
    ]
   },
   {
    "key": "cfb",
    "name": "College FB",
-   "headline": "College football: Utah's wild comeback wins the Big 12, and the bracket comes out Sunday",
+   "headline": "College football: Georgia beats Texas, Wake Forest wins the ACC, and the bracket comes out at 11",
    "tables": [
     {
-     "title": "Playoff committee rankings from Dec 1, with records through Friday",
+     "title": "Playoff committee rankings from Dec 1, with records through Saturday",
      "cols": [
       "#",
       "Team",
@@ -2021,7 +1972,7 @@
       [
        "1",
        "Georgia",
-       "11-1"
+       "12-1"
       ],
       [
        "2",
@@ -2031,7 +1982,7 @@
       [
        "3",
        "Texas",
-       "10-2"
+       "10-3"
       ],
       [
        "4",
@@ -2046,12 +1997,12 @@
       [
        "6",
        "Miami",
-       "11-1"
+       "11-2"
       ],
       [
        "7",
        "Wake Forest",
-       "11-1"
+       "12-1"
       ],
       [
        "8",
@@ -2071,7 +2022,7 @@
       [
        "11",
        "Indiana",
-       "10-2"
+       "11-2"
       ],
       [
        "12",
@@ -2079,7 +2030,7 @@
        "9-3"
       ]
      ],
-     "note": "The committee ranks the teams one last time after today's games. The final rankings and the 12-team bracket are announced Sunday at 11 AM on ESPN. Boise State is not in this top 12 but gets a spot as the best champion from the smaller conferences."
+     "note": "These are last week's rankings. The committee ranks the teams one last time today at 11 AM Central on ESPN, and the order will change. Boise State (11-2) is expected to get the spot for the best smaller-conference champion, so USC and Alabama are likely out."
     },
     {
      "title": "Big 12, final records",
@@ -2125,171 +2076,162 @@
    ],
    "news": [
     {
-     "id": "cfb-utah-tech",
-     "bold": "Utah 34, Texas Tech 33.",
-     "text": "Tech led 33-14 late in the third quarter. Utah quarterback Devon Dampier brought the Utes back and threw the winning touchdown to Wayshawn Parker with three seconds left. Dampier passed for 401 yards and ran for 94. It was the biggest comeback ever in a Big 12 title game. Utah is 13-0 and should skip the first round of the playoff.",
-     "url": "https://www.espn.com/college-football/story/_/id/50690581/utah-preserves-perfect-season-wins-big-12-title-texas-tech",
-     "since": "2026-12-05"
-    },
-    {
      "id": "cfb-title-games",
-     "bold": "Four more title games today.",
-     "text": "Wake Forest vs Miami (11 AM, ABC), Miami by 3. Texas vs Georgia (3 PM, ABC), Georgia by 8.5. UCLA vs Indiana (7 PM, FOX), Indiana by 14. North Texas at UTSA (7 PM, ABC), UTSA by 4.5. The playoff bracket is revealed Sunday at 11 AM on ESPN.",
+     "bold": "The playoff bracket is revealed at 11 this morning.",
+     "text": "AP says the 12 teams look set and only their order is uncertain. The big questions: do Wake Forest or Texas get a first-round bye, how far does Miami fall after losing, and does Indiana jump BYU or Iowa. ESPN's writers expect Georgia and Utah as the top two seeds.",
+     "url": "https://apnews.com/article/college-football-playoff-bracket-b75f0708891943f090ef52d01bd226d0",
      "since": "2026-11-29"
     },
     {
-     "id": "cfb-boise-friday",
-     "bold": "Boise State is in.",
-     "text": "The Broncos beat San Diego State 28-17 for the Pac-12 title. Sire Gaines ran for three touchdowns. ESPN's playoff writer says Boise State will get the 12th and last seed as the best champion from the smaller conferences.",
-     "url": "https://www.espn.com/college-football/story/_/id/50689784/boise-state-secures-pac-12-championship-likely-cfp-berth",
-     "since": "2026-12-03"
+     "id": "cfb-georgia-texas",
+     "bold": "Georgia 34, Texas 17 in the final SEC title game.",
+     "text": "The Bulldogs led 24-3 and won their third straight SEC title. Texas cut it close in the third quarter, but coach Steve Sarkisian said the Longhorns did not play well. Texas is 10-3 and will not say whether it deserves a bye.",
+     "url": "https://www.cbssports.com/college-football/news/texas-cfp-status-sec-championship-loss-georgia/",
+     "since": "2026-12-06"
     },
     {
-     "id": "cfb-ohio-state-bowl",
-     "bold": "Ohio State will not play in a bowl game.",
-     "text": "The Buckeyes went 8-4 and missed the playoff. The school said it is too short on healthy players at several positions to play safely. Ohio State started the season ranked No. 1. ESPN had projected it to face Alabama in the Citrus Bowl.",
-     "url": "https://www.espn.com/college-football/story/_/id/50686570/ohio-state-opts-bowl-game-missing-cfp",
-     "since": "2026-12-05"
+     "id": "cfb-wake-miami",
+     "bold": "Wake Forest beat Miami 34-31 for the ACC title.",
+     "text": "Wake trailed 21-10, then Connor Calvert kicked a 45-yard field goal late. Miami's fake field goal failed, and Wake sacked quarterback Darian Mensah on fourth down with 16 seconds left. The Deacons are 12-1, a school record for wins, and have won 10 straight.",
+     "url": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
+     "since": "2026-12-06"
     },
     {
-     "id": "cfb-carousel-dec4",
-     "bold": "Coaching moves: Chip Kelly, UTSA and a lawsuit.",
-     "text": "Chip Kelly is going back to Oregon as offensive coordinator on a three-year deal worth 8.5 million dollars. UTSA finished a five-year deal with Florida Atlantic's Zach Kittley to replace Jeff Traylor, the San Antonio Express-News reports. And Jim Mora, fired by Colorado State on Tuesday, sued the school. He says it invented reasons to avoid paying him about 8 million dollars. The school says it stands by its decision.",
-     "url": "https://www.espn.com/college-football/story/_/id/50687731/chip-kelly-returning-oregon-ducks-offensive-coordinator",
-     "since": "2026-12-05"
+     "id": "cfb-indiana-bigten",
+     "bold": "Indiana beat UCLA 31-21 for a second straight Big Ten title.",
+     "text": "Turbo Richard ran for 93 yards and Josh Hoover threw two touchdown passes. It was the last Big Ten title game. Indiana coach Curt Cignetti said he looks forward to a sold-out home game in two weeks. That only happens if the committee ranks the Hoosiers in the top eight.",
+     "url": "https://www.nbcsports.com/college-football/news/gio-lopez-and-no-7-wake-forest-battle-back-to-beat-no-4-miami-34-31-for-acc-title-cfp-berth",
+     "since": "2026-12-06"
+    },
+    {
+     "id": "cfb-utsa-title",
+     "bold": "UTSA won the American title in overtime, 39-38.",
+     "text": "Owen McCown threw a swing pass to Mekhi Anderson for the two-point conversion that beat North Texas. It was Jeff Traylor's last game as UTSA's coach before he starts at Baylor. UTSA (11-2) won its first American Conference title.",
+     "url": "https://expressnews.com/sports/colleges/utsa/article/roadrunners-american-championship-traylor-mccown-22567133.php",
+     "since": "2026-12-06"
     }
    ],
    "results": [
     {
-     "title": "Utah 34, Texas Tech 33",
-     "note": "Friday, Big 12 title game. Utah trailed by 19. Braden Pegan caught 10 passes for 244 yards."
+     "title": "Georgia 34, Texas 17",
+     "note": "Saturday, SEC title game in Atlanta. The 35th and last."
     },
     {
-     "title": "Boise State 28, San Diego State 17",
-     "note": "Friday, Pac-12 title game. Boise State led 21-3 at halftime."
+     "title": "Wake Forest 34, Miami 31",
+     "note": "Saturday, ACC title game in Charlotte. Wake sacked Miami on fourth down with 16 seconds left."
     },
     {
-     "title": "New Mexico 30, North Dakota State 27",
-     "note": "Friday, Mountain West title game. North Dakota State missed a late field goal."
+     "title": "Indiana 31, UCLA 21",
+     "note": "Saturday, Big Ten title game. UCLA has lost three straight."
     },
     {
-     "title": "Jacksonville State 20, Liberty 17",
-     "note": "Friday, Conference USA title game. Won on a field goal on the last play."
-    },
-    {
-     "title": "Georgia Southern 41, Louisiana Tech 17",
-     "note": "Friday, Sun Belt title game."
+     "title": "UTSA 39, North Texas 38 (OT)",
+     "note": "Saturday, American title game in San Antonio."
     }
    ]
   },
   {
    "key": "cbb",
    "name": "College hoops",
-   "headline": "College hoops: Illinois routs UConn, and Saturday is loaded",
+   "headline": "College hoops: Baylor rolls Memphis, St. John's upsets Arizona, and Houston wins by 22",
    "tables": [
     {
-     "title": "AP Top 10, with records through Friday",
+     "title": "AP Top 10, from Monday's poll",
      "cols": [
       "#",
-      "Team",
-      "W-L"
+      "Team"
      ],
      "rows": [
       [
        "1",
-       "Houston",
-       "9-0"
+       "Houston"
       ],
       [
        "2",
-       "Virginia",
-       "9-1"
+       "Virginia"
       ],
       [
        "3",
-       "Florida",
-       "7-2"
+       "Florida"
       ],
       [
        "4",
-       "Illinois",
-       "8-1"
+       "Illinois"
       ],
       [
        "5",
-       "Texas",
-       "9-0"
+       "Texas"
       ],
       [
        "6",
-       "Arizona",
-       "8-1"
+       "Arizona"
       ],
       [
        "7",
-       "Louisville",
-       "7-2"
+       "Louisville"
       ],
       [
        "8",
-       "Michigan State",
-       "7-1"
+       "Michigan State"
       ],
       [
        "9",
-       "Texas Tech",
-       "7-1"
+       "Texas Tech"
       ],
       [
        "10",
-       "Kansas",
-       "8-1"
+       "Kansas"
       ]
      ],
-     "note": "The order is from Monday's poll. Illinois was the only top-10 team that played Friday. A new poll comes out Monday. Baylor is not ranked."
+     "note": "This is the Dec 1 poll, before the weekend games. Arizona lost at St. John's on Saturday, and Houston won. A new poll comes out Monday. Baylor is not ranked."
     }
    ],
    "news": [
     {
-     "id": "cbb-illinois-uconn",
-     "bold": "No. 4 Illinois beat No. 16 UConn by 22.",
-     "text": "The final in Chicago was 90-68. Andrej Stojakovic and Stefan Vaaks scored 19 each. The teams met in last season's Final Four, and UConn won that one. It is Illinois' first win over UConn since 1938.",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913532",
-     "since": "2026-12-05"
+     "id": "cbb-baylor-memphis",
+     "bold": "Baylor beat Memphis 90-76.",
+     "text": "The Mingo brothers scored 34 together, Isaac Celiscar had 18, and Baylor pulled away late for its 57th straight nonconference home win. Memphis (7-3) was led by Luke Almodovar's 18.",
+     "url": "https://www.espn.com/mens-college-basketball/recap?gameId=401909754",
+     "since": "2026-12-06"
     },
     {
-     "id": "cbb-memphis",
-     "bold": "Memphis is in Waco this morning.",
-     "text": "The Tigers are 7-2. Guard Jayden Reid scores 22.0 points a game. Tip is 11 AM on ESPN2. Baylor is favored by 10.5, and ESPN's model gives the Bears an 80% chance.",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909754",
-     "since": "2026-11-30"
+     "id": "cbb-stjohns-arizona",
+     "bold": "No. 15 St. John's beat No. 6 Arizona 64-62.",
+     "text": "The Red Storm made the big plays late in New York. It was their first win over a ranked nonconference opponent since 2019.",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/st-john-uses-rally-beat-193633276.html",
+     "since": "2026-12-06"
     },
     {
-     "id": "cbb-weekend-1205",
-     "bold": "Today is loaded.",
-     "text": "No. 6 Arizona plays at No. 15 St. John's at 11 AM on FOX. No. 18 Nebraska is at Creighton at noon on TNT. Texas State, which is 11-0, visits No. 1 Houston at 4:30 PM on ESPN2. Late tonight, Gonzaga plays No. 14 UCLA on FOX. Then on Tuesday, Houston gets No. 24 Alabama.",
-     "since": "2026-12-04"
+     "id": "cbb-houston-txst",
+     "bold": "No. 1 Houston beat Texas State 73-51.",
+     "text": "The Cougars are 10-0. Texas State (11-1) lost for the first time. A Houston player had a career-high 36 points, with 28 in the second half. Alabama visits Houston on Tuesday on ESPN.",
+     "url": "https://uhcougars.com/news/2026/12/5/-1-1-mens-basketball-vs-rv-texas-state",
+     "since": "2026-12-06"
     },
     {
-     "id": "cbb-manhattan-fairfield",
-     "bold": "A brawl stopped a game in Connecticut.",
-     "text": "Players from Manhattan and Fairfield threw punches in the second half Friday after a shove under the basket. Nine players were ejected and six were suspended for a game. Play stopped for about 20 minutes. Fairfield won 81-70.",
-     "url": "https://www.espn.com/mens-college-basketball/story/_/id/50690083/9-ejected-6-draw-bans-benches-clear-manhattan-fairfield-brawl",
-     "since": "2026-12-05"
+     "id": "cbb-tcu-notre-dame",
+     "bold": "TCU won at Notre Dame on a late three.",
+     "text": "Gavin Sykes hit the go-ahead three-pointer with 14 seconds left in a 76-73 win. It was TCU's first road win this season, and it gave coach Jamie Dixon his school-record 206th win.",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/gavin-sykes-lifts-tcu-past-232110144.html",
+     "since": "2026-12-06"
     }
    ],
    "results": [
     {
-     "title": "Illinois 90, UConn 68",
-     "note": "Friday, in Chicago. Illinois has won six in a row."
+     "title": "Baylor 90, Memphis 76",
+     "note": "Saturday, in Waco. Baylor is 6-3."
     },
     {
-     "title": "Duke 78, Harvard 46",
-     "note": "Friday. No. 13 Duke is 7-2."
+     "title": "St. John's 64, Arizona 62",
+     "note": "Saturday. The Wildcats had been No. 6."
     },
     {
-     "title": "TCU 88, Baylor 69",
-     "note": "Nov 27. Baylor's last game. Kayden Mingo scored 26 in the loss."
+     "title": "Houston 73, Texas State 51",
+     "note": "Saturday, in Houston."
+    },
+    {
+     "title": "TCU 76, Notre Dame 73",
+     "note": "Saturday. TCU is 7-2."
     }
    ]
   }
@@ -2350,6 +2292,14 @@
    "src": "Sports Illustrated via Yahoo",
    "url": "https://sports.yahoo.com/college-football/articles/grading-baylor-footballs-2027-class-190703390.html",
    "since": "2026-12-03"
+  },
+  {
+   "id": "r-warriors-porzingis",
+   "tag": "NBA",
+   "text": "ESPN's Anthony Slater said on the Hoop Collective podcast that the Warriors see Kristaps Porzingis as a free trade chip and think their leverage grows as the deadline gets closer. Questions also loom about possible trades involving Jimmy Butler and Anthony Davis. This is insider talk, not a deal.",
+   "src": "ESPN NBA buzz",
+   "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+   "since": "2026-12-06"
   }
  ],
  "seasonal": [
@@ -2357,7 +2307,7 @@
    "title": "NBA Cup knockout round",
    "nav": "NBA Cup",
    "type": "bracket",
-   "lede": "Six teams are left. The Mavs are out. Two more quarterfinals are tonight on Prime Video.",
+   "lede": "Four teams are left. The Mavs are out. The semifinals are Tuesday on Prime Video, and the final is Friday.",
    "rounds": [
     {
      "name": "Quarterfinals",
@@ -2373,29 +2323,29 @@
        "note": "Final · Friday in Atlanta"
       },
       {
-       "a": "Celtics",
-       "b": "Pistons",
-       "note": "Tonight, 6:30 PM · Celtics favored by 5.5 · Cade Cunningham is out"
+       "a": "Celtics 117",
+       "b": "Pistons 103",
+       "note": "Final · Saturday in Detroit · Tatum 27"
       },
       {
-       "a": "Grizzlies",
-       "b": "Trail Blazers",
-       "note": "Tonight, 9 PM · Trail Blazers favored by 4.5 · the loser plays Dallas on Thursday"
+       "a": "Grizzlies 102",
+       "b": "Trail Blazers 88",
+       "note": "Final · Saturday in Portland · Spencer 24"
       }
      ]
     },
     {
-     "name": "Semifinals",
+     "name": "Semifinals, Tuesday Dec 8",
      "games": [
       {
-       "a": "West: Spurs",
-       "b": "Grizzlies or Trail Blazers",
-       "note": "Tuesday, Dec 8. The Spurs are on the road"
+       "a": "East: Celtics",
+       "b": "Hawks",
+       "note": "6 PM Central · Boston visits Atlanta · Prime Video"
       },
       {
-       "a": "East: Hawks",
-       "b": "Celtics or Pistons",
-       "note": "Dec 8 or 9"
+       "a": "West: Spurs",
+       "b": "Grizzlies",
+       "note": "8:30 PM Central · San Antonio visits Memphis · Prime Video"
       }
      ]
     },
@@ -2409,13 +2359,13 @@
      ]
     }
    ],
-   "note": "Dallas went 4-0 in its group and lost its first knockout game. Each Mavs player gets about 60,000 dollars. The Spurs, who lost last season's final to the Knicks, are in the semifinals for the second year in a row."
+   "note": "Dallas went 4-0 in its group and lost its first knockout game. The Spurs, who lost last season's final to the Knicks, are in the semifinals for the second year in a row. Memphis and Boston are both new to this round."
   },
   {
    "title": "NFL playoff picture",
    "nav": "Playoffs",
    "type": "seeds",
-   "lede": "Seven teams from each conference get in. Here is who would make it right now.",
+   "lede": "Seven teams from each conference get in. Here is who would make it if the season ended today.",
    "groups": [
     {
      "name": "NFC",
@@ -2512,57 +2462,57 @@
      ]
     }
    ],
-   "note": "Order from ESPN's standings. Nothing has changed since Thursday night, because nobody has played. What the Cowboys need: catch the Giants and Commanders for the division, or pass four teams for the last wild card. ESPN Analytics put their chances under 7% earlier this week. On Sunday, Cowboys fans want the 49ers to beat the Giants and the Titans to upset the Commanders."
+   "note": "Order from ESPN's standings. Nothing has changed since Thursday night, because Sunday's games are not played yet. The Cowboys, 11th in the NFC, are two games behind the Rams for the last spot. NFL Playoff Path gives them about a 2.5% chance. On Sunday, Cowboys fans want the 49ers to beat the Giants, the Titans to upset the Commanders, the Packers to lose in New Orleans and the Eagles to lose in Arizona."
   },
   {
-   "title": "College Football Playoff: where it stands before the last games",
+   "title": "College Football Playoff: the field before the bracket is revealed",
    "nav": "CFP",
    "type": "bracket",
-   "lede": "Twelve teams make it. The top four skip the first round. This is the bracket from Tuesday's rankings, with notes on what Friday changed. The real one comes out Sunday at 11 AM.",
+   "lede": "Twelve teams make it. The top four skip the first round. The committee reveals the real bracket at 11 this morning on ESPN. This is ESPN's projection from Saturday night.",
    "rounds": [
     {
-     "name": "First-round byes",
+     "name": "Likely first-round byes",
      "games": [
       {
-       "a": "1 Georgia",
-       "note": "plays Texas today"
+       "a": "Georgia",
+       "note": "SEC champion, 12-1. Beat Texas 34-17. Expected to stay No. 1"
       },
       {
-       "a": "2 Utah",
-       "note": "13-0 after Friday. Bye all but locked up"
+       "a": "Utah",
+       "note": "13-0 Big 12 champion. Locked into a bye"
       },
       {
-       "a": "3 Texas",
-       "note": "plays Georgia today"
+       "a": "Notre Dame",
+       "note": "11-1, did not play. May move up to No. 3"
       },
       {
-       "a": "4 Notre Dame",
-       "note": "season finished"
+       "a": "Wake Forest or Texas",
+       "note": "Wake beat Miami for the ACC title and is 12-1. Texas is 10-3. ESPN's writers split on who gets the last bye"
       }
      ]
     },
     {
-     "name": "First round, Dec 18 and 19",
+     "name": "First round, Dec 18 and 19, on the better seed's campus",
      "games": [
       {
-       "a": "5 Tennessee",
+       "a": "5 Texas",
        "b": "12 Boise State",
-       "note": "Boise State won Friday and is in"
+       "note": "Both ESPN writers picked this one"
       },
       {
-       "a": "6 Miami",
+       "a": "6 Tennessee",
        "b": "11 Indiana",
-       "note": "both play title games today"
+       "note": "One writer picked Iowa instead of Indiana"
       },
       {
-       "a": "7 Wake Forest",
+       "a": "7 Miami",
        "b": "10 Iowa",
-       "note": "Wake Forest plays Miami today"
+       "note": "Miami lost the ACC title game"
       },
       {
        "a": "8 BYU",
        "b": "9 Texas Tech",
-       "note": "Tech lost by one Friday. The committee will compare these two again"
+       "note": "Tech lost 34-33 to Utah. The committee compares these two again"
       }
      ]
     },
@@ -2571,92 +2521,24 @@
      "games": [
       {
        "a": "USC",
-       "note": "ranked 12th, but bumped for Boise State"
+       "note": "9-3. Starts planning for a bowl"
       },
       {
        "a": "Alabama",
-       "note": "ranked 13th"
-      },
-      {
-       "a": "UCLA",
-       "note": "ranked 14th. Can still get in by beating Indiana tonight"
+       "note": "9-3. Also bowl-bound"
       }
      ]
     }
    ],
-   "note": "Seeds are from the committee's Dec 1 rankings, so expect changes. ESPN's playoff writer says Utah could even move up to No. 1 if Texas beats Georgia, and that the winner of UCLA-Indiana is the only Big Ten team sure to get in. First-round games are on the better seed's campus."
+   "note": "ESPN's Kyle Bonagura and Mark Schlabach made these picks after Saturday's games, so treat them as projections. The first-round games are Dec 18 and 19. Quarterfinals follow on Dec 30 and Jan 1, and the title game is Jan 25 in Las Vegas."
   }
  ],
  "tv": [
   {
-   "start": "2026-12-05T11:00:00-06:00",
-   "game": "Memphis at Baylor (hoops)",
-   "tv": "ESPN2",
-   "mine": true,
-   "why": "Baylor tries to stop a two-game slide.",
-   "watch": 6
-  },
-  {
-   "start": "2026-12-05T11:00:00-06:00",
-   "game": "Wake Forest vs Miami",
-   "tv": "ABC",
-   "why": "ACC Championship. Both are in the playoff top 7.",
-   "watch": 6
-  },
-  {
-   "start": "2026-12-05T11:00:00-06:00",
-   "game": "Arizona at St. John's (hoops)",
-   "tv": "FOX",
-   "why": "No. 6 against No. 15.",
-   "watch": 5
-  },
-  {
-   "start": "2026-12-05T15:00:00-06:00",
-   "game": "Texas vs Georgia",
-   "tv": "ABC",
-   "why": "SEC Championship. No. 3 against No. 1.",
-   "watch": 9
-  },
-  {
-   "start": "2026-12-05T16:30:00-06:00",
-   "game": "Texas State at Houston (hoops)",
-   "tv": "ESPN2",
-   "why": "An 11-0 team visits No. 1.",
-   "watch": 5
-  },
-  {
-   "start": "2026-12-05T18:30:00-06:00",
-   "game": "Celtics at Pistons",
-   "tv": "Prime Video",
-   "why": "NBA Cup quarterfinal.",
-   "watch": 5
-  },
-  {
-   "start": "2026-12-05T19:00:00-06:00",
-   "game": "UCLA vs Indiana",
-   "tv": "FOX",
-   "why": "Big Ten Championship. The winner makes the playoff.",
-   "watch": 7
-  },
-  {
-   "start": "2026-12-05T19:00:00-06:00",
-   "game": "North Texas at UTSA",
-   "tv": "ABC",
-   "why": "American title game. Jeff Traylor coaches UTSA before taking over at Baylor.",
-   "watch": 6
-  },
-  {
-   "start": "2026-12-05T21:00:00-06:00",
-   "game": "Grizzlies at Trail Blazers",
-   "tv": "Prime Video",
-   "why": "NBA Cup quarterfinal. The loser is the Mavs' next opponent.",
-   "watch": 6
-  },
-  {
-   "start": "2026-12-06T12:00:00-06:00",
-   "game": "49ers at Giants",
-   "tv": "FOX",
-   "why": "Cowboys fans want a 49ers win. Brock Purdy is back.",
+   "start": "2026-12-06T11:00:00-06:00",
+   "game": "College Football Playoff selection show",
+   "tv": "ESPN",
+   "why": "The 12-team bracket and all the bowl games, including Baylor's.",
    "watch": 7
   },
   {
@@ -2664,7 +2546,35 @@
    "game": "Jaguars at Bears",
    "tv": "FOX",
    "why": "8-3 against 9-2. Check which noon game your FOX station shows.",
+   "watch": 8
+  },
+  {
+   "start": "2026-12-06T12:00:00-06:00",
+   "game": "49ers at Giants",
+   "tv": "FOX",
+   "why": "Cowboys fans want a 49ers win. The Giants lead Dallas's division.",
    "watch": 7
+  },
+  {
+   "start": "2026-12-06T12:00:00-06:00",
+   "game": "Commanders at Titans",
+   "tv": "",
+   "why": "Cowboys fans want a Titans upset.",
+   "watch": 4
+  },
+  {
+   "start": "2026-12-06T15:05:00-06:00",
+   "game": "Eagles at Cardinals",
+   "tv": "FOX",
+   "why": "Cowboys fans want an Eagles loss. Arizona starts its fifth quarterback in six games.",
+   "watch": 4
+  },
+  {
+   "start": "2026-12-06T15:25:00-06:00",
+   "game": "Bills at Patriots",
+   "tv": "CBS",
+   "why": "A 10-1 team at a 6-5 team.",
+   "watch": 6
   },
   {
    "start": "2026-12-06T19:20:00-06:00",
@@ -2678,15 +2588,29 @@
    "game": "Cowboys at Seahawks",
    "tv": "ESPN / ABC",
    "mine": true,
-   "why": "Monday Night Football. Close to must-win.",
+   "why": "Monday Night Football. Close to must-win, with five Cowboys out.",
    "watch": 9
   },
   {
    "start": "2026-12-08T17:30:00-06:00",
-   "game": "Alabama vs Houston (hoops)",
+   "game": "Alabama at Houston (hoops)",
    "tv": "ESPN",
    "why": "The No. 1 team gets a ranked opponent.",
    "watch": 6
+  },
+  {
+   "start": "2026-12-08T18:00:00-06:00",
+   "game": "Celtics at Hawks (NBA Cup semifinal)",
+   "tv": "Prime Video",
+   "why": "Atlanta won 87-86 when these teams met on Nov 27.",
+   "watch": 6
+  },
+  {
+   "start": "2026-12-08T20:30:00-06:00",
+   "game": "Spurs at Grizzlies (NBA Cup semifinal)",
+   "tv": "Prime Video",
+   "why": "Wembanyama against Zach Edey, with a trip to the final on the line.",
+   "watch": 8
   },
   {
    "start": "2026-12-09T19:00:00-06:00",
@@ -2697,108 +2621,199 @@
    "watch": 3
   },
   {
+   "start": "2026-12-10T19:00:00-06:00",
+   "game": "Trail Blazers at Mavericks",
+   "tv": "",
+   "mine": true,
+   "why": "The Mavs' first game since the Cup loss. Portland is 2.5 games ahead of them.",
+   "watch": 6
+  },
+  {
    "start": "2026-12-11T19:00:00-06:00",
    "game": "NBA Cup final",
    "tv": "Prime Video",
-   "why": "In Indianapolis. The Spurs are two wins from the trophy.",
+   "why": "At Hinkle Fieldhouse in Indianapolis.",
    "watch": 7
+  },
+  {
+   "start": "2026-12-11T19:00:00-06:00",
+   "game": "Denton Guyer vs North Crowley (6A state semifinal)",
+   "tv": "",
+   "why": "Guyer ended Carroll's season. North Crowley is 14-0 and beat Carroll in September.",
+   "watch": 5
   }
  ],
  "texas": [
   {
    "team": "Longhorns",
-   "text": "Football: No. 3 in the playoff rankings. They play No. 1 Georgia for the SEC title today at 3 PM on ABC, and Georgia is favored by 8.5. Basketball: 9-0 and No. 5."
+   "text": "Football: lost 34-17 to Georgia in the SEC title game and are 10-3. The playoff show at 11 will say whether they keep a first-round bye."
   },
   {
    "team": "Texas Tech",
-   "text": "Led unbeaten Utah 33-14 in the Big 12 title game and lost 34-33 on a touchdown with three seconds left. Coach Joey McGuire says the 11-2 Red Raiders still deserve to host a playoff game."
-  },
-  {
-   "team": "Spurs",
-   "text": "19-5, the best record in the NBA, after winning in Dallas. They play a Cup semifinal on the road Tuesday against Memphis or Portland."
-  },
-  {
-   "team": "Rockets",
-   "text": "17-5 with five wins in a row. They host Phoenix on Sunday afternoon."
-  },
-  {
-   "team": "Texans",
-   "text": "At Pittsburgh on Sunday night on NBC. Houston is 5-6 and a slight favorite."
-  },
-  {
-   "team": "Houston Cougars",
-   "text": "The No. 1 basketball team is 9-0. Texas State, which is 11-0, visits today at 4:30 PM on ESPN2. Alabama is next on Tuesday on ESPN."
+   "text": "Lost the Big 12 title game 34-33 to Utah after leading by 19. At 11-2, they are expected to stay in the playoff field."
   },
   {
    "team": "UTSA and North Texas",
-   "text": "They play for the American Conference title tonight at 7 on ABC. UTSA is favored by 4.5. UTSA has finished a five-year deal with Zach Kittley, 35, as its next coach, the San Antonio Express-News reports."
+   "text": "UTSA won the American title 39-38 in overtime on a two-point pass. It was Jeff Traylor's last game before he coaches Baylor."
+  },
+  {
+   "team": "Houston Cougars",
+   "text": "The No. 1 basketball team beat Texas State 73-51 to go 10-0. Alabama visits Tuesday at 5:30 PM on ESPN."
   },
   {
    "team": "TCU",
-   "text": "The basketball team is 6-2 and plays at Notre Dame today at 1 PM on ESPNU. In football recruiting, TCU kept Whitney's Kobe Haynes despite a late push from Baylor."
+   "text": "The basketball team won 76-73 at Notre Dame on a three-pointer with 14 seconds left, its first road win this season."
+  },
+  {
+   "team": "Spurs",
+   "text": "19-5, the best record in the NBA. They play at Memphis on Tuesday at 8:30 PM in a Cup semifinal."
+  },
+  {
+   "team": "Rockets",
+   "text": "17-5 and hosting Phoenix today. Houston is favored by about 9.5 points, according to Predictem."
+  },
+  {
+   "team": "Texans",
+   "text": "At Pittsburgh tonight at 7:20 on NBC. Houston is 5-6 and a 1.5-point favorite."
   }
  ],
  "explainer": {
-  "term": "turnover on downs",
-  "text": "A football team gets four plays, called downs, to move the ball 10 yards. If it tries on fourth down and comes up short, the other team takes over at that exact spot. That is a turnover on downs.",
+  "term": "a first-round bye",
+  "text": "In the new 12-team College Football Playoff, the four highest-ranked teams do not play in the first round. That free week off is called a bye. It means one less game to win and an extra week to heal.",
   "points": [
-   "That is how Carroll's season ended. On fourth down at Guyer's 4-yard line with 12 seconds left, a Guyer linebacker rushed the throw and it missed.",
-   "It's why teams usually punt or kick a field goal on fourth down. Going for it is a gamble.",
-   "Sometimes there is no choice. Utah had to go for it on fourth-and-8 during its last drive against Texas Tech. It made it, and scored the winning touchdown later on that drive.",
-   "Earlier in the fourth quarter Carroll also went for it near the goal line and was stopped, the Star-Telegram reports."
+   "The committee makes its last ranking today at 11 AM Central. The top four get byes, even if they did not win their conference.",
+   "Teams ranked 5 through 8 host a first-round game on their own campus on Dec 18 and 19.",
+   "Georgia and Utah look safe. Texas, Notre Dame and Wake Forest are fighting for the last two byes.",
+   "The Cowboys have a bye next week too. In the NFL it just means the team has no game that week."
   ]
  },
  "askIdeas": [
-  "How did Carroll lose to Guyer?",
-  "Who do the Mavs play next?",
-  "Is Tyler Booker playing Monday?",
-  "What time is Baylor's game today?"
+  "Who is out for the Cowboys on Monday?",
+  "When does the playoff bracket come out?",
+  "How did Baylor beat Memphis?",
+  "Who do the Mavs play next?"
  ],
  "quiz": [
   {
-   "q": "How many points did Cooper Flagg score against the Spurs on Friday?",
+   "q": "What was the final score when Baylor played Memphis on Saturday?",
    "options": [
-    "28",
-    "32",
-    "38",
-    "40"
-   ],
-   "answer": 2,
-   "why": "38, with eight assists and seven rebounds. Daniel Gafford had 32, and Victor Wembanyama had 40 for the Spurs."
-  },
-  {
-   "q": "Where did Carroll's last drive against Guyer end?",
-   "options": [
-    "Guyer's 4-yard line",
-    "Guyer's 13-yard line",
-    "Guyer's 30-yard line",
-    "Midfield"
-   ],
-   "answer": 0,
-   "why": "The 4-yard line. A fourth-down pass missed with 12 seconds left, and Guyer won 35-27."
-  },
-  {
-   "q": "Which Cowboy was ruled out of Monday's game in Seattle on Friday?",
-   "options": [
-    "Tyler Booker",
-    "KaVontae Turpin",
-    "Quinnen Williams",
-    "CeeDee Lamb"
+    "Memphis 90, Baylor 76",
+    "Baylor 90, Memphis 76",
+    "Baylor 82, Memphis 80",
+    "Baylor 72, Memphis 64"
    ],
    "answer": 1,
-   "why": "KaVontae Turpin, with a toe injury. He returns kicks and punts, so Dallas needs a new returner."
+   "why": "Baylor won 90-76. Kayden and Dylan Mingo scored 34 together, and it was the Bears' 57th straight nonconference home win."
+  },
+  {
+   "q": "In the 12-team playoff, what does a first-round bye mean?",
+   "options": [
+    "A penalty for a late hit",
+    "A free field goal",
+    "A free week off in the first round for the top four teams",
+    "Skipping the bowl game"
+   ],
+   "answer": 2,
+   "why": "The four highest-ranked teams do not play in the first round. Teams ranked 5 through 8 host a first-round game."
+  },
+  {
+   "q": "Who do the Mavericks play on Thursday?",
+   "options": [
+    "Spurs",
+    "Grizzlies",
+    "Bucks",
+    "Trail Blazers"
+   ],
+   "answer": 3,
+   "why": "The Trail Blazers, at 7 PM at American Airlines Center. Portland lost to Memphis on Saturday, which sent the Grizzlies to the Cup semifinals."
   }
  ],
  "talk": [
-  "Carroll was four yards from tying Guyer with 12 seconds left. That's how close the Dragons were to overtime.",
-  "Guyer had lost to Carroll in the regional final two years in a row. It finally got its revenge, with four touchdowns in about a quarter after halftime.",
-  "Flagg scored 38 on the Spurs and passed 2,000 career points. The only other player to do that before turning 20 is LeBron.",
-  "Daniel Gafford had never made a three-pointer before this season. On Friday he made three of them and scored 32.",
-  "The Cowboys won't have Turpin on Monday, so somebody new is returning kicks in a stadium Brian Schottenheimer calls maybe the hardest place to play.",
-  "Texas Tech led unbeaten Utah by 19 and lost by one, on a touchdown with three seconds left. The playoff bracket comes out Sunday at 11."
+  "Baylor beat Memphis 90-76, and it has now won 57 nonconference home games in a row, the longest active streak in the country.",
+  "Wake Forest was picked to finish 13th in the ACC. Now the Deacons are 12-1, the conference champions, and maybe a first-round bye.",
+  "Georgia beat Texas 34-17 in the last SEC title game ever. The playoff expands to 24 teams next year, and conference title games go away.",
+  "The Cowboys are the only team in NFL history to score 30 points a game and have a losing record after 12 games.",
+  "Seattle's Jaxon Smith-Njigba leads the NFL with 1,345 receiving yards. CeeDee Lamb is second with 1,242. They face each other Monday.",
+  "UTSA won its title on a two-point pass in overtime. It was Jeff Traylor's last game before he coaches Baylor."
  ],
  "sourceNote": "Scores, standings and win chances come from live sports data when this edition was built. Everything else is from the articles below.",
  "sources": [
+  {
+   "t": "ESPN: Baylor 90-76 Memphis, game recap",
+   "u": "https://www.espn.com/mens-college-basketball/recap?gameId=401909754"
+  },
+  {
+   "t": "Baylor Athletics: MBB surges past Memphis, 90-76",
+   "u": "https://baylorbears.com/news/2026/12/5/mens-basketball-mbb-surges-past-memphis-90-76"
+  },
+  {
+   "t": "Yahoo Sports: Baylor-Memphis takeaways",
+   "u": "https://sports.yahoo.com/mens-college-basketball/articles/baylor-memphis-takeaways-celiscar-sparks-194138729.html"
+  },
+  {
+   "t": "ESPN: Georgia and Texas, SEC title game story and CFP bowl projections",
+   "u": "https://www.espn.com/college-football/story/_/id/50696853/2026-champ-week-college-football-playoff-bowl-projections"
+  },
+  {
+   "t": "CBS Sports: Texas' CFP status after the SEC title game",
+   "u": "https://www.cbssports.com/college-football/news/texas-cfp-status-sec-championship-loss-georgia/"
+  },
+  {
+   "t": "ESPN: Wake Forest battles back to upset Miami for ACC title",
+   "u": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title"
+  },
+  {
+   "t": "AP: College Football Playoff is ready to unveil its final bracket",
+   "u": "https://apnews.com/article/college-football-playoff-bracket-b75f0708891943f090ef52d01bd226d0"
+  },
+  {
+   "t": "CBS Sports: Bowl projections entering Selection Sunday",
+   "u": "https://www.cbssports.com/college-football/news/college-football-bowl-projections-cfp-bracket-prediction-selection-sunday-2026/"
+  },
+  {
+   "t": "San Antonio Express-News: Traylor and McCown seal the UTSA send-off",
+   "u": "https://expressnews.com/sports/colleges/utsa/article/roadrunners-american-championship-traylor-mccown-22567133.php"
+  },
+  {
+   "t": "Yahoo Sports: UTSA wins the American title game in overtime",
+   "u": "https://sports.yahoo.com/college-football/breaking-news/article/utsa-wins-american-title-game-in-overtime-over-north-texas-after-controversial-fumble-call-in-4th-quarter-052746703.html"
+  },
+  {
+   "t": "NBC Sports: Wake Forest beats Miami 34-31",
+   "u": "https://www.nbcsports.com/college-football/news/gio-lopez-and-no-7-wake-forest-battle-back-to-beat-no-4-miami-34-31-for-acc-title-cfp-berth"
+  },
+  {
+   "t": "Fox Sports: Conference title game scores, Indiana wins the Big Ten",
+   "u": "https://www.foxsports.com/live-blog/college-football/college-football-conference-championships-top-moments-scores-miami-wake-forest"
+  },
+  {
+   "t": "DFW Daily Brief: Cowboys injury report for Seattle",
+   "u": "https://dfwdailybrief.com/cowboys-seahawks-week-13-injury-report"
+  },
+  {
+   "t": "Cowboys Wire: Final injury report for Week 13",
+   "u": "https://cowboyswire.usatoday.com/story/sports/nfl/cowboys/2026/12/05/cowboys-seahawks-final-injury-report-week-13/93108493007"
+  },
+  {
+   "t": "NBC Sports: Cowboys rule out five players for Monday Night Football",
+   "u": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-rule-out-five-players-for-monday-night-football"
+  },
+  {
+   "t": "ESPN: Cowboys at Seahawks preview (AP)",
+   "u": "https://www.espn.com/nfl/preview?gameId=401873108"
+  },
+  {
+   "t": "Seattle Sports: Seahawks rule out 4 players vs Cowboys",
+   "u": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-rule-out-4-players-vs-cowboys"
+  },
+  {
+   "t": "Athlon via Yahoo: What a win or a loss in Seattle means for Dallas",
+   "u": "https://sports.yahoo.com/nfl/articles/cowboys-climb-10th-nfc-win-184200737.html"
+  },
+  {
+   "t": "NFL Playoff Path: Dallas Cowboys playoff odds",
+   "u": "https://nflplayoffpath.com/teams/dallas-cowboys"
+  },
   {
    "t": "ESPN: NFL scoreboard, schedule and lines",
    "u": "https://www.espn.com/nfl/scoreboard"
@@ -2808,272 +2823,84 @@
    "u": "https://www.espn.com/nfl/standings"
   },
   {
-   "t": "ESPN: NBA scoreboard, Dec 4",
-   "u": "https://www.espn.com/nba/scoreboard/_/date/20261204"
+   "t": "ESPN: Dallas Cowboys schedule",
+   "u": "https://www.espn.com/nfl/team/schedule/_/name/dal"
+  },
+  {
+   "t": "Yahoo Sports: Week 13 NFL injury updates",
+   "u": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-13-163138734.html"
+  },
+  {
+   "t": "ESPN: Week 13 fantasy football inactives (Burrow)",
+   "u": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+  },
+  {
+   "t": "Yahoo Sports: Mavericks announce next opponent after Cup loss",
+   "u": "https://sports.yahoo.com/nba/articles/dallas-mavericks-announce-next-regular-060649087.html"
+  },
+  {
+   "t": "Dallas News via Yahoo: Kyrie Irving joins the injury list",
+   "u": "https://sports.yahoo.com/nba/articles/kyrie-irving-joins-mavericks-growing-120000969.html"
+  },
+  {
+   "t": "The Smoking Cuban: Mavs are learning how valuable Caleb Martin is",
+   "u": "https://thesmokingcuban.com/mavericks-learning-hard-way-how-valuable-caleb-martin-is"
+  },
+  {
+   "t": "Mavs.com: Frosty outside shooting during the losing streak",
+   "u": "https://www.nba.com/mavs/news/frosty-outside-shooting-has-been-hard-to-overcome-during-mavs-losing-streak"
+  },
+  {
+   "t": "ESPN: Dallas Mavericks schedule",
+   "u": "https://www.espn.com/nba/team/schedule/_/name/dal"
   },
   {
    "t": "ESPN: NBA standings",
    "u": "https://www.espn.com/nba/standings"
   },
   {
-   "t": "ESPN: college football scoreboard and lines",
-   "u": "https://www.espn.com/college-football/scoreboard"
-  },
-  {
-   "t": "ESPN: college football rankings",
-   "u": "https://www.espn.com/college-football/rankings"
-  },
-  {
-   "t": "ESPN: men's college basketball scoreboard, Dec 4",
-   "u": "https://www.espn.com/mens-college-basketball/scoreboard/_/date/20261204"
-  },
-  {
-   "t": "ESPN: men's college basketball rankings",
-   "u": "https://www.espn.com/mens-college-basketball/rankings"
-  },
-  {
-   "t": "ESPN / AP: Spurs 129, Mavericks 122 recap and box score",
-   "u": "https://www.espn.com/nba/recap?gameId=401909451"
-  },
-  {
-   "t": "ESPN: Wembanyama on the Spurs' starting five",
-   "u": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win"
-  },
-  {
-   "t": "Mavs.com: what the Cup experience means for the Mavericks",
-   "u": "https://www.nba.com/mavs/news/nba-cups-knockout-round-experience-should-serve-the-mavericks-well"
-  },
-  {
-   "t": "Dallas Sports Journal: Dusty May on Kyrie Irving's back",
-   "u": "https://dallassportsjournal.com/kyrie-irving-back-injury-dusty-may-mavericks-spurs/"
-  },
-  {
-   "t": "Dallas Sports Journal: May on guarding Wembanyama",
-   "u": "https://dallassportsjournal.com/dusty-may-victor-wembanyama-mavericks-spurs-defense/"
-  },
-  {
-   "t": "Dallas Sports Journal: May on Santi Aldama",
-   "u": "https://dallassportsjournal.com/dusty-may-santi-aldama-cooper-flagg-mavericks-spacing/"
-  },
-  {
-   "t": "Mavs Moneyball: four numbers from the loss to the Spurs",
-   "u": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64356/stats-mavericks-spurs-final-score-129-122-nba-cup-cooper-flagg-daniel-gafford"
-  },
-  {
-   "t": "ESPN: Mavericks roster and player stats",
-   "u": "https://www.espn.com/nba/team/roster/_/name/dal"
-  },
-  {
-   "t": "NBA.com: Kia MVP Ladder, Dec 4",
-   "u": "https://www.nba.com/news/kia-mvp-ladder-dec-4-2026"
-  },
-  {
-   "t": "ESPN: NBA Cup schedule and results",
+   "t": "ESPN: 2026 NBA Cup schedule and quarterfinal takeaways",
    "u": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
   },
   {
-   "t": "ESPN: Hawks beat the 76ers in the Cup",
-   "u": "https://www.espn.com/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals"
+   "t": "Toronto Star: NBA scores, Celtics-Pistons and Grizzlies-Blazers",
+   "u": "https://thestar.com/sports/basketball/nba-scores-tatum-and-pritchard-lead-celtics-past-pistons-in-nba-cup-quarterfinal/article_ba6f4d83-eae6-57d2-924d-99ac3ca6a262.html"
   },
   {
-   "t": "ESPN: Cade Cunningham ruled out",
-   "u": "https://www.espn.com/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics"
+   "t": "ESPN: NBA buzz, trades and intel",
+   "u": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
   },
   {
-   "t": "ESPN: Stephen Curry back at practice",
-   "u": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return"
+   "t": "Dallas News: Denton Guyer avenges regional final losses to Carroll",
+   "u": "https://dallasnews.com/high-school-sports/football/article/denton-guyer-southlake-carroll-2026-regional-final-22557830.php"
   },
   {
-   "t": "ESPN: NBA power rankings and each team's weakness",
-   "u": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
+   "t": "Denton Record-Chronicle: State semifinal schedule",
+   "u": "https://dentonrc.com/sports/high_schools/ryan_raiders/state-semifinal-schedule-guyer-ryan-and-argyle-one-win-from-state-championship-games/article_4d58d630-01f5-4e87-9133-e0e05403fb58.html"
   },
   {
-   "t": "ESPN: Cam Spencer fined",
-   "u": "https://www.espn.com/nba/story/_/id/50668839/grizzlies-cam-spencer-fined-25k-kicking-bottle-stands"
+   "t": "Yahoo Sports: North Crowley advances to face Guyer",
+   "u": "https://sports.yahoo.com/high-school-sports/articles/kiante-ingram-north-crowley-wear-001617788.html"
   },
   {
-   "t": "ESPN: Grizzlies at Trail Blazers preview",
-   "u": "https://www.espn.com/nba/preview?gameId=401909453"
+   "t": "Yahoo Sports: TCU wins at Notre Dame",
+   "u": "https://sports.yahoo.com/mens-college-basketball/articles/gavin-sykes-lifts-tcu-past-232110144.html"
   },
   {
-   "t": "The Smoking Cuban: the Kings' rumored trade plans",
-   "u": "https://thesmokingcuban.com/mavericks-should-avoid-kings-rumored-trade-fire-sale-after-doug-christie-firing"
+   "t": "Yahoo Sports: St. John's beats No. 6 Arizona",
+   "u": "https://sports.yahoo.com/mens-college-basketball/articles/st-john-uses-rally-beat-193633276.html"
   },
   {
-   "t": "Heavy via Yahoo: Kyrie Irving trade speculation",
-   "u": "https://sports.yahoo.com/nba/articles/celtics-former-star-kyrie-irving-160847457.html"
+   "t": "Houston Athletics: No. 1 Houston beats Texas State",
+   "u": "https://uhcougars.com/news/2026/12/5/-1-1-mens-basketball-vs-rv-texas-state"
   },
   {
-   "t": "Heavy via Yahoo: Lakers and Moussa Cisse",
-   "u": "https://sports.yahoo.com/nba/articles/lakers-tipped-land-6-11-160841369.html"
+   "t": "Jaguars.com and AP: Coen and Johnson meet again",
+   "u": "https://apnews.com/article/jaguars-bears-preview-85031c54ace8d2655c0101ef76af52cd"
   },
   {
-   "t": "Seahawks.com: Week 13 practice and injury report",
-   "u": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys"
-  },
-  {
-   "t": "DallasCowboys.com: Turpin ruled out",
-   "u": "https://www.dallascowboys.com/news/kavontae-turpin-ruled-out-vs-seahawks-cowboys-options"
-  },
-  {
-   "t": "Dallas Sports Journal: Cowboys' Friday injury report",
-   "u": "https://dallassportsjournal.com/cowboys-friday-injury-report-lawrence-overton-seahawks/"
-  },
-  {
-   "t": "Cowboys Wire via Yahoo: life without Turpin",
-   "u": "https://sports.yahoo.com/nfl/articles/turpin-week-13-cowboys-thin-223037657.html"
-  },
-  {
-   "t": "Dallas Sports Journal: Jerry Jones on Dak Prescott's contract",
-   "u": "https://dallassportsjournal.com/jerry-jones-dak-prescott-contract-tradeoff/"
-  },
-  {
-   "t": "Blogging The Boys: Cowboys news, Dec 4",
-   "u": "https://www.bloggingtheboys.com/dallas-cowboys-news/229139/jerry-jones-playoffs-dak-prescott-tyler-booker"
-  },
-  {
-   "t": "Blogging The Boys: Bill Belichick rumor",
-   "u": "https://www.bloggingtheboys.com/dallas-cowboys-rumors/229142/bill-belichick-rumor-hire-coach"
-  },
-  {
-   "t": "EssentiallySports via Yahoo: Woodson on Jason Witten",
-   "u": "https://sports.yahoo.com/nfl/articles/entire-organization-disservice-cowboys-legend-031628425.html"
-  },
-  {
-   "t": "ESPN / AP: Cowboys at Seahawks preview",
-   "u": "https://www.espn.com/nfl/preview?gameId=401873108"
-  },
-  {
-   "t": "ESPN: Week 13 picks and notes for every game",
-   "u": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
-  },
-  {
-   "t": "ESPN: Drew Lock to have elbow surgery",
-   "u": "https://www.espn.com/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season"
-  },
-  {
-   "t": "ESPN: review of Jalen Hurts' diagnosis",
-   "u": "https://www.espn.com/nfl/story/_/id/50685354/nflpa-nfl-launch-review-jalen-hurts-medical-diagnosis"
-  },
-  {
-   "t": "ESPN: Giants injuries before the 49ers game",
-   "u": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable"
-  },
-  {
-   "t": "ESPN: Brock Purdy good to go",
-   "u": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan"
-  },
-  {
-   "t": "ESPN: Myles Garrett week-to-week",
-   "u": "https://www.espn.com/nfl/story/_/id/50687151/rams-star-myles-garrett-week-week-hamstring-strain"
-  },
-  {
-   "t": "ESPN: Michael Penix Jr. questionable",
-   "u": "https://www.espn.com/nfl/story/_/id/50686132/falcons-michael-penix-getting-mri-back-iffy-vs-lions"
-  },
-  {
-   "t": "ESPN: NFL awards odds",
-   "u": "https://www.espn.com/espn/betting/story/_/id/48476156/2026-nfl-awards-betting-odds-mvp-rookie-year-offensive-defensive-player-coach"
-  },
-  {
-   "t": "ESPN: NFL playoff picture and chances",
-   "u": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl"
-  },
-  {
-   "t": "ESPN / AP: Memphis at Baylor preview",
-   "u": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909754"
-  },
-  {
-   "t": "KCEN-TV: McCurdy and Medlock sign with Baylor",
-   "u": "https://www.kcentv.com/article/sports/football/robinson-football-qb-wr-duo-flips-commitment-to-baylor/500-7bbd2af2-e63e-4ea4-bf53-40aba168e301"
-  },
-  {
-   "t": "Sports Illustrated via Yahoo: grading Baylor's recruiting class",
-   "u": "https://sports.yahoo.com/college-football/articles/grading-baylor-footballs-2027-class-190703390.html"
-  },
-  {
-   "t": "Baylor Brew: Traylor's welcome event and Baylor's weekend",
-   "u": "https://blog.baylorbrew.net/p/baylor-brew-12-4-a-waco-welcome"
-  },
-  {
-   "t": "Sports Illustrated: names for West Virginia's defensive coordinator job",
-   "u": "https://www.si.com/college/westvirginia/football/two-names-keep-coming-up-for-wvu-s-dc-job-here-s-how-they-stack-up"
-  },
-  {
-   "t": "San Antonio Express-News via Yahoo: UTSA and Zach Kittley",
-   "u": "https://sports.yahoo.com/college-football/articles/utsa-finalizes-five-deal-hire-025027842.html"
-  },
-  {
-   "t": "Yahoo Sports: bowl opt-outs and the Texas Bowl",
-   "u": "https://sports.yahoo.com/college-football/articles/alabama-ohio-state-bowl-shenanigans-110500029.html"
-  },
-  {
-   "t": "Sporting News: bowl projections",
-   "u": "https://www.sportingnews.com/us/ncaa-football/news/final-college-football-bowl-projections-cfp-every-bowl-game-2026-27/c94fce19b9d8485aa56772e0"
-  },
-  {
-   "t": "The Oklahoman: bowl projections roundup",
-   "u": "https://www.oklahoman.com/story/sports/college/sooners/2026/12/04/ou-football-bowl-projections-friday-sooners/93096216007"
-  },
-  {
-   "t": "ESPN: Utah rallies to win the Big 12",
-   "u": "https://www.espn.com/college-football/story/_/id/50690581/utah-preserves-perfect-season-wins-big-12-title-texas-tech"
-  },
-  {
-   "t": "ESPN: Texas Tech after the loss",
-   "u": "https://www.espn.com/college-football/story/_/id/50690422/texas-tech-confident-top-8-cfp-seed-awaits-loss-utah"
-  },
-  {
-   "t": "ESPN: how each title game affects the playoff",
-   "u": "https://www.espn.com/college-football/story/_/page/gamedayfinal120426/live-cfp-takeaways"
-  },
-  {
-   "t": "ESPN: Boise State wins the Pac-12",
-   "u": "https://www.espn.com/college-football/story/_/id/50689784/boise-state-secures-pac-12-championship-likely-cfp-berth"
-  },
-  {
-   "t": "ESPN: Ohio State opts out of a bowl",
-   "u": "https://www.espn.com/college-football/story/_/id/50686570/ohio-state-opts-bowl-game-missing-cfp"
-  },
-  {
-   "t": "ESPN: Chip Kelly returns to Oregon",
-   "u": "https://www.espn.com/college-football/story/_/id/50687731/chip-kelly-returning-oregon-ducks-offensive-coordinator"
-  },
-  {
-   "t": "ESPN: Jim Mora sues Colorado State",
-   "u": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout"
-  },
-  {
-   "t": "ESPN: where to watch the playoff selection show",
-   "u": "https://www.espn.com/college-football/story/_/id/50686282/where-watch-2026-cfp-selection-show"
-  },
-  {
-   "t": "ESPN / AP: Illinois 90, UConn 68",
-   "u": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913532"
-  },
-  {
-   "t": "ESPN: Manhattan-Fairfield brawl",
-   "u": "https://www.espn.com/mens-college-basketball/story/_/id/50690083/9-ejected-6-draw-bans-benches-clear-manhattan-fairfield-brawl"
-  },
-  {
-   "t": "Fort Worth Star-Telegram via Yahoo: Guyer downs Carroll",
-   "u": "https://sports.yahoo.com/high-school-sports/articles/denton-guyer-scoring-spree-downs-035947637.html"
-  },
-  {
-   "t": "The Dallas Morning News via Yahoo: Guyer avenges losses to Carroll",
-   "u": "https://sports.yahoo.com/high-school-sports/articles/denton-guyer-avenges-losses-southlake-050825773.html"
-  },
-  {
-   "t": "Denton Record-Chronicle: Guyer knocks off Carroll",
-   "u": "https://dentonrc.com/sports/high_schools/guyer_wildcats/guyer-uses-strong-second-half-to-knock-off-southlake-carroll-avenge-previous-regional-final-losses/article_cf2e4845-511c-4275-8e74-c8e71399e05c.html"
-  },
-  {
-   "t": "USA Today: Dez Bryant Jr.'s touchdown run",
-   "u": "https://www.usatoday.com/story/sports/high-school/football/2026/12/04/dez-bryant-jr-southlake-carroll-uil-playoffs-touchdown/93095827007/"
-  },
-  {
-   "t": "NBC 5 (YouTube): Carroll vs Guyer highlights",
-   "u": "https://www.youtube.com/watch?v=Xorgo5RmJT4"
+   "t": "ESPN video: Baylor, Georgia, Wake Forest, UTSA, Grizzlies and Indiana highlights",
+   "u": "https://www.espn.com/video/clip/_/id/50694078/game-highlights"
   }
  ],
  "log": {
@@ -3086,7 +2913,8 @@
    "waivers",
    "flopping",
    "the practice report",
-   "turnover on downs"
+   "turnover on downs",
+   "a first-round bye"
   ],
   "players": {
    "cowboys": [
@@ -3098,7 +2926,8 @@
     "Malachi Lawrence",
     "Tyler Booker",
     "Joey Porter Jr.",
-    "Anthony Smith"
+    "Anthony Smith",
+    "George Pickens"
    ],
    "mavs": [
     "Kyrie Irving",
@@ -3109,7 +2938,8 @@
     "Naji Marshall",
     "Morez Johnson Jr.",
     "Walter Clayton Jr.",
-    "Santi Aldama"
+    "Santi Aldama",
+    "Caleb Martin"
    ],
    "baylor": [
     "DJ Lagway",
@@ -3120,7 +2950,8 @@
     "Brice McCurdy",
     "Grant Sweeney",
     "Brett Decker Jr.",
-    "Caden Powell"
+    "Caden Powell",
+    "Isaac Celiscar"
    ],
    "carroll": [
     "Hudson Tomcheck",
@@ -3141,7 +2972,8 @@
    "Was cutting Von Miller the right move?",
    "Should a running back win NFL MVP?",
    "Should losing a conference title game hurt a team in the playoff rankings?",
-   "Should a team be allowed to skip its bowl game?"
+   "Should a team be allowed to skip its bowl game?",
+   "Should Texas keep a first-round bye after a 17-point loss in the SEC title game?"
   ],
   "learned": [
    "Orlando Magic",
@@ -3152,76 +2984,72 @@
    "Los Angeles Rams",
    "Los Angeles Lakers",
    "Kansas City Chiefs",
-   "Memphis Grizzlies"
+   "Memphis Grizzlies",
+   "Jacksonville Jaguars"
   ]
  },
  "learn": {
-  "league": "NBA",
-  "team": "Memphis Grizzlies",
-  "record": "15-8",
-  "n": "9 of 62",
-  "star": "Ty Jerome. The guard leads Memphis with 22.3 points a game. He matters because the Grizzlies do not lean on one superstar. They win with a lot of players who pass and shoot well.",
-  "coach": "Tuomas Iisalo. ESPN describes his style as unusual: lots of players, fast decisions, and short bursts of all-out effort before he swaps in fresh legs.",
-  "story": "Memphis is 6th in the West, the last spot that skips the play-in games, and 2.5 games ahead of Dallas. It has lost three in a row and is missing several players, including rookie Cameron Boozer, its top rebounder. Tonight it plays at Portland in the NBA Cup quarterfinals.",
-  "say": "Watch the Grizzlies-Blazers game tonight. The loser is the Mavs' opponent on Thursday. If Memphis loses, Dallas goes to Memphis.",
-  "fact": "ESPN noted this week that Memphis led the NBA in free-throw shooting at 84.6%. Also this week, guard Cam Spencer was fined 25,000 dollars for kicking a water bottle into the stands after a loss."
+  "league": "NFL",
+  "team": "Jacksonville Jaguars",
+  "record": "8-3",
+  "n": "10 of 62",
+  "star": "Trevor Lawrence. The quarterback has 2,843 passing yards, 22 touchdowns and 7 interceptions, and completes about 65% of his passes. He matters because he is finally playing steady, efficient football under coach Liam Coen.",
+  "coach": "Liam Coen. He is 21-7 in the regular season since he joined Jacksonville before the 2025 season, the Chicago Tribune notes.",
+  "story": "Jacksonville is 8-3 and leads the AFC South. Last week it scored 37 points on the Titans even without three of its top players. Today it visits the 9-2 Bears at noon, a game some people are calling a possible Super Bowl preview.",
+  "say": "The Cowboys host the Jaguars on Dec 27 on NBC, so today's game at Chicago is a free scouting report.",
+  "fact": "Coen and Bears coach Ben Johnson are old friends who meet as head coaches today, AP reports."
  },
  "picks": [
   {
-   "id": "2026-12-05-memphis-baylor",
-   "start": "2026-12-05T11:00:00-06:00",
-   "a": "Memphis",
-   "b": "Baylor",
-   "fav": "Baylor",
-   "line": "Baylor by 10.5"
+   "id": "2026-12-06-jaguars-bears",
+   "start": "2026-12-06T12:00:00-06:00",
+   "a": "Jaguars",
+   "b": "Bears",
+   "fav": "Bears",
+   "line": "Bears by 3"
   },
   {
-   "id": "2026-12-05-texas-georgia",
-   "start": "2026-12-05T15:00:00-06:00",
-   "a": "Texas",
-   "b": "Georgia",
-   "fav": "Georgia",
-   "line": "Georgia by 8.5"
+   "id": "2026-12-06-49ers-giants",
+   "start": "2026-12-06T12:00:00-06:00",
+   "a": "49ers",
+   "b": "Giants",
+   "fav": "49ers",
+   "line": "49ers by 6.5"
   },
   {
-   "id": "2026-12-05-wake-forest-miami",
-   "start": "2026-12-05T11:00:00-06:00",
-   "a": "Wake Forest",
-   "b": "Miami",
-   "fav": "Miami",
-   "line": "Miami by 3"
+   "id": "2026-12-06-commanders-titans",
+   "start": "2026-12-06T12:00:00-06:00",
+   "a": "Commanders",
+   "b": "Titans",
+   "fav": "Commanders",
+   "line": "Commanders by 3.5"
   },
   {
-   "id": "2026-12-05-ucla-indiana",
-   "start": "2026-12-05T19:00:00-06:00",
-   "a": "UCLA",
-   "b": "Indiana",
-   "fav": "Indiana",
-   "line": "Indiana by 14"
+   "id": "2026-12-06-eagles-cardinals",
+   "start": "2026-12-06T15:05:00-06:00",
+   "a": "Eagles",
+   "b": "Cardinals",
+   "fav": "Eagles",
+   "line": "Eagles by 3.5"
   },
   {
-   "id": "2026-12-05-celtics-pistons",
-   "start": "2026-12-05T18:30:00-06:00",
-   "a": "Celtics",
-   "b": "Pistons",
-   "fav": "Celtics",
-   "line": "Celtics by 5.5"
+   "id": "2026-12-06-bills-patriots",
+   "start": "2026-12-06T15:25:00-06:00",
+   "a": "Bills",
+   "b": "Patriots",
+   "fav": "Bills",
+   "line": "Bills by 8.5"
   },
   {
-   "id": "2026-12-05-grizzlies-trail-blazers",
-   "start": "2026-12-05T21:00:00-06:00",
-   "a": "Grizzlies",
-   "b": "Trail Blazers",
-   "fav": "Trail Blazers",
-   "line": "Trail Blazers by 4.5"
+   "id": "2026-12-06-texans-steelers",
+   "start": "2026-12-06T19:20:00-06:00",
+   "a": "Texans",
+   "b": "Steelers",
+   "fav": "Texans",
+   "line": "Texans by 1.5"
   }
  ],
  "pickResults": {
-  "2026-11-29-giants-colts": "Giants",
-  "2026-11-29-ravens-texans": "Texans",
-  "2026-11-29-celtics-spurs": "Spurs",
-  "2026-11-29-seahawks-49ers": "49ers",
-  "2026-11-29-raiders-browns": "Raiders",
   "2026-11-30-celtics-mavs": "Celtics",
   "2026-11-30-lakers-rockets": "Rockets",
   "2026-11-30-panthers-buccaneers": "Panthers",
@@ -3245,20 +3073,26 @@
   "2026-12-04-texas-tech-utah": "Utah",
   "2026-12-04-76ers-hawks": "Hawks",
   "2026-12-04-uconn-illinois": "Illinois",
-  "2026-12-04-san-diego-state-boise-state": "Boise State"
+  "2026-12-04-san-diego-state-boise-state": "Boise State",
+  "2026-12-05-memphis-baylor": "Baylor",
+  "2026-12-05-texas-georgia": "Georgia",
+  "2026-12-05-wake-forest-miami": "Wake Forest",
+  "2026-12-05-ucla-indiana": "Indiana",
+  "2026-12-05-celtics-pistons": "Celtics",
+  "2026-12-05-grizzlies-trail-blazers": "Grizzlies"
  },
  "comebacks": [
   {
-   "they": "Carroll choked against Guyer.",
-   "you": "Carroll led at halftime and had the ball at the 4-yard line with a chance to tie in the last minute. Guyer just played a great second half: four touchdowns in about a quarter, one on a 73-yard punt return. Hudson Tomcheck still threw for 380 yards."
+   "they": "Baylor lost two in a row. They can't beat anybody good.",
+   "you": "They just beat Memphis, which came in 7-2, by 14 points. Kayden and Dylan Mingo scored 34 between them, and Baylor has won 57 nonconference home games in a row."
   },
   {
-   "they": "Three losses in a row. The Mavs are falling apart.",
-   "you": "Friday was different. They were tied with under five minutes left against the team with the best record in the NBA, and Flagg and Gafford combined for 70 points. Caleb Martin has missed all three losses. And after Thursday, the next two opponents are Milwaukee and Brooklyn, who are a combined 11-33."
+   "they": "The Cowboys are done. Why even watch Monday?",
+   "you": "They are 5-7 and the playoff odds are tiny, about 2.5% by one model, but they have the highest-scoring offense in the league. Seattle's starting right tackle and right guard are both out. The defense is the real problem."
   },
   {
-   "they": "Texas Tech blew a 19-point lead. So much for the playoff.",
-   "you": "Probably not out. Tech was 9th before the game and lost by one point to the No. 2 team. Its coach thinks the Red Raiders should still host a first-round game. ESPN's playoff writer expects the committee to weigh them against BYU again."
+   "they": "Texas got crushed. They're out of the playoff.",
+   "you": "No. Georgia won 34-17, but Texas is still in the 12-team field. The only question is whether they keep a first-round bye. Their September win at Tennessee should keep them above the Vols."
   }
  ],
  "glossary": [
@@ -3297,6 +3131,10 @@
   {
    "term": "turnover on downs",
    "text": "When a team uses all four of its plays without gaining the 10 yards it needs, so the other team gets the ball right there."
+  },
+  {
+   "term": "a first-round bye",
+   "text": "In the 12-team playoff, the top four teams skip the first round and get a free week off."
   }
  ]
 }
